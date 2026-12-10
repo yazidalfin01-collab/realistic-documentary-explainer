@@ -8,9 +8,77 @@ Forked from [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-e
 
 The concept is defined in [docs/concepts/hybrid-cinematic-narrative-film.md](docs/concepts/hybrid-cinematic-narrative-film.md) and applied to the story in [docs/concepts/sepuluh-musim-setelah-hujan-plan.md](docs/concepts/sepuluh-musim-setelah-hujan-plan.md). Character and place references are fixed so faces and locations stay consistent across all ten seasons, and because the story is fiction, no visual is labelled as real historical archive material. No video has been rendered yet — both documents are a plan.
 
+## Visual references for Sepuluh Musim Setelah Hujan
+
+![Taman Baca Jendela Kecil, the reading garden at the heart of the film](docs/img/lokasi-taman-baca-luar.jpg)
+
+*Taman Baca Jendela Kecil in the rain — the wooden reading garden where the story begins and ends. **ILLUSTRATIVE VISUALIZATION**: AI-generated illustration for a fiction film, not a real place or photograph.*
+
+The film's faces and places are fixed references, so the same characters and locations stay recognisable across all ten seasons. Every still below is an AI-generated illustration made for this fiction film — **ILLUSTRATIVE VISUALIZATION** / **DRAMATIZED REENACTMENT** — not a real photograph and not archive material. One honest flaw: small background signage in a few stills is imperfect (a sign may read "Taman Baca Desa" instead of "Jendela Kecil"); the main sign above is correct.
+
+### Characters
+
+![Damar, 17, in his white school shirt with a backpack, inside the reading garden](docs/img/karakter-damar-17.jpg)
+
+*Damar, 17.*
+
+![Damar as an adult, about 27 — the same face, ten years later](docs/img/karakter-damar-dewasa.jpg)
+
+*Damar as an adult, about 27.*
+
+![Kirana as a teenager — damp shoulder-length hair, white shirt, dark blue skirt, brown backpack](docs/img/karakter-kirana-remaja.jpg)
+
+*Kirana as a teenager.*
+
+![Kirana as an adult, about 27 — the same face, longer hair, white dress](docs/img/karakter-kirana-dewasa.jpg)
+
+*Kirana as an adult, about 27.*
+
+![Ibu Ratna — hair tied simply, reading glasses slipped down her nose, shelving books](docs/img/karakter-ibu-ratna.jpg)
+
+*Ibu Ratna.*
+
+![Pak Hadi — the neighbour who fixes the leaking roof](docs/img/karakter-pak-hadi.jpg)
+
+*Pak Hadi.*
+
+![Rafi — about 8, reading a picture book on a mat](docs/img/karakter-rafi.jpg)
+
+*Rafi.*
+
+![Fajar — about 8, holding his drawing of a six-legged cat](docs/img/karakter-fajar.jpg)
+
+*Fajar.*
+
+### Places and props
+
+![The reading room inside — wooden shelves, long tables, the big window onto the mango tree and the rain](docs/img/lokasi-ruang-baca-dalam.jpg)
+
+*The reading room inside.*
+
+![The window in the rain — the film's key shot, with a book, glasses and warm tea](docs/img/lokasi-jendela-hujan.jpg)
+
+*The window in the rain.*
+
+![Kirana's yellow notebook, with handwritten notes](docs/img/properti-buku-kuning.jpg)
+
+*Kirana's yellow notebook.*
+
+![The pale blue bookmark with a small umbrella](docs/img/properti-pembatas-biru.jpg)
+
+*The blue umbrella bookmark.*
+
+![Ibu's red notebook on the wooden table](docs/img/properti-buku-merah-ibu.jpg)
+
+*Ibu's red notebook.*
+
+![Ibu Ratna's photograph in its wooden frame, beside the red notebook](docs/img/properti-foto-ibu.jpg)
+
+*Ibu's photograph.*
+
 ## Contents
 
-[Hybrid Cinematic Narrative Film](#hybrid-cinematic-narrative-film) · [What is in the box](#what-is-in-the-box) · [Install](#install) · [Use it](#use-it) · [Examples](#examples) · [How the workflow runs](#how-the-workflow-runs) · [Voice](#voice) · [Customising](#customising) · [Requirements](#requirements) · [Cost](#cost) · [Troubleshooting](#troubleshooting) · [Limits](#limits) · [Star history](#star-history) · [Licence](#licence)
+[Hybrid Cinematic Narrative Film](#hybrid-cinematic-narrative-film) · [Visual references](#visual-references-for-sepuluh-musim-setelah-hujan) · [What is in the box](#what-is-in-the-box) · [Install](#install) · [Use it](#use-it) · [Examples](#examples) · [How the workflow runs](#how-the-workflow-runs) · [Voice](#voice) · [Customising](#customising) · [Requirements](#requirements) · [Cost](#cost) · [Troubleshooting](#troubleshooting) · [Limits](#limits) · [Star history](#star-history) · [Licence](#licence)
 
 ## What is in the box
 
