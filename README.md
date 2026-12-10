@@ -1,35 +1,12 @@
-# papercut-explainer
+# realistic-documentary-explainer
 
-Make short vertical explainer reels that look like layered construction paper, with the coding agent you already use doing the work: Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and any other tool that reads Agent Skills.
+A narrative-film production system. Its main project is the fiction film **Sepuluh Musim Setelah Hujan** (Damar and Kirana, Taman Baca Jendela Kecil), told with the visual identity Hybrid Cinematic Narrative Film: instead of one visual style for the whole film, techniques are combined per narrative need — realistic cinematic scenes 55%, cinematic close-ups 20%, 2.5D parallax 10%, motion graphics and timeline 10%, cinematic transitions 5%. Format 16:9, 1920×1080, 30 FPS; adult male narrator, about 150–160 words per minute. The script is Prologue + 12 sections + Epilogue, 11,137 words of narration, about 70–74 minutes.
 
-![A two-scene reel built with the library: hook title, parallax camera, word-by-word captions, a tape-pull cut and a comment-keyword CTA](docs/img/hello-reel.gif)
-
-*The bundled example reel ([`examples/hello-reel`](examples/hello-reel)), rendered from this repo. Silent placeholder voice, real captions, camera and cuts.*
-
-This repo is two things that work together:
-
-- **Nine agent skills** (the open `SKILL.md` format, so they load in most coding agents; see [Works with](#works-with)) that run the whole pipeline: strategy, hook, script, storyboard, voice, build, QA, and an installer. Ask for a reel, or run one stage on its own.
-- **A Remotion library** the skills build on: a paper-cut component kit, 24 backdrops, 17 camera moves, 10 scene transitions, film-look layers, 79 sound effects and 8 music beds, plus the scripts that tie them into an episode.
-
-You describe the video ("explain this repo in 25 seconds"). The skills research it, write a script on a fixed spoken spine, plan every camera move and cut, make or fake the voiceover, and build the scenes in Remotion. You review stills and the final cut.
+Forked from [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer); the upstream MIT license and copyright notice are retained. The upstream kit — nine agent skills and a Remotion library — is reused as the foundation, while the visual identity of this repo has moved from cut-paper explainers to cinematic narrative film.
 
 ## Hybrid Cinematic Narrative Film
 
-This repo's main project is the fiction film **Sepuluh Musim Setelah Hujan**
-(Damar and Kirana, Taman Baca Jendela Kecil). Its visual identity is Hybrid
-Cinematic Narrative Film: instead of one visual style for the whole film,
-techniques are combined per narrative need — realistic cinematic scenes 55%,
-cinematic close-ups 20%, 2.5D parallax 10%, motion graphics and timeline 10%,
-cinematic transitions 5%. Format 16:9, 1920×1080, 30 FPS; adult male narrator,
-about 150–160 words per minute. The script is Prologue + 12 sections +
-Epilogue, 11,137 words of narration, about 70–74 minutes. Character and
-place references are fixed so faces and locations stay consistent across all
-ten seasons, and because the story is fiction, no visual is labelled as real
-historical archive material. See
-[docs/concepts/hybrid-cinematic-narrative-film.md](docs/concepts/hybrid-cinematic-narrative-film.md)
-and the story plan in
-[docs/concepts/sepuluh-musim-setelah-hujan-plan.md](docs/concepts/sepuluh-musim-setelah-hujan-plan.md).
-No video has been rendered yet — both documents are a plan.
+The concept is defined in [docs/concepts/hybrid-cinematic-narrative-film.md](docs/concepts/hybrid-cinematic-narrative-film.md) and applied to the story in [docs/concepts/sepuluh-musim-setelah-hujan-plan.md](docs/concepts/sepuluh-musim-setelah-hujan-plan.md). Character and place references are fixed so faces and locations stay consistent across all ten seasons, and because the story is fiction, no visual is labelled as real historical archive material. No video has been rendered yet — both documents are a plan.
 
 ## Contents
 
@@ -184,9 +161,12 @@ If a stage needs more than you installed, the skill says so in one line and hand
 
 | Example | What it is |
 |---|---|
-| [`examples/hello-reel`](examples/hello-reel) | A two-scene reel that runs through the real pipeline: script, placeholder narration, plan, scenes, SFX cues. It is what `library/tools/selftest.sh` builds and what the GIF above shows. |
+| [`examples/hello-reel`](examples/hello-reel) | A two-scene reel that runs through the real pipeline: script, placeholder narration, plan, scenes, SFX cues. It is what `library/tools/selftest.sh` builds and what the GIF below shows. |
 | [`examples/paper-trail`](examples/paper-trail) | Every file one episode produces, for an invented product: BRIEF and facts with sources, HOOK block, script on the 10-beat spine, storyboard with camera and cut table, `episode.json`, cue sheet, `voice.json`. Read it to see what each stage hands the next. |
 | [`examples/prompts.md`](examples/prompts.md) | Copy-paste prompts for every skill and for common edits. |
+![A two-scene reel built with the library: hook title, parallax camera, word-by-word captions, a tape-pull cut and a comment-keyword CTA](docs/img/hello-reel.gif)
+
+*The bundled example reel ([`examples/hello-reel`](examples/hello-reel)), rendered from this repo. Silent placeholder voice, real captions, camera and cuts.*
 
 Run the first one yourself:
 
