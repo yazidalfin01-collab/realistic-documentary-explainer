@@ -44,7 +44,6 @@ Status 12 Des 2026: paket 1–2 (adegan 1–53) sedang di-render ulang di laptop
 | `docs/concepts/hybrid-cinematic-narrative-film.md` | Konsep visual: teknik digabung sesuai kebutuhan cerita (sinematik 55%, close-up 20%, parallax 2.5D 10%, motion graphics 10%, transisi 5%) |
 | `docs/concepts/sepuluh-musim-setelah-hujan-plan.md` | Rencana cerita mengikuti naskah 671 adegan |
 | `docs/img/` | 15 gambar referensi: taman baca, ruang baca, jendela hujan, Damar (remaja + dewasa), Kirana (remaja + dewasa), Ibu Ratna, Pak Hadi, Rafi, Fajar, buku kuning, buku merah Ibu, pembatas biru, foto Ibu |
-| `library/`, `skills/`, `agents/` | Kit upstream (papercut/Remotion) — fondasi berlisensi MIT, bukan produk repo ini |
 | `THIRD_PARTY.md` | Catatan materi pihak ketiga |
 | `LICENSE` | MIT (2026, Deva) |
 
@@ -74,18 +73,14 @@ realistic-documentary-explainer/
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY.md
-├── docs/
-│   ├── concepts/
-│   │   ├── hybrid-cinematic-narrative-film.md
-│   │   └── sepuluh-musim-setelah-hujan-plan.md
-│   └── img/              # 15 gambar referensi karakter, lokasi, properti
-├── library/              # kit upstream — fondasi, bukan produk
-├── skills/               # skill kit upstream — fondasi, bukan produk
-├── agents/               # agen pembangun kit upstream
-└── install.sh            # installer kit upstream (tidak dipakai produksi film)
+└── docs/
+    ├── concepts/
+    │   ├── hybrid-cinematic-narrative-film.md
+    │   └── sepuluh-musim-setelah-hujan-plan.md
+    └── img/              # 15 gambar referensi karakter, lokasi, properti
 ```
 
-File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini. Penghapusan total kit upstream dari repo adalah keputusan lanjutan yang belum diambil.
+File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini. Kit upstream (library/, skills/, agents/, install.sh dan file kit lainnya) sudah dihapus total dari repo pada 12 Des 2026 atas perintah pemilik, supaya repo ini hanya berisi film Sepuluh Musim Setelah Hujan.
 
 ## Roadmap
 
@@ -97,6 +92,7 @@ File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket la
 - [x] Contoh dialog 1 menit Ibu Ratna–Damar (64,8 detik — disetujui)
 - [x] Mesin gerakan v2 (perbaikan gambar macet + tanpa subtitle terbakar; contoh bergerak 37 detik disetujui)
 - [x] Anak-anak pengunjung taman baca dibangun (Sari, Budi, Lala, Rizki)
+- [x] Hapus total kit upstream dari repo (12 Des 2026 — repo kini hanya berisi film)
 - [ ] Render ulang paket 1–2 (adegan 1–53, 12.006 frame — sedang berjalan, 12 Des 2026)
 - [ ] Storyboard/daftar aksi per paket (dibuat saat paketnya tiba)
 - [ ] Paket 3–26 (belum dibangun; 2–3 paket sekali, sesudah paket sebelumnya dinilai)
