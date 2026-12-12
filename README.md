@@ -135,29 +135,63 @@ Semua gambar di atas adalah **ILLUSTRATIVE VISUALIZATION** / **DRAMATIZED REENAC
 
 Lokasi utama lainnya: halaman depan dan jalan di depan taman baca, rumah kontrakan, rumah sakit, kamar kecil di belakang bengkel, toko perlengkapan bangunan, kedai kecil dekat taman kota, taman kecil dekat sungai tempat lamaran, dan gedung sekolah dasar dekat taman baca.
 
-## Status produksi
+## Roadmap
 
-Per 12 Desember 2026:
+- [x] Kerangka repo: konsep Hybrid Cinematic, rencana cerita
+- [x] Naskah lengkap 671 adegan (format final diterima 11 Des 2026 — 670 adegan cerita + CTA)
+- [x] Referensi karakter dan lokasi (gambar referensi di `docs/img/`)
+- [x] Uji dengar dan kunci suara tiap tokoh (11 Des 2026 — edge-tts ArdiNeural/GadisNeural)
+- [x] Demo 60 detik v3 (61,1 detik, 1.833 frame — disetujui)
+- [x] Contoh dialog 1 menit Ibu Ratna–Damar (64,8 detik — disetujui)
+- [x] Mesin gerakan v2 (perbaikan gambar macet + tanpa subtitle terbakar; contoh bergerak 37 detik disetujui)
+- [x] Anak-anak pengunjung taman baca dibangun (Sari, Budi, Lala, Rizki)
+- [ ] Render ulang paket 1–2 (adegan 1–53, 12.006 frame — sedang berjalan, 12 Des 2026)
+- [ ] Storyboard/daftar aksi per paket (dibuat saat paketnya tiba)
+- [ ] Paket 3–26 (belum dibangun; 2–3 paket sekali, sesudah paket sebelumnya dinilai)
+- [ ] Desain suara dan musik final (musik prosedural, mixing akhir)
+- [ ] Finalisasi dan verifikasi film utuh (~90 menit, perkiraan)
 
-- **Demo 60 detik (v3) selesai dan disetujui** — 61,1 detik, 1.833 frame, 1920×1080, 30 fps, warna dan gerakan disetujui pemilik.
-- **Contoh dialog 1 menit selesai dan disetujui** — Ibu Ratna dan Damar remaja, 64,8 detik, 1.945 frame, suara terkunci.
-- **Paket 1–2 sedang di-render ulang** (adegan 1–53, 12.006 frame, sekitar 6 menit 40 detik) dengan mesin gerakan v2, sesudah paket 1 versi pertama ditolak karena gerakannya macet dan subtitle terbakar. Perbaikan v2: shot 2–4,5 detik, kamera tidak pernah berhenti, aksi per tokoh tiap 1–2 detik, langkah kaki, hujan yang terlihat, tanpa subtitle terbakar — dan contoh bergerak 37 detik sudah disetujui sebelum render ulang berangkat. Anak-anak pengunjung taman baca (Sari, Budi, Lala, Rizki) sudah dibangun dan masuk ke paket ini.
-- Paket 3–26 belum dibangun; dibangun 2–3 paket sekali, sesudah paket sebelumnya dinilai.
+## Struktur folder
 
-Angka durasi total film (~90 menit) adalah perkiraan dari tempo suara terukur; angka pasti baru ada sesudah audio semua paket dibuat.
+```
+realistic-documentary-explainer/
+├── README.md
+├── LICENSE
+├── THIRD_PARTY.md
+├── docs/
+│   ├── concepts/
+│   │   ├── hybrid-cinematic-narrative-film.md   # konsep visual film
+│   │   └── sepuluh-musim-setelah-hujan-plan.md  # rencana cerita
+│   └── img/
+│       ├── lokasi-taman-baca-luar.jpg           # taman baca di tengah hujan
+│       ├── lokasi-ruang-baca-dalam.jpg
+│       ├── lokasi-jendela-hujan.jpg
+│       ├── karakter-damar-17.jpg
+│       ├── karakter-damar-dewasa.jpg
+│       ├── karakter-kirana-remaja.jpg
+│       ├── karakter-kirana-dewasa.jpg
+│       ├── karakter-ibu-ratna.jpg
+│       ├── karakter-pak-hadi.jpg
+│       ├── karakter-rafi.jpg
+│       ├── karakter-fajar.jpg
+│       ├── properti-buku-kuning.jpg
+│       ├── properti-buku-merah-ibu.jpg
+│       ├── properti-pembatas-biru.jpg
+│       └── properti-foto-ibu.jpg
+├── library/        # kit upstream (papercut/Remotion) — fondasi, bukan produk
+├── skills/         # skill kit upstream — fondasi, bukan produk
+├── agents/         # agen pembangun kit upstream
+├── install.sh      # installer kit upstream (tidak dipakai produksi film)
+└── harnesses.sh
+```
 
-## Isi repo
-
-| | |
-|---|---|
-| `docs/concepts/` | Konsep Hybrid Cinematic dan rencana cerita Sepuluh Musim |
-| `docs/img/` | Gambar referensi tokoh, lokasi, dan properti film (milik proyek ini) |
-| `library/`, `skills/`, `agents/` | Kit upstream (papercut/Remotion) berlisensi MIT yang dipertahankan sebagai fondasi — **bukan produk repo ini**. Penghapusan total kit adalah keputusan lanjutan yang belum diambil |
-| `install.sh`, `harnesses.sh` | Installer kit upstream (tidak dipakai untuk produksi film ini) |
-| `THIRD_PARTY.md` | Catatan materi pihak ketiga (Remotion, font, backdrop kit) |
-
-Produksi filmnya sendiri (naskah 671 adegan, script Blender, audio, paket laptop, dan video final) dikerjakan di luar repo ini dan tidak semuanya tersimpan di sini.
+File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket
+laptop — dikerjakan dan disimpan di luar repo ini, jadi tidak tercantum di
+atas. Penghapusan total kit upstream dari repo adalah keputusan lanjutan yang
+belum diambil.
 
 ## Lisensi
 
-MIT — lihat [`LICENSE`](LICENSE). Repo ini adalah fork dari [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer); lisensi MIT upstream dan pemberitahuan hak ciptanya dipertahankan, sebagaimana diwajibkan lisensi MIT. Materi pihak ketiga lainnya dicatat di [`THIRD_PARTY.md`](THIRD_PARTY.md).
+MIT — lihat `LICENSE`. © 2026 Deva.
+
+Repo ini adalah fork dari [0xS4N4TG/papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer); lisensi MIT upstream dan pemberitahuan hak ciptanya dipertahankan di `LICENSE`, sebagaimana diwajibkan lisensi MIT. Materi pihak ketiga lainnya dicatat di [`THIRD_PARTY.md`](THIRD_PARTY.md).
