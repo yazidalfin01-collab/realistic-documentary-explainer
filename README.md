@@ -1,8 +1,14 @@
-# Sepuluh Musim Setelah Hujan — sistem produksi film naratif
+# Sepuluh Musim Setelah Hujan
 
-Repo ini adalah sistem produksi film fiksi panjang **Sepuluh Musim Setelah Hujan** — cerita Damar dan Kirana di Taman Baca Jendela Kecil — yang dibuat sebagai animasi 3D Blender bergaya low-poly. Bukan explainer kertas, bukan video vertikal: satu film naratif landscape untuk YouTube, diproduksi per paket dan dijahit menjadi satu film utuh.
+Film fiksi panjang — **Sepuluh Musim Setelah Hujan**, cerita Damar dan Kirana di Taman Baca Jendela Kecil. Animasi 3D Blender bergaya low-poly, satu film naratif landscape untuk YouTube: janji kelingking dua remaja, sepuluh tahun berpisah, dan pertemuan kembali sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
 
-> Repo ini dulu adalah fork dari kit explainer papercut. Kit upstream itu masih ada di dalam repo sebagai fondasi berlisensi MIT (lihat [Lisensi](#lisensi)), tetapi **bukan lagi produk repo ini** dan tidak lagi ditampilkan di halaman ini. Yang dijual repo ini sekarang adalah filmnya.
+![Taman Baca Jendela Kecil di tengah hujan — tempat cerita dimulai dan berakhir](docs/img/lokasi-taman-baca-luar.jpg)
+
+![Jendela di tengah hujan — gambar kunci film](docs/img/lokasi-jendela-hujan.jpg)
+
+*Demo v3 (61,1 detik, 1.833 frame) dan contoh dialog 1 menit Ibu Ratna–Damar (64,8 detik) sudah jadi dan disetujui.*
+
+*Gambar di repo ini adalah **ILLUSTRATIVE VISUALIZATION** untuk film fiksi, bukan foto asli atau materi arsip. Satu cacat yang diketahui: tulisan kecil di latar beberapa gambar referensi kurang sempurna (misalnya papan bisa terbaca "Taman Baca Desa", bukan "Jendela Kecil").*
 
 ## Filmnya
 
@@ -10,130 +16,76 @@ Damar, 17 tahun, membantu ibunya Ibu Ratna mengelola Taman Baca "Jendela Kecil",
 
 Janji itu diuji sepuluh tahun: Kirana pindah mengikuti ayahnya, surat-surat berhenti, Damar gagal beasiswa, Ibu Ratna sakit lalu meninggal, rumah kontrakan hilang. Damar membuka lagi taman baca untuk anak-anak, belajar meminta tolong, belajar berhenti menunggu — sampai di tahun kesepuluh Kirana kembali sebagai guru sekolah dasar, dan mereka belajar mengenal satu sama lain lagi sebagai orang dewasa. Mereka menikah sederhana di taman baca, dan foto bersama diambil di tengah hujan.
 
-Tema film ini: **menunggu bukan berarti berhenti hidup.**
+Tokoh: **Damar** (narator; pendiam, mengira diam adalah ketegaran), **Kirana** (membaca halaman terakhir buku lebih dulu; buku catatan kuning berisi daftar impiannya), **Ibu Ratna** (pengelola taman baca; hangat, humoris, menyembunyikan sakitnya), **Pak Hadi** (tetangga yang memperbaiki atap bocor), **Rafi** (anak pertama yang meminta taman baca dibuka lagi), **Fajar** (lebih suka menggambar; kucing berkaki enamnya jadi motif film), dan anak-anak pengunjung taman baca **Sari, Budi, Lala, Rizki**.
 
-Naskahnya mengikuti teks cerita kata demi kata: 671 adegan bernomor (670 adegan cerita + CTA adegan 671), sekitar 11.000 kata, struktur Prolog + Bagian I–XII + Epilog. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli.
+Naskahnya mengikuti teks cerita kata demi kata. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli.
 
-## Konsep visual — Hybrid Cinematic Narrative Film
+Status 12 Des 2026: paket 1–2 (adegan 1–53) sedang di-render ulang di laptop dengan mesin gerakan v2.
 
-Bukan satu gaya kaku untuk seluruh film; teknik digabung sesuai kebutuhan cerita. Konsep lengkapnya di [docs/concepts/hybrid-cinematic-narrative-film.md](docs/concepts/hybrid-cinematic-narrative-film.md), diterapkan ke cerita di [docs/concepts/sepuluh-musim-setelah-hujan-plan.md](docs/concepts/sepuluh-musim-setelah-hujan-plan.md).
+## Format
 
-| Teknik | Porsi (target) | Dipakai untuk |
-|---|---|---|
-| Adegan sinematik realistis | 55% | Semua adegan cerita utama |
-| Close-up sinematik | 20% | Surat, buku kuning, pembatas biru, cincin, foto Ibu, detail emosi |
-| Parallax 2.5D | 10% | Kenangan, surat lama, foto |
-| Motion graphics dan timeline | 10% | Berlalunya waktu, pergantian musim dan tahun |
-| Transisi sinematik | 5% | Pergantian musim, lompatan waktu |
+| Item | Nilai |
+| --- | --- |
+| Orientasi | Landscape 16:9 |
+| Resolusi | 1920 × 1080 px |
+| Frame rate | 30 fps |
+| Durasi | ~90 menit (perkiraan, dari tempo suara terukur ~120–135 kata/menit) |
+| Gaya visual | Hybrid Cinematic Narrative Film |
+| Teknik | Animasi 3D Blender low-poly, Eevee 8 sampel |
+| Suara | Narasi + dialog Bahasa Indonesia (edge-tts: ArdiNeural + GadisNeural, profil tiap tokoh dikunci) |
+| Naskah | 671 adegan (670 adegan cerita + CTA), ~11.000 kata, Prolog + Bagian I–XII + Epilog |
+| Paket | 26 paket momen alami @ ~3 menit; 2–3 paket sekali, sesudah paket sebelumnya dinilai |
+| Render | Laptop (Blender 5.3.1, GeForce 940MX), per potongan ~1 menit, MP4 dirakit otomatis; paket di atas 95 MB di-encode ulang lebih padat tanpa render ulang |
 
-Aturan terpenting: **konsistensi**. Setiap tokoh dan lokasi punya satu referensi visual tetap yang dipakai di semua adegan, supaya wajah dan tempat tidak berubah-ubah. Kalau tokoh menua, perubahannya disengaja dan dilacak — bukan kebetulan.
+## What is in the box
 
-## Format dan cara produksi
+| Bagian | Isi |
+| --- | --- |
+| `docs/concepts/hybrid-cinematic-narrative-film.md` | Konsep visual: teknik digabung sesuai kebutuhan cerita (sinematik 55%, close-up 20%, parallax 2.5D 10%, motion graphics 10%, transisi 5%) |
+| `docs/concepts/sepuluh-musim-setelah-hujan-plan.md` | Rencana cerita mengikuti naskah 671 adegan |
+| `docs/img/` | 15 gambar referensi: taman baca, ruang baca, jendela hujan, Damar (remaja + dewasa), Kirana (remaja + dewasa), Ibu Ratna, Pak Hadi, Rafi, Fajar, buku kuning, buku merah Ibu, pembatas biru, foto Ibu |
+| `library/`, `skills/`, `agents/` | Kit upstream (papercut/Remotion) — fondasi berlisensi MIT, bukan produk repo ini |
+| `THIRD_PARTY.md` | Catatan materi pihak ketiga |
+| `LICENSE` | MIT (2026, Deva) |
 
-| | |
-|---|---|
-| Gambar | Blender 3D, low-poly bergaya rapi (bukan fotorealistis), Eevee 8 sampel, 1920×1080, 30 fps |
-| Durasi | Sekitar 90 menit (perkiraan, dari tempo suara terukur ~120–135 kata/menit) |
-| Naskah | 671 adegan, 26 paket momen alami @ ~3 menit |
-| Suara | edge-tts Bahasa Indonesia saja — `id-ID-ArdiNeural` (laki-laki) dan `id-ID-GadisNeural` (perempuan), profil tiap tokoh dikunci |
-| Subtitle | **Tanpa subtitle terbakar** di gambar film. File subtitle terpisah disimpan untuk subtitle YouTube yang bisa dinyalakan/dimatikan |
-| Render | Di laptop (Blender 5.3.1, GeForce 940MX), per potongan ~1 menit, lalu dirakit otomatis jadi MP4 |
+## Cara memakai
 
-### Alur kerja per paket
+Repo ini adalah **kerangka konsep dan produksi film**, bukan kode filmnya. Alur kerjanya:
 
-1. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
-2. **Bangun adegan.** Script Blender membangun potongan dari pustaka tokoh/lokasi yang sama, dengan mesin gerakan yang sama untuk seluruh film: ketukan aksi tiap 1–2 detik, kamera yang selalu bergerak, kaki yang melangkah, tidak ada pose yang ditahan.
-3. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
-4. **Render di laptop.** Paket dikirim sebagai ZIP berisi adegan, audio final, dan mesin antrean (`ANTRI-RENDER.bat`). Laptop me-render potongan demi potongan, memverifikasi jumlah frame tiap potongan, merakit MP4 paket, dan menghapus PNG potongan hanya sesudah terverifikasi. Antrean bisa dijeda (tutup jendela) dan dilanjutkan — frame yang sudah jadi dilewati.
-5. **Verifikasi.** Durasi, resolusi, fps, codec, jumlah frame, dan decode penuh diperiksa sebelum paket dinyatakan selesai. Paket final yang ukurannya di atas 95 MB di-encode ulang lebih padat tanpa me-render ulang.
-6. **Jahit.** Paket-paket final digabung menjadi satu film utuh.
+1. **Baca konsep** di `docs/concepts/` — pahami gaya Hybrid Cinematic dan rencana cerita.
+2. **Baca gambar referensi** di `docs/img/` — inilah wajah dan tempat yang harus konsisten di semua adegan.
+3. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
+4. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
+5. **Render di laptop.** Paket dikirim sebagai ZIP (adegan + audio final + `ANTRI-RENDER.bat`); laptop me-render per potongan ~1 menit, memverifikasi jumlah frame, merakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
 
-### Suara yang dikunci
+## Prinsip yang tidak boleh dilanggar
 
-| Tokoh | Suara dasar | Pitch | Tempo |
-|---|---|---|---|
-| Narator | ArdiNeural | 1.00 | 1.00 |
-| Damar remaja | ArdiNeural | 1.24 | 1.06 |
-| Damar dewasa | ArdiNeural | 0.94 | 0.98 |
-| Kirana remaja | GadisNeural | 1.12 | 1.05 |
-| Kirana dewasa | GadisNeural | 1.04 | 1.00 |
-| Ibu Ratna | GadisNeural | 0.90 | 0.92 |
-| Pak Hadi | ArdiNeural | 0.88 | 0.92 |
-| Rafi | ArdiNeural | 1.20 | 0.95 |
-| Sinta | GadisNeural | 1.30 | 1.04 |
-| Fajar | ArdiNeural | 1.40 | 1.10 |
+- **Konsistensi tokoh dan lokasi.** Setiap tokoh dan lokasi punya satu referensi visual tetap; kalau tokoh menua, perubahannya disengaja dan dilacak.
+- **Suara terkunci, Bahasa Indonesia saja.** Hanya edge-tts ArdiNeural/GadisNeural dengan profil yang sudah dikunci; tidak memakai ElevenLabs dan tidak memakai suara Google.
+- **Tanpa subtitle terbakar.** Gambar film bersih; file subtitle disimpan terpisah untuk subtitle YouTube yang bisa dinyalakan/dimatikan.
+- **Contoh bergerak disetujui dulu sebelum paket render.** Tidak ada paket yang berangkat ke laptop sebelum contoh bergeraknya dinilai.
+- **Jangan auto-resume job yang dibatalkan.** Resume hanya manual dan eksplisit.
+- **Jangan sentuh Akun 1.** Akun 1 hanya untuk perbandingan, tidak pernah jadi target.
 
-Dialog harus berbunyi seperti tokohnya berbicara, bukan narasi penuh; suara Kirana perempuan; umur suara mengikuti umur tokoh. Tidak memakai ElevenLabs dan tidak memakai suara Google.
+## Struktur folder
 
-## Tokoh dan lokasi
+```
+realistic-documentary-explainer/
+├── README.md
+├── LICENSE
+├── THIRD_PARTY.md
+├── docs/
+│   ├── concepts/
+│   │   ├── hybrid-cinematic-narrative-film.md
+│   │   └── sepuluh-musim-setelah-hujan-plan.md
+│   └── img/              # 15 gambar referensi karakter, lokasi, properti
+├── library/              # kit upstream — fondasi, bukan produk
+├── skills/               # skill kit upstream — fondasi, bukan produk
+├── agents/               # agen pembangun kit upstream
+└── install.sh            # installer kit upstream (tidak dipakai produksi film)
+```
 
-![Taman Baca Jendela Kecil, the reading garden at the heart of the film](docs/img/lokasi-taman-baca-luar.jpg)
-
-*Taman Baca Jendela Kecil di tengah hujan — tempat cerita dimulai dan berakhir. **ILLUSTRATIVE VISUALIZATION**: ilustrasi untuk film fiksi, bukan tempat atau foto asli.*
-
-### Tokoh
-
-![Damar, 17, in his white school shirt with a backpack, inside the reading garden](docs/img/karakter-damar-17.jpg)
-
-*Damar, 17 — narator. Pendiam, jawaban singkat, mengira diam adalah ketegaran.*
-
-![Damar as an adult, about 27 — the same face, ten years later](docs/img/karakter-damar-dewasa.jpg)
-
-*Damar dewasa, sekitar 27 — gagal beasiswa, kehilangan ibu dan rumah, membuka lagi taman baca, belajar menangis dan meminta tolong.*
-
-![Kirana as a teenager — damp shoulder-length hair, white shirt, dark blue skirt, brown backpack](docs/img/karakter-kirana-remaja.jpg)
-
-*Kirana remaja — rambut hitam sebahu, kemeja putih, rok biru tua, ransel cokelat. Membaca halaman terakhir buku lebih dulu; buku catatan kuning berisi daftar impiannya.*
-
-![Kirana as an adult, about 27 — the same face, longer hair, white dress](docs/img/karakter-kirana-dewasa.jpg)
-
-*Kirana dewasa — kembali sebagai guru sekolah dasar, sepuluh tahun kemudian.*
-
-![Ibu Ratna — hair tied simply, reading glasses slipped down her nose, shelving books](docs/img/karakter-ibu-ratna.jpg)
-
-*Ibu Ratna — pengelola taman baca. Hangat, humoris, menyembunyikan sakitnya agar Damar tidak berhenti mengejar masa depan.*
-
-![Pak Hadi — the neighbour who fixes the leaking roof](docs/img/karakter-pak-hadi.jpg)
-
-*Pak Hadi — tetangga yang membantu memperbaiki atap bocor dan menemani Damar ngobrol.*
-
-![Rafi — about 8, reading a picture book on a mat](docs/img/karakter-rafi.jpg)
-
-*Rafi — anak pertama yang meminta taman baca dibuka lagi.*
-
-![Fajar — about 8, holding his drawing of a six-legged cat](docs/img/karakter-fajar.jpg)
-
-*Fajar — lebih suka menggambar daripada membaca; kucing berkaki enamnya jadi motif film.*
-
-Semua gambar di atas adalah **ILLUSTRATIVE VISUALIZATION** / **DRAMATIZED REENACTMENT** — ilustrasi untuk film fiksi, bukan foto asli dan bukan materi arsip. Satu cacat yang diketahui: tulisan kecil di latar beberapa gambar kurang sempurna (misalnya papan bisa terbaca "Taman Baca Desa", bukan "Jendela Kecil").
-
-### Lokasi dan properti
-
-![The reading room inside — wooden shelves, long tables, the big window onto the mango tree and the rain](docs/img/lokasi-ruang-baca-dalam.jpg)
-
-*Ruang baca dalam — rak kayu, meja panjang, jendela besar menghadap pohon mangga dan hujan.*
-
-![The window in the rain — the film's key shot, with a book, glasses and warm tea](docs/img/lokasi-jendela-hujan.jpg)
-
-*Jendela di tengah hujan — gambar kunci film.*
-
-![Kirana's yellow notebook, with handwritten notes](docs/img/properti-buku-kuning.jpg)
-
-*Buku kuning Kirana.*
-
-![The pale blue bookmark with a small umbrella](docs/img/properti-pembatas-biru.jpg)
-
-*Pembatas buku biru bergambar payung: "Jangan berhenti membaca hanya karena satu cerita sudah selesai."*
-
-![Ibu's red notebook on the wooden table](docs/img/properti-buku-merah-ibu.jpg)
-
-*Buku merah Ibu — berisi nama anak-anak yang sering datang.*
-
-![Ibu Ratna's photograph in its wooden frame, beside the red notebook](docs/img/properti-foto-ibu.jpg)
-
-*Foto Ibu Ratna.*
-
-Lokasi utama lainnya: halaman depan dan jalan di depan taman baca, rumah kontrakan, rumah sakit, kamar kecil di belakang bengkel, toko perlengkapan bangunan, kedai kecil dekat taman kota, taman kecil dekat sungai tempat lamaran, dan gedung sekolah dasar dekat taman baca.
+File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini. Penghapusan total kit upstream dari repo adalah keputusan lanjutan yang belum diambil.
 
 ## Roadmap
 
@@ -150,45 +102,6 @@ Lokasi utama lainnya: halaman depan dan jalan di depan taman baca, rumah kontrak
 - [ ] Paket 3–26 (belum dibangun; 2–3 paket sekali, sesudah paket sebelumnya dinilai)
 - [ ] Desain suara dan musik final (musik prosedural, mixing akhir)
 - [ ] Finalisasi dan verifikasi film utuh (~90 menit, perkiraan)
-
-## Struktur folder
-
-```
-realistic-documentary-explainer/
-├── README.md
-├── LICENSE
-├── THIRD_PARTY.md
-├── docs/
-│   ├── concepts/
-│   │   ├── hybrid-cinematic-narrative-film.md   # konsep visual film
-│   │   └── sepuluh-musim-setelah-hujan-plan.md  # rencana cerita
-│   └── img/
-│       ├── lokasi-taman-baca-luar.jpg           # taman baca di tengah hujan
-│       ├── lokasi-ruang-baca-dalam.jpg
-│       ├── lokasi-jendela-hujan.jpg
-│       ├── karakter-damar-17.jpg
-│       ├── karakter-damar-dewasa.jpg
-│       ├── karakter-kirana-remaja.jpg
-│       ├── karakter-kirana-dewasa.jpg
-│       ├── karakter-ibu-ratna.jpg
-│       ├── karakter-pak-hadi.jpg
-│       ├── karakter-rafi.jpg
-│       ├── karakter-fajar.jpg
-│       ├── properti-buku-kuning.jpg
-│       ├── properti-buku-merah-ibu.jpg
-│       ├── properti-pembatas-biru.jpg
-│       └── properti-foto-ibu.jpg
-├── library/        # kit upstream (papercut/Remotion) — fondasi, bukan produk
-├── skills/         # skill kit upstream — fondasi, bukan produk
-├── agents/         # agen pembangun kit upstream
-├── install.sh      # installer kit upstream (tidak dipakai produksi film)
-└── harnesses.sh
-```
-
-File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket
-laptop — dikerjakan dan disimpan di luar repo ini, jadi tidak tercantum di
-atas. Penghapusan total kit upstream dari repo adalah keputusan lanjutan yang
-belum diambil.
 
 ## Lisensi
 
