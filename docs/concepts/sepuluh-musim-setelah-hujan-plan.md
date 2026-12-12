@@ -2,8 +2,12 @@
 
 Plan for the feature-length fiction film based on the script
 *Sepuluh Musim Setelah Hujan* (Damar and Kirana, Taman Baca Jendela Kecil).
-Status: **PLAN — no video has been rendered yet.** Every number below is
-counted from the script file; nothing here is a claim of finished work.
+Status: **PRODUKSI — demo 60 detik (v3) dan contoh dialog 1 menit sudah selesai
+dan disetujui; paket 1–2 (adegan 1–53) sedang di-render ulang (12 Des 2026).**
+Catatan produksi (12 Des 2026): durasi di dokumen ini dihitung dari rencana
+150 kata/menit, sedangkan tempo suara terkunci yang terukur adalah ~120–135
+kata/menit, sehingga durasi film diperkirakan ~90 menit. Naskah produksi
+adalah 671 adegan bernomor (bukan 38 adegan berjudul di dokumen ini).
 
 - Script: Prologue + 12 sections + Epilogue, 38 titled scenes.
 - Narration: **11,137 words** → **74.2 minutes at 150 words/minute,
