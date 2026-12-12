@@ -18,6 +18,15 @@ learns to stop waiting, and finally meets Kirana again as an adult. The film
 follows the script word for word: Prologue + 12 sections + Epilogue, 11,137
 words of narration, about 70–74 minutes at the planned narration pace.
 
+## Catatan produksi (12 Des 2026)
+
+Film ini dibuat sebagai animasi 3D Blender bergaya low-poly (Eevee,
+1920×1080, 30 fps), bukan dengan kit Remotion/papercut. Tempo narasi yang
+terukur dari suara terkunci adalah ~120–135 kata/menit, sehingga durasi film
+diperkirakan ~90 menit, bukan 70–74 menit seperti hitungan rencana 150–160
+kata/menit di bawah. Angka-angka rencana di dokumen ini dipertahankan sebagai
+riwayat, dan angka terukur yang berlaku ada di README.
+
 ## Composition target
 
 A creative target, not a mandatory standard. The mix is different from the
