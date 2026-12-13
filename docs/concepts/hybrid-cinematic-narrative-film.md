@@ -38,10 +38,11 @@ sesuai kebutuhan cerita, dengan komposisi rancangan awal:
 Peta geografis tidak dipaksakan, karena cerita tidak bergantung pada lokasi
 geografis tertentu.
 
-Wujud "realistis" pada produksi saat ini adalah **animasi 3D Blender low-poly
-yang konsisten** (Eevee, 1920×1080, 30 fps) — tokoh dan lokasi dibangun sekali
-sebagai pustaka bersama dan dipakai ulang. Ini **bukan fotorealistis manusia**,
-dan repo ini tidak mengklaim fotorealistis. Yang dipenuhi penuh adalah struktur
+Wujud "realistis" pada produksi saat ini adalah **adegan sinematik yang
+dibangun dari aset visual konsisten** — tokoh dan lokasi dibuat sekali sebagai
+pustaka bersama dan dipakai ulang di semua bagian, disusun dan dianimasikan
+dengan Remotion (1920×1080, 30 fps). Ini **bukan fotorealistis manusia**, dan
+repo ini tidak mengklaim fotorealistis. Yang dipenuhi penuh adalah struktur
 konsepnya: campuran adegan sinematik, close-up properti, parallax kenangan,
 motion graphics penanda musim, transisi sinematik, dan konsistensi karakter
 serta properti di seluruh film.
@@ -122,9 +123,10 @@ Tempat dan properti juga harus konsisten, terutama:
 Langkah produksi yang tepat adalah membuat *Visual Bible* terlebih dahulu,
 kemudian storyboard dan uji video 60–90 detik dari adegan pembuka. Setelah
 karakter, kamera, pencahayaan, suara, dan kualitas visualnya sudah konsisten,
-barulah diterapkan ke seluruh 670 adegan. Syarat itu sudah terpenuhi: demo v3
-(61,1 detik), contoh dialog 1 menit Ibu Ratna–Damar, dan paket 1–2 (adegan
-1–53, 6 menit 40 detik) sudah jadi dan dinilai pemilik.
+barulah diterapkan ke seluruh 670 adegan. Uji itu sudah pernah terpenuhi pada jalur 3D sebelumnya: demo v3 (61,1 detik),
+contoh dialog 1 menit Ibu Ratna–Damar, dan paket 1–2 (adegan 1–53, 6 menit 40
+detik) sudah jadi dan dinilai pemilik. Pada metode Remotion, uji yang sama
+diulang untuk bagian pertama sebelum diterapkan ke seluruh film.
 
 ## Format dan suara
 
@@ -148,9 +150,10 @@ Fondasi yang dipakai untuk film ini:
 
 | Komponen | Kegunaan untuk film ini |
 | --- | --- |
-| Remotion | Penyusunan dan penggabungan adegan |
+| Remotion | Mesin produksi utama: penyusunan, animasi, dan penggabungan adegan di latar belakang/cloud, landscape, per bagian |
 | Cinematic Camera | Pergerakan kamera |
-| 3D / Blender | Pembuatan lingkungan dan karakter 3D |
+| Aset visual konsisten | Karakter dan lingkungan dibuat sekali sebagai pustaka bersama, dipakai ulang di semua bagian |
+| 3D / Blender | Ditunda: jalur render laptop menunggu laptop gaming (lihat Status produksi) |
 | Parallax | Menghidupkan foto dan objek |
 | Motion Graphics | Judul, timeline, dan tipografi |
 | Audio pipeline | Narasi, musik, dan efek suara |
@@ -165,23 +168,46 @@ Dua catatan jujur:
   dramatisasi (reenactment) dengan penyesuaian label fiksi apabila diperlukan.
   Setiap foto asli yang dipakai harus terverifikasi lisensi atau izinnya.
 - Remotion adalah pusat penyuntingan dan komposisi, bukan mesin yang otomatis
-  menciptakan seluruh karakter dan lingkungan 3D. Aset visual tetap dibuat
-  melalui Blender atau alat pembuat gambar/video, kemudian dimasukkan ke dalam
-  proyek.
+  menciptakan seluruh karakter dan lingkungan. Aset visual tetap harus dibuat
+  konsisten sekali (karakter, lokasi, properti) lalu dipakai ulang; Remotion
+  yang menganimasikan, menyusun, dan me-render-nya per bagian di latar
+  belakang.
+
+## Metode produksi (keputusan pemilik 13 Des 2026)
+
+Cara membuat film ini mengikuti cara kerja serial akun 0 pemilik: **produksi
+Remotion di latar belakang/cloud, landscape 16:9, otomatis lanjut meskipun
+browser ditutup, dipecah per bagian** — tidak harus langsung jadi satu film
+utuh. Setiap bagian selesai, ditonton dan dinilai pemilik, lalu lanjut bagian
+berikutnya; di akhir bagian-bagian itu digabung menjadi satu film.
+
+Ini **bukan paper-cut vertikal TikTok** seperti serial akun 0. Konsepnya tetap
+Hybrid Cinematic Narrative Film landscape di dokumen ini — bahasa visual
+55/20/10/10/5, enam babak, konsistensi karakter dan properti — yang sama hanya
+mesin produksinya: Remotion yang bekerja di latar belakang, bukan render
+semalaman di laptop pemilik.
+
+Jalur **3D Blender / render laptop ditunda** sampai pemilik bisa membeli laptop
+gaming yang render-nya lebih cepat. Paket 1–2 versi 3D yang sudah jadi
+(12.006 frame, 6 menit 40 detik) disimpan sebagai **arsip dan bukti** bahwa
+cerita, suara terkunci, dan gerakan tenang konsep ini bisa dibuat — bukan
+dibuang, dan bukan dilanjutkan render-nya sekarang. Perbaikan cacat 3D yang
+sempat berjalan (Kirana tembus meja, masuk tanpa membuka pintu) dihentikan atas
+perintah pemilik bersama penundaan jalur 3D ini.
 
 ## Status produksi (13 Des 2026)
 
-- Demo v3 (61,1 detik, 1.833 frame) dan contoh dialog 1 menit Ibu Ratna–Damar
-  (64,8 detik) selesai dan disetujui pemilik.
-- Paket 1–2 (adegan 1–53) selesai di-render di laptop pemilik dan disambung:
-  12.006 frame, 6 menit 40 detik, gerakan tenang yang disetujui pemilik dari
-  contoh bergerak. Dua cacat ditangkap pemilik saat menonton gabungan — Kirana
-  tembus meja dan masuk tanpa membuka pintu — dan sedang diperbaiki; contoh
-  bergerak perbaikan dinilai dulu sebelum potongan yang terkena di-render ulang.
-- Film diproduksi dalam 26 paket momen alami @ ~3 menit, render antre satu-satu
-  di laptop, 2–3 paket sekali sesudah paket sebelumnya dinilai.
-- Aturan keras: tidak ada paket yang berangkat ke laptop sebelum contoh
-  bergeraknya ditonton dan disetujui pemilik; lembar kontak foto diam tidak
+- Konsep Hybrid Cinematic Narrative Film ditetapkan pemilik; metode produksi
+  Remotion landscape latar belakang per bagian ditetapkan pemilik 13 Des 2026.
+- Arsip jalur 3D: demo v3 (61,1 detik, 1.833 frame), contoh dialog 1 menit Ibu
+  Ratna–Damar (64,8 detik), dan paket 1–2 (adegan 1–53, 12.006 frame, 6 menit
+  40 detik, gerakan tenang disetujui pemilik dari contoh bergerak) selesai dan
+  disimpan sebagai arsip/bukti. Render 3D berikutnya ditunda menunggu laptop
+  gaming.
+- Berikutnya: bagian pertama versi Remotion landscape sebagai uji 60–90 detik
+  konsep ini, dinilai pemilik sebelum diterapkan ke bagian-bagian berikutnya.
+- Aturan keras tetap: tidak ada bagian yang dilanjutkan sebelum contoh/bagian
+  sebelumnya ditonton dan disetujui pemilik; lembar kontak foto diam tidak
   cukup.
 
 Rencana cerita per bagian ada di

@@ -5,11 +5,11 @@ Rencana film fiksi panjang berdasarkan naskah *Sepuluh Musim Setelah Hujan*
 [Hybrid Cinematic Narrative Film](hybrid-cinematic-narrative-film.md) yang
 ditetapkan pemilik pada 13 Des 2026.
 
-Status: **PRODUKSI — demo v3 dan contoh dialog 1 menit selesai dan disetujui;
-paket 1–2 (adegan 1–53) selesai di-render dan disambung (12.006 frame,
-6 menit 40 detik); dua cacat yang ditangkap pemilik (Kirana tembus meja, masuk
-tanpa membuka pintu) sedang diperbaiki dengan contoh bergerak dulu sebelum
-render ulang potongan yang terkena (13 Des 2026).**
+Status: **PRODUKSI — konsep Hybrid Cinematic Narrative Film dengan metode
+Remotion landscape di latar belakang per bagian, seperti cara kerja serial
+akun 0 pemilik (keputusan 13 Des 2026). Jalur 3D Blender/render laptop ditunda
+menunggu laptop gaming; paket 1–2 versi 3D yang sudah jadi (12.006 frame,
+6 menit 40 detik) disimpan sebagai arsip/bukti, bukan dilanjutkan sekarang.**
 
 - Naskah produksi: 670 adegan cerita + CTA (671 adegan bernomor),
   11.058 kata narasi menurut catatan naskah, tersusun sebagai Hook, Prolog,
@@ -107,24 +107,28 @@ payung; buku catatan merah Ibu; foto Ibu di meja kecil; jendela dan hujan.
 
 1. **Visual Bible dan uji dulu:** referensi tetap karakter/lokasi, storyboard,
    dan uji video 60–90 detik dari adegan pembuka sebelum diterapkan ke seluruh
-   670 adegan. Sudah terpenuhi: demo v3, contoh dialog 1 menit, paket 1–2.
-2. **Paket momen alami:** film dikerjakan dalam 26 paket @ ~3 menit mengikuti
-   urutan naskah, 2–3 paket sekali, sesudah paket sebelumnya ditonton dan
-   dinilai pemilik. Contoh bergerak wajib disetujui sebelum paket berangkat ke
-   laptop untuk di-render.
+   670 adegan. Uji versi 3D sudah pernah terpenuhi (demo v3, dialog 1 menit,
+   paket 1–2, kini arsip); uji yang sama diulang untuk bagian pertama versi
+   Remotion.
+2. **Per bagian, di latar belakang:** film dipecah per bagian mengikuti urutan
+   naskah dan dikerjakan Remotion di latar belakang/cloud secara landscape,
+   otomatis lanjut meskipun browser ditutup — seperti serial akun 0, tetapi
+   konsepnya Hybrid Cinematic, bukan paper-cut vertikal. Setiap bagian selesai
+   ditonton dan dinilai pemilik sebelum lanjut bagian berikutnya.
 3. **Audio dulu:** dialog dan narasi direkam dari naskah, durasi tiap baris
-   diukur, jumlah frame adegan dikunci dari durasi audio itu.
-4. **Render antre di laptop** per potongan ~1 menit, verifikasi jumlah frame,
-   rakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
+   diukur, durasi adegan dikunci dari durasi audio itu.
+4. **Gabung di akhir:** bagian-bagian final digabung menjadi satu film utuh
+   sesudah semuanya dinilai. Jalur 3D Blender/render laptop ditunda menunggu
+   laptop gaming; arsip paket 1–2 3D tidak dilanjutkan render-nya sekarang.
 5. **Finalisasi:** desain suara dan musik final (piano lembut, string
    orchestral, ambient cinematic; SFX hujan, langkah kaki, halaman buku, bel
    pintu, suasana taman baca), QA, dan verifikasi film utuh.
 
 ## Batas jujur
 
-- Wujud "realistis" produksi saat ini adalah animasi 3D Blender low-poly yang
-  konsisten, bukan fotorealistis manusia. Repo ini tidak mengklaim
-  fotorealistis.
+- Wujud "realistis" produksi saat ini adalah adegan sinematik dari aset visual
+  konsisten yang dianimasikan Remotion, bukan fotorealistis manusia. Repo ini
+  tidak mengklaim fotorealistis.
 - Proporsi teknik 55/20/10/10/5 adalah rancangan kreatif awal, bukan hasil
   terukur per paket.
 - Cerita ini fiksi. Tidak ada visual film ini yang boleh dilabeli sebagai

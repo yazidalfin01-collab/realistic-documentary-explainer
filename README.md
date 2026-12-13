@@ -20,7 +20,7 @@ Tokoh: **Damar** (narator; pendiam, mengira diam adalah ketegaran), **Kirana** (
 
 Naskahnya mengikuti teks cerita kata demi kata. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli.
 
-Status 13 Des 2026: konsep Hybrid Cinematic Narrative Film ditetapkan pemilik. Paket 1–2 selesai di-render di laptop dan disambung (6 menit 40 detik); dua cacat yang ditangkap pemilik saat menonton gabungan — Kirana tembus meja dan masuk tanpa membuka pintu — sedang diperbaiki, contoh bergerak dulu sebelum render ulang potongan yang terkena.
+Status 13 Des 2026: konsep Hybrid Cinematic Narrative Film ditetapkan pemilik, dengan metode produksi Remotion landscape di latar belakang per bagian seperti serial akun 0 pemilik — otomatis lanjut meskipun browser ditutup. Ini bukan paper-cut vertikal TikTok; konsepnya tetap Hybrid Cinematic landscape. Jalur 3D Blender/render laptop ditunda menunggu laptop gaming; paket 1–2 versi 3D yang sudah jadi (6 menit 40 detik) disimpan sebagai arsip/bukti, bukan dilanjutkan sekarang.
 
 ## Format
 
@@ -31,11 +31,11 @@ Status 13 Des 2026: konsep Hybrid Cinematic Narrative Film ditetapkan pemilik. P
 | Frame rate | 30 fps |
 | Durasi | Target konsep ~70 menit; terukur produksi ~90 menit (tempo suara terkunci ~120–135 kata/menit) |
 | Gaya visual | Hybrid Cinematic Narrative Film |
-| Teknik | Adegan sinematik 55%, close-up/detail 20%, parallax 2.5D 10%, motion graphics/timeline 10%, transisi sinematik 5%; wujud produksi animasi 3D Blender low-poly konsisten (bukan fotorealistis), Eevee 8 sampel |
+| Teknik | Adegan sinematik 55%, close-up/detail 20%, parallax 2.5D 10%, motion graphics/timeline 10%, transisi sinematik 5%; aset visual konsisten dibuat sekali dan dipakai ulang, bukan fotorealistis |
 | Suara | Narasi + dialog Bahasa Indonesia (edge-tts: ArdiNeural + GadisNeural, profil tiap tokoh dikunci) |
 | Naskah | 670 adegan cerita + CTA (671 adegan bernomor), 11.058 kata narasi, enam babak: kehangatan-pertemuan, perpisahan-kehilangan, kebangkitan-pertumbuhan, kepulangan Kirana, cinta-kehidupan baru, epilog |
-| Paket | 26 paket momen alami @ ~3 menit; 2–3 paket sekali, sesudah paket sebelumnya dinilai |
-| Render | Laptop (Blender 5.3.1, GeForce 940MX), per potongan ~1 menit, MP4 dirakit otomatis; paket di atas 95 MB di-encode ulang lebih padat tanpa render ulang |
+| Bagian | Dipecah per bagian mengikuti urutan naskah; bagian berikutnya sesudah bagian sebelumnya ditonton dan dinilai |
+| Produksi | Remotion landscape di latar belakang/cloud seperti serial akun 0, otomatis lanjut meskipun browser ditutup; jalur 3D Blender/render laptop ditunda menunggu laptop gaming |
 
 ## What is in the box
 
@@ -54,15 +54,15 @@ Repo ini adalah **kerangka konsep dan produksi film**, bukan kode filmnya. Alur 
 1. **Baca konsep** di `docs/concepts/` — pahami gaya Hybrid Cinematic dan rencana cerita.
 2. **Baca gambar referensi** di `docs/img/` — inilah wajah dan tempat yang harus konsisten di semua adegan.
 3. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
-4. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
-5. **Render di laptop.** Paket dikirim sebagai ZIP (adegan + audio final + `ANTRI-RENDER.bat`); laptop me-render per potongan ~1 menit, memverifikasi jumlah frame, merakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
+4. **Contoh bergerak dulu.** Sebelum bagian berikutnya dikerjakan, contoh/bagian yang sudah jadi ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
+5. **Produksi Remotion di latar belakang.** Setiap bagian dikerjakan Remotion secara landscape di latar belakang/cloud dan otomatis lanjut meskipun browser ditutup, seperti serial akun 0 pemilik — tetapi konsepnya Hybrid Cinematic, bukan paper-cut vertikal. Bagian-bagian final digabung menjadi satu film utuh. Jalur 3D Blender/render laptop ditunda menunggu laptop gaming.
 
 ## Prinsip yang tidak boleh dilanggar
 
 - **Konsistensi tokoh dan lokasi.** Setiap tokoh dan lokasi punya satu referensi visual tetap; kalau tokoh menua, perubahannya disengaja dan dilacak.
 - **Suara terkunci, Bahasa Indonesia saja.** Hanya edge-tts ArdiNeural/GadisNeural dengan profil yang sudah dikunci; tidak memakai ElevenLabs dan tidak memakai suara Google.
 - **Tanpa subtitle terbakar.** Gambar film bersih; file subtitle disimpan terpisah untuk subtitle YouTube yang bisa dinyalakan/dimatikan.
-- **Contoh bergerak disetujui dulu sebelum paket render.** Tidak ada paket yang berangkat ke laptop sebelum contoh bergeraknya dinilai.
+- **Contoh bergerak disetujui dulu sebelum lanjut bagian berikutnya.** Tidak ada bagian yang dilanjutkan sebelum contoh/bagian sebelumnya dinilai.
 - **Jangan auto-resume job yang dibatalkan.** Resume hanya manual dan eksplisit.
 - **Jangan sentuh Akun 1.** Akun 1 hanya untuk perbandingan, tidak pernah jadi target.
 
@@ -80,7 +80,7 @@ realistic-documentary-explainer/
     └── img/              # 15 gambar referensi karakter, lokasi, properti
 ```
 
-File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini. Kit upstream (library/, skills/, agents/, install.sh dan file kit lainnya) sudah dihapus total dari repo pada 12 Des 2026 atas perintah pemilik, supaya repo ini hanya berisi film Sepuluh Musim Setelah Hujan.
+File produksi filmnya — naskah 670 adegan + CTA, aset visual konsisten, proyek Remotion, audio, dan arsip paket 3D — dikerjakan dan disimpan di luar repo ini. Kit upstream (library/, skills/, agents/, install.sh dan file kit lainnya) sudah dihapus total dari repo pada 12 Des 2026 atas perintah pemilik, supaya repo ini hanya berisi film Sepuluh Musim Setelah Hujan.
 
 ## Roadmap
 
@@ -94,10 +94,11 @@ File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket la
 - [x] Anak-anak pengunjung taman baca dibangun (Sari, Budi, Lala, Rizki)
 - [x] Hapus total kit upstream dari repo (12 Des 2026 — repo kini hanya berisi film)
 - [x] Konsep Hybrid Cinematic Narrative Film ditetapkan pemilik (13 Des 2026)
-- [x] Paket 1–2 selesai di-render dan disambung (adegan 1–53, 12.006 frame, 6 menit 40 detik — 13 Des 2026)
-- [ ] Perbaikan dua cacat paket 2 (Kirana tembus meja, masuk tanpa membuka pintu — contoh bergerak dulu sebelum render ulang potongan terkena)
+- [x] Paket 1–2 versi 3D selesai dan disambung (adegan 1–53, 12.006 frame, 6 menit 40 detik — disimpan sebagai arsip/bukti, 13 Des 2026)
+- [x] Metode produksi Remotion landscape latar belakang per bagian ditetapkan pemilik; jalur 3D/render laptop ditunda menunggu laptop gaming (13 Des 2026)
+- [ ] Uji bagian pertama versi Remotion (60–90 detik) dinilai pemilik
 - [ ] Storyboard/daftar aksi per paket (dibuat saat paketnya tiba)
-- [ ] Paket 3–26 (belum dibangun; 2–3 paket sekali, sesudah paket sebelumnya dinilai)
+- [ ] Bagian-bagian berikutnya versi Remotion (sesudah bagian sebelumnya ditonton dan dinilai)
 - [ ] Desain suara dan musik final (musik prosedural, mixing akhir)
 - [ ] Finalisasi dan verifikasi film utuh (~90 menit, perkiraan)
 
