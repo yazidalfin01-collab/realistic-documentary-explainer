@@ -6,8 +6,7 @@ konsep sekitar 70 menit, dengan narasi sebagai pengarah cerita dan visual film
 sebagai penguat emosi. Penonton harus merasa sedang menonton film, bukan sekadar
 mendengarkan seseorang membacakan cerita.
 
-Film ini **bukan animasi paper-cut, bukan slideshow, dan bukan dokumenter
-sejarah**. Ceritanya fiksi: Damar dan Kirana di Taman Baca Jendela Kecil,
+Ceritanya fiksi: Damar dan Kirana di Taman Baca Jendela Kecil,
 janji kelingking dua remaja, sepuluh tahun berpisah, dan pertemuan kembali
 sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
 
@@ -19,7 +18,7 @@ sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
   150–160 kata/menit.
 - Terukur produksi: suara terkunci berjalan sekitar **120–135 kata/menit**,
   sehingga durasi film diperkirakan **~90 menit**. Angka terukur inilah yang
-  berlaku untuk perencanaan paket dan render; angka target konsep dipertahankan
+  berlaku untuk perencanaan bagian; angka target konsep dipertahankan
   sebagai riwayat rancangan, bukan janji durasi akhir.
 
 ## Bahasa visual
@@ -123,10 +122,7 @@ Tempat dan properti juga harus konsisten, terutama:
 Langkah produksi yang tepat adalah membuat *Visual Bible* terlebih dahulu,
 kemudian storyboard dan uji video 60–90 detik dari adegan pembuka. Setelah
 karakter, kamera, pencahayaan, suara, dan kualitas visualnya sudah konsisten,
-barulah diterapkan ke seluruh 670 adegan. Uji itu sudah pernah terpenuhi pada jalur 3D sebelumnya: demo v3 (61,1 detik),
-contoh dialog 1 menit Ibu Ratna–Damar, dan paket 1–2 (adegan 1–53, 6 menit 40
-detik) sudah jadi dan dinilai pemilik. Pada metode Remotion, uji yang sama
-diulang untuk bagian pertama sebelum diterapkan ke seluruh film.
+barulah diterapkan ke seluruh 670 adegan. Uji bagian pertama versi Remotion dilakukan dan dinilai pemilik sebelum diterapkan ke seluruh film.
 
 ## Format dan suara
 
@@ -153,7 +149,6 @@ Fondasi yang dipakai untuk film ini:
 | Remotion | Mesin produksi utama: penyusunan, animasi, dan penggabungan adegan di latar belakang/cloud, landscape, per bagian |
 | Cinematic Camera | Pergerakan kamera |
 | Aset visual konsisten | Karakter dan lingkungan dibuat sekali sebagai pustaka bersama, dipakai ulang di semua bagian |
-| 3D / Blender | Ditunda: jalur render laptop menunggu laptop gaming (lihat Status produksi) |
 | Parallax | Menghidupkan foto dan objek |
 | Motion Graphics | Judul, timeline, dan tipografi |
 | Audio pipeline | Narasi, musik, dan efek suara |
@@ -161,12 +156,7 @@ Fondasi yang dipakai untuk film ini:
 
 Dua catatan jujur:
 
-- Repo ini awalnya dirancang untuk dokumenter sejarah dan dunia nyata, dengan
-  label seperti `ARCHIVAL MATERIAL` dan `HISTORICAL RECONSTRUCTION`. Naskah
-  Damar dan Kirana adalah cerita fiksi, jadi visual buatan tidak boleh diberi
-  label seolah-olah arsip sejarah asli. Mode yang tepat adalah adegan
-  dramatisasi (reenactment) dengan penyesuaian label fiksi apabila diperlukan.
-  Setiap foto asli yang dipakai harus terverifikasi lisensi atau izinnya.
+- Cerita ini fiksi: visual buatan tidak boleh dilabeli sebagai arsip atau foto asli. Setiap foto asli yang dipakai harus terverifikasi lisensi atau izinnya.
 - Remotion adalah pusat penyuntingan dan komposisi, bukan mesin yang otomatis
   menciptakan seluruh karakter dan lingkungan. Aset visual tetap harus dibuat
   konsisten sekali (karakter, lokasi, properti) lalu dipakai ulang; Remotion
@@ -175,35 +165,20 @@ Dua catatan jujur:
 
 ## Metode produksi (keputusan pemilik 13 Des 2026)
 
-Cara membuat film ini mengikuti cara kerja serial akun 0 pemilik: **produksi
+Cara membuat film ini: **produksi
 Remotion di latar belakang/cloud, landscape 16:9, otomatis lanjut meskipun
 browser ditutup, dipecah per bagian** — tidak harus langsung jadi satu film
 utuh. Setiap bagian selesai, ditonton dan dinilai pemilik, lalu lanjut bagian
 berikutnya; di akhir bagian-bagian itu digabung menjadi satu film.
 
-Ini **bukan paper-cut vertikal TikTok** seperti serial akun 0. Konsepnya tetap
-Hybrid Cinematic Narrative Film landscape di dokumen ini — bahasa visual
-55/20/10/10/5, enam babak, konsistensi karakter dan properti — yang sama hanya
-mesin produksinya: Remotion yang bekerja di latar belakang, bukan render
-semalaman di laptop pemilik.
+Konsepnya tetap Hybrid Cinematic Narrative Film landscape di dokumen ini — bahasa visual 55/20/10/10/5, enam babak, konsistensi karakter dan properti.
 
-Jalur **3D Blender / render laptop ditunda** sampai pemilik bisa membeli laptop
-gaming yang render-nya lebih cepat. Paket 1–2 versi 3D yang sudah jadi
-(12.006 frame, 6 menit 40 detik) disimpan sebagai **arsip dan bukti** bahwa
-cerita, suara terkunci, dan gerakan tenang konsep ini bisa dibuat — bukan
-dibuang, dan bukan dilanjutkan render-nya sekarang. Perbaikan cacat 3D yang
-sempat berjalan (Kirana tembus meja, masuk tanpa membuka pintu) dihentikan atas
-perintah pemilik bersama penundaan jalur 3D ini.
 
 ## Status produksi (13 Des 2026)
 
 - Konsep Hybrid Cinematic Narrative Film ditetapkan pemilik; metode produksi
   Remotion landscape latar belakang per bagian ditetapkan pemilik 13 Des 2026.
-- Arsip jalur 3D: demo v3 (61,1 detik, 1.833 frame), contoh dialog 1 menit Ibu
-  Ratna–Damar (64,8 detik), dan paket 1–2 (adegan 1–53, 12.006 frame, 6 menit
-  40 detik, gerakan tenang disetujui pemilik dari contoh bergerak) selesai dan
-  disimpan sebagai arsip/bukti. Render 3D berikutnya ditunda menunggu laptop
-  gaming.
+- Arsip yang ditunda: paket 1–2 versi 3D Blender low-poly yang sudah jadi (adegan 1–53, 12.006 frame, 6 menit 40 detik) disimpan sebagai arsip/bukti dan tidak dilanjutkan sampai pemilik bisa membeli laptop gaming dari hasil video. Ini satu-satunya penyebutan jalur itu di repo; identitas dan metode film sekarang adalah Hybrid Cinematic dengan produksi Remotion latar belakang.
 - Berikutnya: bagian pertama versi Remotion landscape sebagai uji 60–90 detik
   konsep ini, dinilai pemilik sebelum diterapkan ke bagian-bagian berikutnya.
 - Aturan keras tetap: tidak ada bagian yang dilanjutkan sebelum contoh/bagian

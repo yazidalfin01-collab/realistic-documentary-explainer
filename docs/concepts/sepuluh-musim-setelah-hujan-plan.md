@@ -5,11 +5,7 @@ Rencana film fiksi panjang berdasarkan naskah *Sepuluh Musim Setelah Hujan*
 [Hybrid Cinematic Narrative Film](hybrid-cinematic-narrative-film.md) yang
 ditetapkan pemilik pada 13 Des 2026.
 
-Status: **PRODUKSI — konsep Hybrid Cinematic Narrative Film dengan metode
-Remotion landscape di latar belakang per bagian, seperti cara kerja serial
-akun 0 pemilik (keputusan 13 Des 2026). Jalur 3D Blender/render laptop ditunda
-menunggu laptop gaming; paket 1–2 versi 3D yang sudah jadi (12.006 frame,
-6 menit 40 detik) disimpan sebagai arsip/bukti, bukan dilanjutkan sekarang.**
+Status: **PRODUKSI — konsep Hybrid Cinematic Narrative Film dengan metode Remotion landscape di latar belakang per bagian (keputusan pemilik 13 Des 2026).**
 
 - Naskah produksi: 670 adegan cerita + CTA (671 adegan bernomor),
   11.058 kata narasi menurut catatan naskah, tersusun sebagai Hook, Prolog,
@@ -107,19 +103,15 @@ payung; buku catatan merah Ibu; foto Ibu di meja kecil; jendela dan hujan.
 
 1. **Visual Bible dan uji dulu:** referensi tetap karakter/lokasi, storyboard,
    dan uji video 60–90 detik dari adegan pembuka sebelum diterapkan ke seluruh
-   670 adegan. Uji versi 3D sudah pernah terpenuhi (demo v3, dialog 1 menit,
-   paket 1–2, kini arsip); uji yang sama diulang untuk bagian pertama versi
-   Remotion.
+   670 adegan. Uji bagian pertama versi Remotion dinilai pemilik sebelum diterapkan ke seluruh film.
 2. **Per bagian, di latar belakang:** film dipecah per bagian mengikuti urutan
    naskah dan dikerjakan Remotion di latar belakang/cloud secara landscape,
-   otomatis lanjut meskipun browser ditutup — seperti serial akun 0, tetapi
-   konsepnya Hybrid Cinematic, bukan paper-cut vertikal. Setiap bagian selesai
+   otomatis lanjut meskipun browser ditutup. Setiap bagian selesai
    ditonton dan dinilai pemilik sebelum lanjut bagian berikutnya.
 3. **Audio dulu:** dialog dan narasi direkam dari naskah, durasi tiap baris
    diukur, durasi adegan dikunci dari durasi audio itu.
 4. **Gabung di akhir:** bagian-bagian final digabung menjadi satu film utuh
-   sesudah semuanya dinilai. Jalur 3D Blender/render laptop ditunda menunggu
-   laptop gaming; arsip paket 1–2 3D tidak dilanjutkan render-nya sekarang.
+   sesudah semuanya dinilai.
 5. **Finalisasi:** desain suara dan musik final (piano lembut, string
    orchestral, ambient cinematic; SFX hujan, langkah kaki, halaman buku, bel
    pintu, suasana taman baca), QA, dan verifikasi film utuh.
@@ -132,4 +124,4 @@ payung; buku catatan merah Ibu; foto Ibu di meja kecil; jendela dan hujan.
 - Proporsi teknik 55/20/10/10/5 adalah rancangan kreatif awal, bukan hasil
   terukur per paket.
 - Cerita ini fiksi. Tidak ada visual film ini yang boleh dilabeli sebagai
-  materi arsip sejarah asli.
+  materi arsip atau foto asli.
