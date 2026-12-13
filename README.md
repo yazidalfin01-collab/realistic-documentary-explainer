@@ -1,14 +1,12 @@
 # Sepuluh Musim Setelah Hujan
 
-Film fiksi panjang — **Sepuluh Musim Setelah Hujan**, cerita Damar dan Kirana di Taman Baca Jendela Kecil. Animasi 3D Blender bergaya low-poly, satu film naratif landscape untuk YouTube: janji kelingking dua remaja, sepuluh tahun berpisah, dan pertemuan kembali sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
+Film fiksi panjang — **Sepuluh Musim Setelah Hujan**, cerita Damar dan Kirana di Taman Baca Jendela Kecil. Konsepnya **HYBRID CINEMATIC NARRATIVE FILM**: film drama sinematik realistis dengan narasi sebagai pengarah cerita dan visual film sebagai penguat emosi. Janji kelingking dua remaja, sepuluh tahun berpisah, dan pertemuan kembali sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
 
 ![Taman Baca Jendela Kecil di tengah hujan — tempat cerita dimulai dan berakhir](docs/img/lokasi-taman-baca-luar.jpg)
 
 ![Jendela di tengah hujan — gambar kunci film](docs/img/lokasi-jendela-hujan.jpg)
 
-*Demo v3 (61,1 detik, 1.833 frame) dan contoh dialog 1 menit Ibu Ratna–Damar (64,8 detik) sudah jadi dan disetujui.*
-
-*Gambar di repo ini adalah **ILLUSTRATIVE VISUALIZATION** untuk film fiksi, bukan foto asli atau materi arsip. Satu cacat yang diketahui: tulisan kecil di latar beberapa gambar referensi kurang sempurna (misalnya papan bisa terbaca "Taman Baca Desa", bukan "Jendela Kecil").*
+*Gambar di repo ini adalah ilustrasi visual untuk film fiksi, bukan foto asli atau materi arsip. Satu cacat yang diketahui: tulisan kecil di latar beberapa gambar referensi kurang sempurna (misalnya papan bisa terbaca "Taman Baca Desa", bukan "Jendela Kecil").*
 
 ## Filmnya
 
@@ -20,7 +18,7 @@ Tokoh: **Damar** (narator; pendiam, mengira diam adalah ketegaran), **Kirana** (
 
 Naskahnya mengikuti teks cerita kata demi kata. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli.
 
-Status 12 Des 2026: paket 1–2 (adegan 1–53) sedang di-render ulang di laptop dengan mesin gerakan v2.
+Status 13 Des 2026: konsep Hybrid Cinematic Narrative Film dan metode produksi Remotion landscape di latar belakang per bagian ditetapkan pemilik — otomatis lanjut meskipun browser ditutup, dipecah per bagian, tidak harus langsung jadi satu film utuh.
 
 ## Format
 
@@ -29,20 +27,20 @@ Status 12 Des 2026: paket 1–2 (adegan 1–53) sedang di-render ulang di laptop
 | Orientasi | Landscape 16:9 |
 | Resolusi | 1920 × 1080 px |
 | Frame rate | 30 fps |
-| Durasi | ~90 menit (perkiraan, dari tempo suara terukur ~120–135 kata/menit) |
+| Durasi | Target konsep ~70 menit; terukur produksi ~90 menit (tempo suara terkunci ~120–135 kata/menit) |
 | Gaya visual | Hybrid Cinematic Narrative Film |
-| Teknik | Animasi 3D Blender low-poly, Eevee 8 sampel |
+| Teknik | Adegan sinematik 55%, close-up/detail 20%, parallax 2.5D 10%, motion graphics/timeline 10%, transisi sinematik 5%; aset visual konsisten dibuat sekali dan dipakai ulang, bukan fotorealistis |
 | Suara | Narasi + dialog Bahasa Indonesia (edge-tts: ArdiNeural + GadisNeural, profil tiap tokoh dikunci) |
-| Naskah | 671 adegan (670 adegan cerita + CTA), ~11.000 kata, Prolog + Bagian I–XII + Epilog |
-| Paket | 26 paket momen alami @ ~3 menit; 2–3 paket sekali, sesudah paket sebelumnya dinilai |
-| Render | Laptop (Blender 5.3.1, GeForce 940MX), per potongan ~1 menit, MP4 dirakit otomatis; paket di atas 95 MB di-encode ulang lebih padat tanpa render ulang |
+| Naskah | 670 adegan cerita + CTA (671 adegan bernomor), 11.058 kata narasi, enam babak: kehangatan-pertemuan, perpisahan-kehilangan, kebangkitan-pertumbuhan, kepulangan Kirana, cinta-kehidupan baru, epilog |
+| Bagian | Dipecah per bagian mengikuti urutan naskah; bagian berikutnya sesudah bagian sebelumnya ditonton dan dinilai |
+| Produksi | Remotion landscape di latar belakang/cloud, otomatis lanjut meskipun browser ditutup |
 
 ## What is in the box
 
 | Bagian | Isi |
 | --- | --- |
-| `docs/concepts/hybrid-cinematic-narrative-film.md` | Konsep visual: teknik digabung sesuai kebutuhan cerita (sinematik 55%, close-up 20%, parallax 2.5D 10%, motion graphics 10%, transisi 5%) |
-| `docs/concepts/sepuluh-musim-setelah-hujan-plan.md` | Rencana cerita mengikuti naskah 671 adegan |
+| `docs/concepts/hybrid-cinematic-narrative-film.md` | Konsep resmi Hybrid Cinematic Narrative Film: bahasa visual campuran, enam babak, konsistensi karakter/properti, format dan suara |
+| `docs/concepts/sepuluh-musim-setelah-hujan-plan.md` | Rencana cerita enam babak mengikuti naskah 670 adegan + CTA |
 | `docs/img/` | 15 gambar referensi: taman baca, ruang baca, jendela hujan, Damar (remaja + dewasa), Kirana (remaja + dewasa), Ibu Ratna, Pak Hadi, Rafi, Fajar, buku kuning, buku merah Ibu, pembatas biru, foto Ibu |
 | `THIRD_PARTY.md` | Catatan materi pihak ketiga |
 | `LICENSE` | MIT (2026, Deva) |
@@ -54,22 +52,22 @@ Repo ini adalah **kerangka konsep dan produksi film**, bukan kode filmnya. Alur 
 1. **Baca konsep** di `docs/concepts/` — pahami gaya Hybrid Cinematic dan rencana cerita.
 2. **Baca gambar referensi** di `docs/img/` — inilah wajah dan tempat yang harus konsisten di semua adegan.
 3. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
-4. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
-5. **Render di laptop.** Paket dikirim sebagai ZIP (adegan + audio final + `ANTRI-RENDER.bat`); laptop me-render per potongan ~1 menit, memverifikasi jumlah frame, merakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
+4. **Contoh bergerak dulu.** Sebelum bagian berikutnya dikerjakan, contoh/bagian yang sudah jadi ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
+5. **Produksi Remotion di latar belakang.** Setiap bagian dikerjakan Remotion secara landscape di latar belakang/cloud dan otomatis lanjut meskipun browser ditutup. Bagian-bagian final digabung menjadi satu film utuh.
 
 ## Prinsip yang tidak boleh dilanggar
 
 - **Konsistensi tokoh dan lokasi.** Setiap tokoh dan lokasi punya satu referensi visual tetap; kalau tokoh menua, perubahannya disengaja dan dilacak.
 - **Suara terkunci, Bahasa Indonesia saja.** Hanya edge-tts ArdiNeural/GadisNeural dengan profil yang sudah dikunci; tidak memakai ElevenLabs dan tidak memakai suara Google.
 - **Tanpa subtitle terbakar.** Gambar film bersih; file subtitle disimpan terpisah untuk subtitle YouTube yang bisa dinyalakan/dimatikan.
-- **Contoh bergerak disetujui dulu sebelum paket render.** Tidak ada paket yang berangkat ke laptop sebelum contoh bergeraknya dinilai.
+- **Contoh bergerak disetujui dulu sebelum lanjut bagian berikutnya.** Tidak ada bagian yang dilanjutkan sebelum contoh/bagian sebelumnya dinilai.
 - **Jangan auto-resume job yang dibatalkan.** Resume hanya manual dan eksplisit.
 - **Jangan sentuh Akun 1.** Akun 1 hanya untuk perbandingan, tidak pernah jadi target.
 
 ## Struktur folder
 
 ```
-realistic-documentary-explainer/
+./
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY.md
@@ -80,7 +78,7 @@ realistic-documentary-explainer/
     └── img/              # 15 gambar referensi karakter, lokasi, properti
 ```
 
-File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini. Kit upstream (library/, skills/, agents/, install.sh dan file kit lainnya) sudah dihapus total dari repo pada 12 Des 2026 atas perintah pemilik, supaya repo ini hanya berisi film Sepuluh Musim Setelah Hujan.
+File produksi filmnya — naskah 670 adegan + CTA, aset visual konsisten, proyek Remotion, dan audio — dikerjakan dan disimpan di luar repo ini. Repo ini hanya berisi konsep, rencana cerita, dan gambar referensi film Sepuluh Musim Setelah Hujan.
 
 ## Roadmap
 
@@ -88,14 +86,11 @@ File produksi filmnya — naskah 671 adegan, script Blender, audio, dan paket la
 - [x] Naskah lengkap 671 adegan (format final diterima 11 Des 2026 — 670 adegan cerita + CTA)
 - [x] Referensi karakter dan lokasi (gambar referensi di `docs/img/`)
 - [x] Uji dengar dan kunci suara tiap tokoh (11 Des 2026 — edge-tts ArdiNeural/GadisNeural)
-- [x] Demo 60 detik v3 (61,1 detik, 1.833 frame — disetujui)
-- [x] Contoh dialog 1 menit Ibu Ratna–Damar (64,8 detik — disetujui)
-- [x] Mesin gerakan v2 (perbaikan gambar macet + tanpa subtitle terbakar; contoh bergerak 37 detik disetujui)
-- [x] Anak-anak pengunjung taman baca dibangun (Sari, Budi, Lala, Rizki)
-- [x] Hapus total kit upstream dari repo (12 Des 2026 — repo kini hanya berisi film)
-- [ ] Render ulang paket 1–2 (adegan 1–53, 12.006 frame — sedang berjalan, 12 Des 2026)
-- [ ] Storyboard/daftar aksi per paket (dibuat saat paketnya tiba)
-- [ ] Paket 3–26 (belum dibangun; 2–3 paket sekali, sesudah paket sebelumnya dinilai)
+- [x] Konsep Hybrid Cinematic Narrative Film ditetapkan pemilik (13 Des 2026)
+- [x] Metode produksi Remotion landscape latar belakang per bagian ditetapkan pemilik (13 Des 2026)
+- [ ] Uji bagian pertama versi Remotion (60–90 detik) dinilai pemilik
+- [ ] Storyboard/daftar aksi per bagian (dibuat saat bagiannya tiba)
+- [ ] Bagian-bagian berikutnya versi Remotion (sesudah bagian sebelumnya ditonton dan dinilai)
 - [ ] Desain suara dan musik final (musik prosedural, mixing akhir)
 - [ ] Finalisasi dan verifikasi film utuh (~90 menit, perkiraan)
 

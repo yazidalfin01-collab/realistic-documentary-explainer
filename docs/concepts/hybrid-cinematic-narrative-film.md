@@ -1,110 +1,189 @@
 # Hybrid Cinematic Narrative Film — Sepuluh Musim Setelah Hujan
 
-The channel's visual identity for narrative fiction film. Instead of one visual
-style for the whole film, techniques are combined per narrative need — realistic
-cinematic scenes for the main story, cinematic close-ups for emotional detail,
-2.5D parallax for memory and old photographs, motion graphics for time passing,
-and cinematic transitions between seasons. The first project built on this
-concept is the feature-length fiction film **Sepuluh Musim Setelah Hujan**
-(see [sepuluh-musim-setelah-hujan-plan.md](sepuluh-musim-setelah-hujan-plan.md)).
+Konsep resmi film ini, ditetapkan pemilik pada 13 Des 2026: **HYBRID
+CINEMATIC NARRATIVE FILM**. Film drama sinematik realistis berdurasi target
+konsep sekitar 70 menit, dengan narasi sebagai pengarah cerita dan visual film
+sebagai penguat emosi. Penonton harus merasa sedang menonton film, bukan sekadar
+mendengarkan seseorang membacakan cerita.
 
-## The story it serves
+Ceritanya fiksi: Damar dan Kirana di Taman Baca Jendela Kecil,
+janji kelingking dua remaja, sepuluh tahun berpisah, dan pertemuan kembali
+sebagai orang dewasa. Tema film ini: **menunggu bukan berarti berhenti hidup.**
 
-*Sepuluh Musim Setelah Hujan* is a work of fiction. Damar, seventeen, helps his
-mother Ibu Ratna run a small reading garden, Taman Baca Jendela Kecil. A girl
-named Kirana walks in on a rainy afternoon. Over ten years — ten seasons —
-Damar loses his mother, his home and his direction, rebuilds the reading garden,
-learns to stop waiting, and finally meets Kirana again as an adult. The film
-follows the script word for word: Prologue + 12 sections + Epilogue, 11,137
-words of narration, about 70–74 minutes at the planned narration pace.
+## Angka naskah dan durasi — target konsep vs terukur produksi
 
-## Catatan produksi (12 Des 2026)
+- Naskah produksi: **670 adegan cerita + CTA** (671 adegan bernomor),
+  **11.058 kata narasi** menurut catatan naskah.
+- Target konsep: sekitar **70 menit** pada tempo narasi rencana
+  150–160 kata/menit.
+- Terukur produksi: suara terkunci berjalan sekitar **120–135 kata/menit**,
+  sehingga durasi film diperkirakan **~90 menit**. Angka terukur inilah yang
+  berlaku untuk perencanaan bagian; angka target konsep dipertahankan
+  sebagai riwayat rancangan, bukan janji durasi akhir.
 
-Film ini dibuat sebagai animasi 3D Blender bergaya low-poly (Eevee,
-1920×1080, 30 fps), bukan dengan kit Remotion/papercut. Tempo narasi yang
-terukur dari suara terkunci adalah ~120–135 kata/menit, sehingga durasi film
-diperkirakan ~90 menit, bukan 70–74 menit seperti hitungan rencana 150–160
-kata/menit di bawah. Angka-angka rencana di dokumen ini dipertahankan sebagai
-riwayat, dan angka terukur yang berlaku ada di README.
+## Bahasa visual
 
-## Composition target
+Konsep ini tidak memakai satu teknik visual untuk semua adegan. Teknik digabung
+sesuai kebutuhan cerita, dengan komposisi rancangan awal:
 
-A creative target, not a mandatory standard. The mix is different from the
-documentary concept this repo used before, because a fiction drama needs more
-realistic scenes and close-ups and fewer maps:
+| Teknik | Proporsi usulan | Dipakai untuk |
+| --- | --- | --- |
+| Realistic cinematic scenes | 55% | Semua adegan cerita utama: karakter, lingkungan, interaksi, dan dialog |
+| Cinematic close-up dan detail | 20% | Surat Kirana, buku kuning, pembatas buku biru bergambar payung, cincin, foto Ibu, dan detail emosional lainnya |
+| 2.5D parallax | 10% | Kenangan, surat lama, foto, dan objek yang menjadi penghubung waktu |
+| Motion graphics dan timeline | 10% | Penanda perjalanan waktu, pergantian musim, perubahan tahun, dan judul setiap bagian |
+| Transisi sinematik | 5% | Pergantian musim, lompatan waktu, masuk dan keluar adegan |
 
-| Technique | Share | Used for |
-|---|---|---|
-| Realistic cinematic scenes | 55% | All main story scenes: characters, places, interaction, dialogue |
-| Cinematic close-up and detail | 20% | Letters, the yellow notebook, the blue umbrella bookmark, the ring, Ibu's photo, emotional detail |
-| 2.5D parallax | 10% | Memories, old letters, photographs, objects that connect two times |
-| Motion graphics and timeline | 10% | Markers of passing time, changing seasons and years, section titles |
-| Cinematic transitions | 5% | Season changes, time jumps, entrances and exits |
+Peta geografis tidak dipaksakan, karena cerita tidak bergantung pada lokasi
+geografis tertentu.
 
-## Format
+Wujud "realistis" pada produksi saat ini adalah **adegan sinematik yang
+dibangun dari aset visual konsisten** — tokoh dan lokasi dibuat sekali sebagai
+pustaka bersama dan dipakai ulang di semua bagian, disusun dan dianimasikan
+dengan Remotion (1920×1080, 30 fps). Ini **bukan fotorealistis manusia**, dan
+repo ini tidak mengklaim fotorealistis. Yang dipenuhi penuh adalah struktur
+konsepnya: campuran adegan sinematik, close-up properti, parallax kenangan,
+motion graphics penanda musim, transisi sinematik, dan konsistensi karakter
+serta properti di seluruh film.
 
-- Aspect ratio 16:9, 1920 × 1080, 30 FPS.
-- Narration: one adult male narrator, warm, calm and emotional.
-- Narration pace: about 150–160 words per minute. Measured from the script
-  (11,137 narration words): 74.2 minutes at 150 wpm, 69.6 minutes at 160 wpm.
-- Music: soft piano, orchestral strings and cinematic ambient.
-- Sound effects: rain, footsteps, turning book pages, doorbell, reading-garden
-  ambience.
+## Enam babak
 
-## Character consistency — the most important rule
+Konsep visual dibagi berdasarkan perjalanan emosional Damar dan Kirana:
 
-Do not generate hundreds of images with faces that keep changing. Every
-character has one fixed visual reference, used in every scene they appear in:
+1. **Babak pertama — Kehangatan dan pertemuan.** Damar membantu Ibu mengurus
+   taman baca, Ibu menyusun buku sambil berbicara dengan Damar, Kirana pertama
+   kali memasuki taman baca, pertemuan mereka di rak novel, buku catatan kuning
+   dan janji kelingking. Karakter visual hangat, nostalgis, alami, dan penuh
+   kehidupan; kamera slow dolly-in, medium shot, close-up ekspresi wajah, serta
+   detail tangan dan buku.
+2. **Babak kedua — Perpisahan dan kehilangan.** Perpisahan dengan Kirana, surat
+   yang tidak terbalas, penyakit Ibu, kegagalan beasiswa, kematian Ibu, dan
+   kehilangan rumah. Karakter visual lebih dingin, sunyi, redup, dan
+   emosional; slow motion pada momen tertentu dan close-up tangan Damar
+   menggenggam tangan Ibu. Kematian Ibu disampaikan melalui ekspresi, tangan
+   yang terlepas, dan keheningan ruangan — tidak perlu visual yang berlebihan.
+3. **Babak ketiga — Kebangkitan dan pertumbuhan.** Damar membersihkan taman
+   baca, Rafi kembali datang meminjam buku, anak-anak mulai memenuhi ruangan,
+   warga membantu memperbaiki atap, kucing berkaki enam buatan Fajar, taman baca
+   kembali ramai dan berkembang. Karakter visual perlahan berubah menjadi lebih
+   hangat, terang, hijau, dan penuh harapan; transisi warna bergerak dari
+   abu-abu kebiruan menuju warna natural dan keemasan.
+4. **Babak keempat — Kepulangan Kirana.** Salah satu bagian paling penting
+   secara sinematik: pertemuan kembali setelah sepuluh tahun harus terasa
+   emosional tetapi tidak berlebihan — close-up ponsel Damar menerima kabar
+   tentang Kirana, wajah Damar setelah melihat foto, bel pintu taman baca
+   berbunyi, kamera mengikuti Kirana memasuki ruangan, mereka saling
+   memandang, close-up ekspresi keduanya sebelum menyebut nama masing-masing.
+5. **Babak kelima — Cinta dan kehidupan baru.** Hubungan mereka tumbuh sebagai
+   dua orang dewasa: Kirana membantu mengembangkan taman baca, mereka menyusun
+   program pendidikan, Damar melamar Kirana, pernikahan sederhana di taman
+   baca, hujan turun saat foto pernikahan. Pencahayaan golden hour, warna putih
+   dan hijau, gerakan kamera yang lembut.
+6. **Babak keenam — Epilog.** Adegan terakhir kembali ke taman baca. Foto Ibu
+   masih tergantung. Anak-anak membaca. Kirana duduk di samping Damar. Kamera
+   perlahan menjauh dari jendela. Hujan masih turun. Narasi berakhir dengan:
 
-| Character | Fixed visual reference (from the script) |
-|---|---|
-| Damar, 17 | Teenager who helps his mother at the reading garden; quiet, short answers, phone in hand |
-| Damar, adult | The same person ten years later; narrator of the film; has learned to cry, to ask for help, to live without waiting |
-| Kirana, teenager | Shoulder-length black hair, white shirt with sleeves rolled to the elbow, long dark-blue skirt, heavy brown backpack; reads the last page of a book first |
-| Kirana, adult | The same person ten years later; returns in the rain; chooses Damar as an adult, not from a teenage promise |
-| Ibu Ratna | Hair tied simply, a few strands near the temples, reading glasses tilted slightly on her nose; arranges books on old wooden shelves; opens the garden window when it rains |
-| Pak Hadi | Neighbour who helps repair the garden roof when it leaks |
-| Children of the garden | Rafi (comes with his mother, learns to read), Fajar (draws rather than reads; drew a six-legged cat), and the other children who fill the room again |
+   > "Dan kali ini, aku tidak hanya bertahan. Aku benar-benar hidup."
 
-Ages, faces, clothes and props must stay consistent across all ten seasons.
-When a character ages, the change is deliberate and tracked, not accidental.
+   Kemudian layar perlahan gelap dan judul *Sepuluh Musim Setelah Hujan* muncul
+   kembali.
 
-## Places and props — also fixed
+## Konsistensi karakter dan properti — aturan terpenting
 
-- **Taman Baca Jendela Kecil**: one long room beside a rented house,
-  ivory-white walls peeling in places, three wooden bookshelves, two long
-  tables, six plastic chairs, an old fan, a big window facing a mango tree,
-  a tin roof. A wooden sign above the door, lettered by Ibu herself:
+Jangan menghasilkan 670 gambar dengan karakter yang wajahnya berubah-ubah.
+Setiap karakter punya satu referensi visual tetap, dipakai di setiap adegan
+mereka muncul; kalau karakter menua, perubahannya disengaja dan dilacak, bukan
+kecelakaan.
+
+| Karakter | Referensi visual tetap |
+| --- | --- |
+| Damar, 17 tahun | Remaja yang membantu ibunya di taman baca; pendiam, jawaban pendek, ponsel di tangan |
+| Damar, dewasa | Orang yang sama sepuluh tahun kemudian; narator film; belajar menangis, meminta tolong, dan hidup tanpa menunggu |
+| Kirana, remaja | Rambut hitam sebahu, kemeja putih lengan digulung sampai siku, rok panjang biru tua, ransel cokelat; membaca halaman terakhir buku lebih dulu |
+| Kirana, dewasa | Orang yang sama sepuluh tahun kemudian; kembali di tengah hujan; memilih Damar sebagai orang dewasa, bukan karena janji remaja |
+| Ibu Ratna | Rambut diikat sederhana, kacamata baca miring di hidung; menyusun buku di rak kayu tua; membuka jendela taman baca saat hujan |
+| Pak Hadi | Tetangga yang membantu memperbaiki atap taman baca saat bocor |
+| Anak-anak taman baca | Rafi, Fajar (lebih suka menggambar; kucing berkaki enamnya jadi motif film), dan Sari, Budi, Lala, Rizki yang mengisi ruangan lagi |
+
+Tempat dan properti juga harus konsisten, terutama:
+
+- **Taman Baca Jendela Kecil** — satu ruang panjang di samping rumah kontrakan,
+  dinding putih gading yang mengelupas di beberapa tempat, tiga rak buku kayu,
+  dua meja panjang, enam kursi plastik, kipas tua, jendela besar menghadap pohon
+  mangga, atap seng. Papan kayu di atas pintu, ditulis Ibu sendiri:
   `TAMAN BACA JENDELA KECIL`.
-- **The yellow notebook** — Kirana's notebook.
-- **The blue bookmark with an umbrella picture**.
-- **Ibu's red notebook**.
-- **Ibu's photo**, kept on a small table.
-- **The window and the rain** — the film's recurring image: rain on the
-  window, wet earth, the garden growing back.
+- **Buku catatan kuning** — buku Kirana berisi daftar impiannya.
+- **Pembatas buku biru bergambar payung.**
+- **Buku catatan merah Ibu.**
+- **Foto Ibu**, disimpan di meja kecil.
+- **Jendela dan hujan** — gambar berulang film ini: hujan di jendela, tanah
+  basah, taman baca tumbuh kembali.
 
-## Fiction labelling — do not fake an archive
+Langkah produksi yang tepat adalah membuat *Visual Bible* terlebih dahulu,
+kemudian storyboard dan uji video 60–90 detik dari adegan pembuka. Setelah
+karakter, kamera, pencahayaan, suara, dan kualitas visualnya sudah konsisten,
+barulah diterapkan ke seluruh 670 adegan. Uji bagian pertama versi Remotion dilakukan dan dinilai pemilik sebelum diterapkan ke seluruh film.
 
-This story is fiction. AI-generated visuals must **never** be labelled as if
-they were real historical archive material. The correct modes for this film are
-dramatisation / reenactment with a fiction label — staged scenes, explicitly
-identified as such. A public URL does not grant reuse rights; every real
-photograph used must have its licence or permission verified.
+## Format dan suara
 
-## How it is built
+- Format layar: 16:9, 1920 × 1080, frame rate 30 FPS.
+- Narator utama: suara laki-laki dewasa, hangat, tenang, dan emosional.
+  Produksi nyata tidak full narasi: dialog diucapkan suara tiap tokoh
+  (edge-tts Bahasa Indonesia, ArdiNeural + GadisNeural, profil tiap tokoh
+  dikunci dan umur suara mengikuti umur tokoh), narator menjadi pengarah
+  cerita di antara dialog.
+- Kecepatan narasi rencana: sekitar 150–160 kata per menit; terukur produksi
+  sekitar 120–135 kata/menit (lihat bagian durasi di atas).
+- Musik: piano lembut, string orchestral, dan ambient cinematic.
+- Efek suara: hujan, langkah kaki, halaman buku, bel pintu, dan suasana
+  taman baca.
+- Tanpa subtitle terbakar: gambar film bersih, file subtitle disimpan terpisah
+  untuk subtitle YouTube yang bisa dinyalakan/dimatikan.
 
-Remotion is the editing and compositing hub, not a machine that automatically
-creates whole characters and 3D environments. Visual assets are still made in
-Blender or an image/video tool, then brought into the project. The same
-pipeline as the rest of this repo applies: script → storyboard → voice →
-Remotion build → QA, with word-level captions and a cue sheet.
+## Penerapan ke repo dan produksi
 
-## Honest limits
+Fondasi yang dipakai untuk film ini:
 
-- No video exists yet for this film. This document and the story plan are a
-  plan, not a finished film.
-- The script's real structure is Prologue + 12 sections + Epilogue with 38
-  titled scenes. An earlier estimate of "670 scenes" could not be verified
-  from the script file and is not used here.
-- "Ten seasons" means ten years inside the story, not ten sections of the
-  script.
+| Komponen | Kegunaan untuk film ini |
+| --- | --- |
+| Remotion | Mesin produksi utama: penyusunan, animasi, dan penggabungan adegan di latar belakang/cloud, landscape, per bagian |
+| Cinematic Camera | Pergerakan kamera |
+| Aset visual konsisten | Karakter dan lingkungan dibuat sekali sebagai pustaka bersama, dipakai ulang di semua bagian |
+| Parallax | Menghidupkan foto dan objek |
+| Motion Graphics | Judul, timeline, dan tipografi |
+| Audio pipeline | Narasi, musik, dan efek suara |
+| Caption system | Subtitle yang mengikuti narasi (file terpisah, tidak dibakar ke gambar) |
+
+Dua catatan jujur:
+
+- Cerita ini fiksi: visual buatan tidak boleh dilabeli sebagai arsip atau foto asli. Setiap foto asli yang dipakai harus terverifikasi lisensi atau izinnya.
+- Remotion adalah pusat penyuntingan dan komposisi, bukan mesin yang otomatis
+  menciptakan seluruh karakter dan lingkungan. Aset visual tetap harus dibuat
+  konsisten sekali (karakter, lokasi, properti) lalu dipakai ulang; Remotion
+  yang menganimasikan, menyusun, dan me-render-nya per bagian di latar
+  belakang.
+
+## Metode produksi (keputusan pemilik 13 Des 2026)
+
+Cara membuat film ini: **produksi
+Remotion di latar belakang/cloud, landscape 16:9, otomatis lanjut meskipun
+browser ditutup, dipecah per bagian** — tidak harus langsung jadi satu film
+utuh. Setiap bagian selesai, ditonton dan dinilai pemilik, lalu lanjut bagian
+berikutnya; di akhir bagian-bagian itu digabung menjadi satu film.
+
+Konsepnya tetap Hybrid Cinematic Narrative Film landscape di dokumen ini — bahasa visual 55/20/10/10/5, enam babak, konsistensi karakter dan properti.
+
+
+## Status produksi (13 Des 2026)
+
+- Konsep Hybrid Cinematic Narrative Film ditetapkan pemilik; metode produksi
+  Remotion landscape latar belakang per bagian ditetapkan pemilik 13 Des 2026.
+- Arsip yang ditunda: paket 1–2 versi 3D Blender low-poly yang sudah jadi (adegan 1–53, 12.006 frame, 6 menit 40 detik) disimpan sebagai arsip/bukti dan tidak dilanjutkan sampai pemilik bisa membeli laptop gaming dari hasil video. Ini satu-satunya penyebutan jalur itu di repo; identitas dan metode film sekarang adalah Hybrid Cinematic dengan produksi Remotion latar belakang.
+- Berikutnya: bagian pertama versi Remotion landscape sebagai uji 60–90 detik
+  konsep ini, dinilai pemilik sebelum diterapkan ke bagian-bagian berikutnya.
+- Aturan keras tetap: tidak ada bagian yang dilanjutkan sebelum contoh/bagian
+  sebelumnya ditonton dan disetujui pemilik; lembar kontak foto diam tidak
+  cukup.
+
+Rencana cerita per bagian ada di
+[sepuluh-musim-setelah-hujan-plan.md](sepuluh-musim-setelah-hujan-plan.md).
