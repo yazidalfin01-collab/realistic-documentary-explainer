@@ -21,8 +21,17 @@ PENTING:
 - Cabang main tidak diubah oleh eksperimen ini.
 
 CARA MENJALANKAN SAMPEL KOS MALAM (DISARANKAN):
-1. Pastikan source lokal berada di branch experiment/cinematic-2-5d-renderer.
-2. Pastikan folder audio lokal tersedia dan berisi file WAV yang dirujuk timeline.json.
+1. Di folder repository lokal, ambil branch eksperimen:
+
+   git fetch origin experiment/cinematic-2-5d-renderer
+   git switch --track origin/experiment/cinematic-2-5d-renderer
+
+   Jika branch lokal sudah pernah dibuat, gunakan:
+   git switch experiment/cinematic-2-5d-renderer
+   git pull
+
+2. Pastikan folder audio lokal tetap tersedia di andai-saja\audio\ dan berisi file WAV
+   yang dirujuk timeline.json. Branch eksperimen tidak mengunggah atau mengganti audio.
 3. Buka PowerShell di folder andai-saja.
 4. Jalankan:
 
