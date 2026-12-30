@@ -9,7 +9,8 @@
 #>
 param(
     [int]$ForceFps = 0,
-    [switch]$ResetCheckpoint
+    [switch]$ResetCheckpoint,
+    [switch]$SampleKos
 )
 
 $ErrorActionPreference = "Stop"
@@ -90,10 +91,22 @@ $OutputDir   = Join-Path $PackageRoot "output"
 $CheckpointPath = Join-Path $WorkDir "checkpoint.json"
 $FinalVideoPath = Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3.mp4"
 
+# Sample mode uses isolated work/checkpoint/output paths; it never overwrites the full-film render.
+if ($SampleKos) {
+    $ShotsDir = Join-Path $WorkDir "sample-kos\shots"
+    $CheckpointPath = Join-Path $WorkDir "checkpoint-sample-kos.json"
+    $FinalVideoPath = Join-Path $OutputDir "Andai_Saja_Sample_Kos_30fps.mp4"
+    $ForceFps = 30
+}
+
 New-Item -ItemType Directory -Force -Path $WorkDir, $ShotsDir, $ToolsDir, $OutputDir | Out-Null
 
 Write-Host "==================================================================" -ForegroundColor Cyan
-Write-Host "  ANDAI SAJA DULU AKU BICARA - RENDER LOKAL LAPTOP (ADEGAN 1-3)" -ForegroundColor Cyan
+if ($SampleKos) {
+    Write-Host "  ANDAI SAJA - SAMPLE RENDER KOS MALAM (SHOT 06 / 30 FPS)" -ForegroundColor Cyan
+} else {
+    Write-Host "  ANDAI SAJA DULU AKU BICARA - RENDER LOKAL LAPTOP (ADEGAN 1-3)" -ForegroundColor Cyan
+}
 Write-Host "==================================================================" -ForegroundColor Cyan
 Write-Host "Folder Paket  : $PackageRoot"
 Write-Host "Folder Output : $OutputDir"
@@ -157,8 +170,23 @@ Write-Host "[Tahap: Muat Data] Membaca timeline, 29 blok dialog, dan data lip-sy
 $timeline    = Get-Content -LiteralPath (Join-Path $DataDir "timeline.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 $lipsyncData = Get-Content -LiteralPath (Join-Path $DataDir "lipsync_envelopes.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 
-$totalShots = $timeline.shots.Count
-Write-Host "Total Shot    : $totalShots shot | Total Dialog: $($timeline.dialog_count) blok | Durasi target: $($timeline.total_duration) detik"
+$shotsToRender = @($timeline.shots)
+if ($SampleKos) {
+    # Isolated first-night sample: the ukulele interaction shot, with its original dialogue and BGM.
+    $shotsToRender = @($timeline.shots | Where-Object { $_.scene -eq "AD2_KOS_UKE" })
+    if ($shotsToRender.Count -ne 1) {
+        throw "Sample kos harus menemukan tepat satu shot AD2_KOS_UKE; ditemukan $($shotsToRender.Count)."
+    }
+}
+
+$totalShots = $shotsToRender.Count
+$dialogCountForRender = 0
+foreach ($sampleShot in $shotsToRender) { $dialogCountForRender += @($sampleShot.dialogues).Count }
+$sampleDuration = ($shotsToRender | Measure-Object -Property duration -Sum).Sum
+Write-Host "Total Shot    : $totalShots shot | Dialog dalam render ini: $dialogCountForRender | Durasi: $sampleDuration detik"
+if ($SampleKos) {
+    Write-Host "Catatan       : 13 shot lain tidak disentuh; audio tetap dibaca dari folder audio lokal." -ForegroundColor DarkCyan
+}
 
 # ------------------------------------------------------------------
 # 4. KOMPILASI MESIN RENDER C# (.NET GDI+ MULTI-THREAD) DI MEMORI
@@ -197,20 +225,13 @@ if ($null -eq $checkpoint) {
     } catch {}
 
     $chosenFps = 30
-    if ($ForceFps -eq 60 -or $ForceFps -eq 30) {
-        $chosenFps = $ForceFps
-        Write-Host "[Benchmark] Menggunakan FPS paksa: $chosenFps fps (1920x1080)." -ForegroundColor Cyan
+    if ($ForceFps -eq 30) {
+        Write-Host "[Target] Produksi menggunakan 30 fps (1920x1080)." -ForegroundColor Cyan
+    } elseif ($ForceFps -eq 60) {
+        $chosenFps = 60
+        Write-Host "[Override] 60 fps diminta secara eksplisit (1920x1080)." -ForegroundColor Yellow
     } else {
-        Write-Host "[Tahap: Benchmark] Menguji kecepatan render 1920x1080 di laptop ini ($cores thread CPU, $ramGb GB RAM)..." -ForegroundColor Yellow
-        $benchSpeed = $renderer.BenchmarkFps(12)
-        $benchRounded = [Math]::Round($benchSpeed, 1)
-        if ($benchSpeed -ge 18.0 -and $cores -ge 4 -and $ramGb -ge 7.5) {
-            $chosenFps = 60
-            Write-Host "[Benchmark] Kecepatan terukur: $benchRounded frame/detik -> Laptop MAMPU 60 fps (1920x1080)!" -ForegroundColor Green
-        } else {
-            $chosenFps = 30
-            Write-Host "[Benchmark] Kecepatan terukur: $benchRounded frame/detik -> Memilih 30 fps (1920x1080) agar stabil & cepat." -ForegroundColor Cyan
-        }
+        Write-Host "[Target] Default produksi dikunci pada 30 fps (1920x1080)." -ForegroundColor Cyan
     }
 
     $checkpoint = [PSCustomObject]@{
@@ -349,7 +370,7 @@ function Invoke-ShotAudioMux {
 $startTimeAll = Get-Date
 $shotIndex = 0
 
-foreach ($shot in $timeline.shots) {
+foreach ($shot in $shotsToRender) {
     $shotIndex++
     $shotId = $shot.id
     $finalShotPath = Join-Path $ShotsDir "$shotId.mp4"
@@ -436,16 +457,24 @@ foreach ($shot in $timeline.shots) {
 Write-Progress -Activity "Render Andai Saja (1920x1080 @ $TargetFps fps)" -Status "Tahap: Menggabungkan $totalShots shot menjadi video final (98%)..." -PercentComplete 98
 Write-Host "[Tahap: Gabung Final] Menggabungkan $totalShots shot menjadi video akhir..." -ForegroundColor Yellow
 
-$concatListPath = Join-Path $WorkDir "concat_list.txt"
+$concatListPath = if ($SampleKos) {
+    Join-Path $WorkDir "concat_sample_kos.txt"
+} else {
+    Join-Path $WorkDir "concat_list.txt"
+}
 $concatLines = New-Object System.Collections.Generic.List[string]
-foreach ($shot in $timeline.shots) {
+foreach ($shot in $shotsToRender) {
     $p = ((Join-Path $ShotsDir "$($shot.id).mp4") -replace '\\', '/') -replace "'", "'\''"
     $concatLines.Add("file '$p'")
 }
 # UTF-8 tanpa BOM agar FFmpeg concat demuxer tidak error di Windows
 [System.IO.File]::WriteAllLines($concatListPath, $concatLines.ToArray(), (New-Object System.Text.UTF8Encoding($false)))
 
-$tmpFinal = Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3.tmp.mp4"
+$tmpFinal = if ($SampleKos) {
+    Join-Path $OutputDir "Andai_Saja_Sample_Kos_30fps.tmp.mp4"
+} else {
+    Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3.tmp.mp4"
+}
 if (Test-Path -LiteralPath $tmpFinal) { Remove-Item -Force -LiteralPath $tmpFinal }
 
 $concatArgs = @(
