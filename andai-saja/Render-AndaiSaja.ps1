@@ -186,6 +186,26 @@ $sampleDuration = ($shotsToRender | Measure-Object -Property duration -Sum).Sum
 Write-Host "Total Shot    : $totalShots shot | Dialog dalam render ini: $dialogCountForRender | Durasi: $sampleDuration detik"
 if ($SampleKos) {
     Write-Host "Catatan       : 13 shot lain tidak disentuh; audio tetap dibaca dari folder audio lokal." -ForegroundColor DarkCyan
+    foreach ($sampleShot in $shotsToRender) {
+        foreach ($dlg in $sampleShot.dialogues) {
+            $audioPath = Join-Path $PackageRoot ($dlg.audio_file -replace '/', '\')
+            if (-not (Test-Path -LiteralPath $audioPath)) {
+                throw "Audio dialog lokal tidak ditemukan: $audioPath. Pulihkan folder audio lokal sebelum render."
+            }
+        }
+        if (-not [string]::IsNullOrWhiteSpace($sampleShot.bgm_file) -and ([double]$sampleShot.bgm_vol) -gt 0.0) {
+            $bgmPath = Join-Path $PackageRoot ($sampleShot.bgm_file -replace '/', '\')
+            if (-not (Test-Path -LiteralPath $bgmPath)) {
+                throw "Audio BGM lokal tidak ditemukan: $bgmPath. Pulihkan folder audio lokal sebelum render."
+            }
+        }
+        foreach ($sfx in $sampleShot.sfx) {
+            $sfxPath = Join-Path $PackageRoot ($sfx.file -replace '/', '\')
+            if (-not (Test-Path -LiteralPath $sfxPath)) {
+                throw "Audio SFX lokal tidak ditemukan: $sfxPath. Pulihkan folder audio lokal sebelum render."
+            }
+        }
+    }
 }
 
 # ------------------------------------------------------------------
