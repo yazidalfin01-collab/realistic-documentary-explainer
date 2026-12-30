@@ -1692,6 +1692,7 @@ namespace AndaiSajaEngine
                     g.FillRectangle(cb, cx - 14, cy, 38, 24);
                     g.FillRectangle(cb, cx + 22, cy + 5, 12, 14);
                 }
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "battery")
             {
@@ -1701,6 +1702,7 @@ namespace AndaiSajaEngine
                     g.FillRectangle(bat, rightHand.X - 7f, rightHand.Y - 13f, 16f, 22f);
                     g.FillRectangle(grn, rightHand.X - 4f, rightHand.Y - 10f, 10f, 5f);
                 }
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "bouquet")
             {
@@ -1713,6 +1715,7 @@ namespace AndaiSajaEngine
                     g.FillEllipse(rs, rightHand.X, rightHand.Y - 25f, 16f, 16f);
                     g.FillEllipse(fl, rightHand.X - 8f, rightHand.Y - 15f, 16f, 16f);
                 }
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "ukulele")
             {
