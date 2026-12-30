@@ -88,16 +88,17 @@ $WorkDir     = Join-Path $PackageRoot "work"
 $ShotsDir    = Join-Path $WorkDir "shots"
 $ToolsDir    = Join-Path $PackageRoot "tools"
 $OutputDir   = Join-Path $PackageRoot "output"
-$CheckpointPath = Join-Path $WorkDir "checkpoint.json"
-$FinalVideoPath = Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3.mp4"
-
-# Sample mode uses isolated work/checkpoint/output paths; it never overwrites the full-film render.
+# Both render modes have dedicated caches/checkpoints/outputs. Never reuse legacy or cross-mode artifacts.
 if ($SampleKos) {
     $ShotsDir = Join-Path $WorkDir "sample-kos\shots"
     $CheckpointPath = Join-Path $WorkDir "checkpoint-sample-kos.json"
     $FinalVideoPath = Join-Path $OutputDir "Andai_Saja_Sample_Kos_30fps.mp4"
-    $ForceFps = 30
+} else {
+    $ShotsDir = Join-Path $WorkDir "cinematic-full\shots"
+    $CheckpointPath = Join-Path $WorkDir "checkpoint-cinematic-full-30fps.json"
+    $FinalVideoPath = Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3_Cinematic_2.5D_30fps.mp4"
 }
+$ForceFps = 30
 
 New-Item -ItemType Directory -Force -Path $WorkDir, $ShotsDir, $ToolsDir, $OutputDir | Out-Null
 
@@ -105,7 +106,7 @@ Write-Host "==================================================================" 
 if ($SampleKos) {
     Write-Host "  ANDAI SAJA - SAMPLE RENDER KOS MALAM (SHOT 06 / 30 FPS)" -ForegroundColor Cyan
 } else {
-    Write-Host "  ANDAI SAJA DULU AKU BICARA - RENDER LOKAL LAPTOP (ADEGAN 1-3)" -ForegroundColor Cyan
+    Write-Host "  ANDAI SAJA - FULL CINEMATIC 2.5D RENDER (14 SHOT / 30 FPS)" -ForegroundColor Cyan
 }
 Write-Host "==================================================================" -ForegroundColor Cyan
 Write-Host "Folder Paket  : $PackageRoot"
@@ -185,28 +186,43 @@ foreach ($sampleShot in $shotsToRender) { $dialogCountForRender += @($sampleShot
 $sampleDuration = ($shotsToRender | Measure-Object -Property duration -Sum).Sum
 Write-Host "Total Shot    : $totalShots shot | Dialog dalam render ini: $dialogCountForRender | Durasi: $sampleDuration detik"
 if ($SampleKos) {
-    Write-Host "Catatan       : 13 shot lain tidak disentuh; audio tetap dibaca dari folder audio lokal." -ForegroundColor DarkCyan
-    foreach ($sampleShot in $shotsToRender) {
-        foreach ($dlg in $sampleShot.dialogues) {
-            $audioPath = Join-Path $PackageRoot ($dlg.audio_file -replace '/', '\')
-            if (-not (Test-Path -LiteralPath $audioPath)) {
-                throw "Audio dialog lokal tidak ditemukan: $audioPath. Pulihkan folder audio lokal sebelum render."
-            }
+    Write-Host "Mode          : Sampel satu shot; 13 shot lain tidak disentuh." -ForegroundColor DarkCyan
+} else {
+    if ($shotsToRender.Count -ne 14) {
+        throw "Mode full mengharapkan 14 shot dari timeline; ditemukan $($shotsToRender.Count)."
+    }
+    if ([Math]::Abs([double]$timeline.total_duration - 188.9) -gt 0.2) {
+        throw "Durasi timeline tidak sesuai target full demo 188.9 detik: $($timeline.total_duration)."
+    }
+    if ([int]$timeline.dialog_count -ne 29) {
+        throw "Mode full mengharapkan 29 blok dialog; ditemukan $($timeline.dialog_count)."
+    }
+    Write-Host "Mode          : FULL | 14 shot | 29 dialog | sekitar 188.9 detik." -ForegroundColor DarkCyan
+}
+
+# Preflight every audio asset required by the selected render mode before starting a long render.
+Write-Host "[Pemeriksaan Audio] Memeriksa WAV lokal untuk mode yang dipilih..." -ForegroundColor Yellow
+foreach ($assetShot in $shotsToRender) {
+    foreach ($dlg in $assetShot.dialogues) {
+        $audioPath = Join-Path $PackageRoot ($dlg.audio_file -replace '/', '\')
+        if (-not (Test-Path -LiteralPath $audioPath)) {
+            throw "Audio dialog lokal tidak ditemukan: $audioPath. Pulihkan folder audio lokal sebelum render."
         }
-        if (-not [string]::IsNullOrWhiteSpace($sampleShot.bgm_file) -and ([double]$sampleShot.bgm_vol) -gt 0.0) {
-            $bgmPath = Join-Path $PackageRoot ($sampleShot.bgm_file -replace '/', '\')
-            if (-not (Test-Path -LiteralPath $bgmPath)) {
-                throw "Audio BGM lokal tidak ditemukan: $bgmPath. Pulihkan folder audio lokal sebelum render."
-            }
+    }
+    if (-not [string]::IsNullOrWhiteSpace($assetShot.bgm_file) -and ([double]$assetShot.bgm_vol) -gt 0.0) {
+        $bgmPath = Join-Path $PackageRoot ($assetShot.bgm_file -replace '/', '\')
+        if (-not (Test-Path -LiteralPath $bgmPath)) {
+            throw "Audio BGM lokal tidak ditemukan: $bgmPath. Pulihkan folder audio lokal sebelum render."
         }
-        foreach ($sfx in $sampleShot.sfx) {
-            $sfxPath = Join-Path $PackageRoot ($sfx.file -replace '/', '\')
-            if (-not (Test-Path -LiteralPath $sfxPath)) {
-                throw "Audio SFX lokal tidak ditemukan: $sfxPath. Pulihkan folder audio lokal sebelum render."
-            }
+    }
+    foreach ($sfx in $assetShot.sfx) {
+        $sfxPath = Join-Path $PackageRoot ($sfx.file -replace '/', '\')
+        if (-not (Test-Path -LiteralPath $sfxPath)) {
+            throw "Audio SFX lokal tidak ditemukan: $sfxPath. Pulihkan folder audio lokal sebelum render."
         }
     }
 }
+Write-Host "[OK] Semua audio yang dibutuhkan ditemukan di folder lokal." -ForegroundColor Green
 
 # ------------------------------------------------------------------
 # 4. KOMPILASI MESIN RENDER C# (.NET GDI+ MULTI-THREAD) DI MEMORI
@@ -219,7 +235,7 @@ if (-not ("AndaiSajaEngine.Renderer" -as [type])) {
 $renderer = New-Object AndaiSajaEngine.Renderer
 
 # ------------------------------------------------------------------
-# 5. CHECKPOINT & RESUME + DETEKSI KEMAMPUAN LAPTOP (60 FPS vs 30 FPS)
+# 5. CHECKPOINT & RESUME (BOTH MODES LOCKED TO 30 FPS)
 # ------------------------------------------------------------------
 if ($ResetCheckpoint -and (Test-Path -LiteralPath $CheckpointPath)) {
     Remove-Item -Force -LiteralPath $CheckpointPath
@@ -245,14 +261,7 @@ if ($null -eq $checkpoint) {
     } catch {}
 
     $chosenFps = 30
-    if ($ForceFps -eq 30) {
-        Write-Host "[Target] Produksi menggunakan 30 fps (1920x1080)." -ForegroundColor Cyan
-    } elseif ($ForceFps -eq 60) {
-        $chosenFps = 60
-        Write-Host "[Override] 60 fps diminta secara eksplisit (1920x1080)." -ForegroundColor Yellow
-    } else {
-        Write-Host "[Target] Default produksi dikunci pada 30 fps (1920x1080)." -ForegroundColor Cyan
-    }
+    Write-Host "[Target] FPS dikunci pada 30 fps (1920x1080)." -ForegroundColor Cyan
 
     $checkpoint = [PSCustomObject]@{
         project         = $timeline.project
@@ -263,7 +272,10 @@ if ($null -eq $checkpoint) {
     $checkpoint | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $CheckpointPath -Encoding UTF8
 }
 
-$TargetFps = [int]$checkpoint.chosen_fps
+if ([int]$checkpoint.chosen_fps -ne 30) {
+    throw "Checkpoint terpisah ini berisi FPS selain 30. Jalankan ulang dengan -ResetCheckpoint agar cache tidak tercampur."
+}
+$TargetFps = 30
 $completedSet = New-Object System.Collections.Generic.HashSet[string]
 foreach ($cid in $checkpoint.completed_shots) {
     $shotMp4 = Join-Path $ShotsDir "$cid.mp4"
@@ -480,7 +492,7 @@ Write-Host "[Tahap: Gabung Final] Menggabungkan $totalShots shot menjadi video a
 $concatListPath = if ($SampleKos) {
     Join-Path $WorkDir "concat_sample_kos.txt"
 } else {
-    Join-Path $WorkDir "concat_list.txt"
+    Join-Path $WorkDir "concat_cinematic_full_30fps.txt"
 }
 $concatLines = New-Object System.Collections.Generic.List[string]
 foreach ($shot in $shotsToRender) {
@@ -493,7 +505,7 @@ foreach ($shot in $shotsToRender) {
 $tmpFinal = if ($SampleKos) {
     Join-Path $OutputDir "Andai_Saja_Sample_Kos_30fps.tmp.mp4"
 } else {
-    Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3.tmp.mp4"
+    Join-Path $OutputDir "Andai_Saja_Demo_Adegan_1-3_Cinematic_2.5D_30fps.tmp.mp4"
 }
 if (Test-Path -LiteralPath $tmpFinal) { Remove-Item -Force -LiteralPath $tmpFinal }
 
