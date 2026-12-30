@@ -1390,9 +1390,19 @@ namespace AndaiSajaEngine
                     float swing = (float)Math.Sin(p.WalkPhase) * 22f * p.WalkAmp;
                     DrawLimb(g, -12, -96, 18, 90, swing, bottom);
                     DrawLimb(g, 12, -96, 18, 90, -swing, bottom);
-                    // Shoes
-                    g.FillEllipse(shoeB, -24 + swing * 0.6f, -12, 30, 13);
-                    g.FillEllipse(shoeB, 2 - swing * 0.6f, -12, 30, 13);
+                    // Shoes: shaped toe, dark welt and a small leather highlight.
+                    float shoeX1 = -24f + swing * 0.6f;
+                    float shoeX2 = 2f - swing * 0.6f;
+                    g.FillEllipse(shoeB, shoeX1, -13f, 31f, 15f);
+                    g.FillEllipse(shoeB, shoeX2, -13f, 31f, 15f);
+                    using (Pen sole = new Pen(Color.FromArgb(180, 30, 29, 30), 1.5f))
+                    using (Pen shoeLight = new Pen(Color.FromArgb(92, 255, 238, 213), 1.0f))
+                    {
+                        g.DrawArc(sole, shoeX1, -12f, 31f, 15f, 8f, 165f);
+                        g.DrawArc(sole, shoeX2, -12f, 31f, 15f, 8f, 165f);
+                        g.DrawLine(shoeLight, shoeX1 + 5f, -9f, shoeX1 + 16f, -10f);
+                        g.DrawLine(shoeLight, shoeX2 + 5f, -9f, shoeX2 + 16f, -10f);
+                    }
                 }
             }
 
@@ -1404,11 +1414,27 @@ namespace AndaiSajaEngine
             // Back arm
             DrawArm(g, -18, -94, p.LeftArmUpper, p.LeftArmLower, top, skin);
 
-            // Torso body
+            // Torso body: softly shaded fabric with restrained gouache-like folds.
             using (GraphicsPath tp = RoundedRect(new RectangleF(-32, -108, 64, 112), 18))
-            using (SolidBrush tb = new SolidBrush(top))
+            using (LinearGradientBrush tb = new LinearGradientBrush(
+                new RectangleF(-32, -108, 64, 112),
+                MathEx.LerpColor(top, Color.White, 0.16f),
+                MathEx.LerpColor(top, Color.Black, 0.20f),
+                LinearGradientMode.Horizontal))
             {
                 g.FillPath(tb, tp);
+                using (Pen seam = new Pen(Color.FromArgb(72, 24, 28, 31), 1.1f))
+                using (Pen lightFold = new Pen(Color.FromArgb(74, 255, 247, 230), 1.5f))
+                {
+                    seam.StartCap = LineCap.Round;
+                    seam.EndCap = LineCap.Round;
+                    lightFold.StartCap = LineCap.Round;
+                    lightFold.EndCap = LineCap.Round;
+                    g.DrawLine(seam, 0f, -101f, 0f, -18f);
+                    g.DrawBezier(lightFold, -25f, -83f, -18f, -71f, -18f, -52f, -23f, -38f);
+                    g.DrawBezier(seam, 24f, -78f, 17f, -62f, 20f, -48f, 26f, -34f);
+                    g.DrawLine(lightFold, -18f, -15f, 15f, -15f);
+                }
             }
             // Collar / shirt detail
             if (role == "GALIH" || role.StartsWith("SENA"))
@@ -1448,25 +1474,69 @@ namespace AndaiSajaEngine
                 }
             }
 
-            // Head shape
-            using (SolidBrush sk = new SolidBrush(skin))
+            // Head shape: a softer jaw and cheek silhouette instead of a perfect circle.
+            using (GraphicsPath face = new GraphicsPath())
             {
-                g.FillEllipse(sk, -38, -74, 76, 76);
+                face.StartFigure();
+                face.AddBezier(-36f, -61f, -36f, -77f, -17f, -79f, 0f, -77f);
+                face.AddBezier(0f, -77f, 28f, -77f, 39f, -58f, 38f, -39f);
+                face.AddBezier(38f, -39f, 40f, -20f, 26f, -5f, 10f, 1f);
+                face.AddBezier(10f, 1f, -3f, 6f, -18f, 1f, -28f, -12f);
+                face.AddBezier(-28f, -12f, -39f, -26f, -41f, -46f, -36f, -61f);
+                face.CloseFigure();
+
+                RectangleF faceBounds = new RectangleF(-41f, -79f, 82f, 86f);
+                using (LinearGradientBrush skinBrush = new LinearGradientBrush(
+                    faceBounds,
+                    MathEx.LerpColor(skin, Color.FromArgb(255, 193, 145, 122), 0.24f),
+                    MathEx.LerpColor(skin, Color.FromArgb(255, 255, 231, 207), 0.16f),
+                    LinearGradientMode.Horizontal))
+                using (Pen faceEdge = new Pen(Color.FromArgb(48, 113, 77, 65), 1.0f))
+                {
+                    g.FillPath(skinBrush, face);
+                    g.DrawPath(faceEdge, face);
+                }
+
+                // Broad cheek light and a very soft temple shadow add facial volume.
+                using (SolidBrush cheekLight = new SolidBrush(Color.FromArgb(30, 255, 242, 222)))
+                using (SolidBrush templeShade = new SolidBrush(Color.FromArgb(22, 105, 73, 65)))
+                {
+                    g.FillEllipse(cheekLight, -28f, -34f, 21f, 13f);
+                    g.FillEllipse(cheekLight, 8f, -34f, 21f, 13f);
+                    g.FillEllipse(templeShade, 25f, -53f, 10f, 39f);
+                }
             }
 
-            // Front hair / bangs
-            using (SolidBrush hb = new SolidBrush(hair))
+            // Front hair: layered side-part silhouette with hand-painted strand highlights.
+            using (LinearGradientBrush hairBrush = new LinearGradientBrush(
+                new RectangleF(-43f, -80f, 86f, 54f),
+                Color.FromArgb(255, 63, 62, 63),
+                Color.FromArgb(255, 20, 24, 30),
+                LinearGradientMode.Vertical))
+            using (GraphicsPath fringe = new GraphicsPath())
+            using (Pen hairLight = new Pen(Color.FromArgb(88, 177, 157, 139), 1.7f))
+            using (Pen hairMid = new Pen(Color.FromArgb(58, 224, 203, 178), 1.0f))
             {
-                g.FillPie(hb, -40, -78, 80, 56, 180, 180);
+                fringe.StartFigure();
+                fringe.AddBezier(-40f, -42f, -43f, -72f, -20f, -82f, 4f, -79f);
+                fringe.AddBezier(4f, -79f, 23f, -79f, 39f, -69f, 40f, -48f);
+                fringe.AddBezier(40f, -48f, 27f, -57f, 14f, -61f, 1f, -59f);
+                fringe.AddBezier(1f, -59f, -12f, -57f, -23f, -47f, -32f, -38f);
+                fringe.CloseFigure();
+                g.FillPath(hairBrush, fringe);
+
+                g.DrawBezier(hairLight, -29f, -69f, -16f, -78f, 4f, -77f, 22f, -66f);
+                g.DrawBezier(hairMid, -34f, -57f, -23f, -68f, -10f, -70f, 3f, -67f);
+                g.DrawBezier(hairLight, -8f, -74f, 7f, -76f, 21f, -69f, 31f, -59f);
                 if (!isLongHair && !isBob && !isBun)
                 {
-                    // Short neat side-part hair for Sena/Galih
-                    g.FillEllipse(hb, -40, -74, 24, 34);
+                    using (SolidBrush sideLock = new SolidBrush(Color.FromArgb(255, 30, 32, 38)))
+                        g.FillPath(sideLock, RoundedRect(new RectangleF(-41f, -63f, 15f, 29f), 7f));
                 }
                 else
                 {
-                    // Soft side bangs
-                    g.FillEllipse(hb, -38, -62, 18, 36);
+                    using (SolidBrush sideLock = new SolidBrush(Color.FromArgb(255, 30, 32, 38)))
+                        g.FillPath(sideLock, RoundedRect(new RectangleF(-40f, -59f, 17f, 34f), 8f));
                 }
             }
 
@@ -1477,20 +1547,41 @@ namespace AndaiSajaEngine
                 g.FillEllipse(bl, 12, -26, 14, 8);
             }
 
-            // EYES (with smooth blinking!)
-            float eyeH = Math.Max(1.8f, 9.5f * (1.0f - p.Blink));
-            using (SolidBrush eb = new SolidBrush(Color.FromArgb(255, 34, 36, 42)))
+            // EYES: sclera, iris, pupil, catchlight and upper eyelid; blink remains driven by the existing rig.
+            float eyeH = Math.Max(1.8f, 10.5f * (1.0f - p.Blink));
+            float eyeY = -43f + (10.5f - eyeH) * 0.5f;
+            using (SolidBrush sclera = new SolidBrush(Color.FromArgb(238, 255, 246, 231)))
+            using (SolidBrush iris = new SolidBrush(Color.FromArgb(255, 93, 66, 49)))
+            using (SolidBrush pupil = new SolidBrush(Color.FromArgb(255, 26, 27, 31)))
+            using (SolidBrush catchlight = new SolidBrush(Color.FromArgb(245, 255, 255, 246)))
+            using (Pen lid = new Pen(Color.FromArgb(190, 73, 53, 48), 1.5f))
             {
-                g.FillEllipse(eb, -16, -42 + (9.5f - eyeH) * 0.5f, 8.5f, eyeH);
-                g.FillEllipse(eb, 11, -42 + (9.5f - eyeH) * 0.5f, 8.5f, eyeH);
-                if (p.Blink < 0.4f)
+                g.FillEllipse(sclera, -17f, eyeY, 11f, eyeH);
+                g.FillEllipse(sclera, 10f, eyeY, 11f, eyeH);
+                if (p.Blink < 0.72f)
                 {
-                    using (SolidBrush hl = new SolidBrush(Color.White))
-                    {
-                        g.FillEllipse(hl, -13, -40, 3, 3);
-                        g.FillEllipse(hl, 14, -40, 3, 3);
-                    }
+                    float irisY = eyeY + Math.Max(0f, (eyeH - 7f) * 0.5f);
+                    g.FillEllipse(iris, -14.5f, irisY, 6.5f, Math.Min(7f, eyeH));
+                    g.FillEllipse(iris, 12.5f, irisY, 6.5f, Math.Min(7f, eyeH));
+                    g.FillEllipse(pupil, -13.4f, irisY + 1f, 4.3f, Math.Max(2f, Math.Min(5f, eyeH - 1f)));
+                    g.FillEllipse(pupil, 13.6f, irisY + 1f, 4.3f, Math.Max(2f, Math.Min(5f, eyeH - 1f)));
+                    g.FillEllipse(catchlight, -12.8f, irisY + 1f, 2.1f, 2.1f);
+                    g.FillEllipse(catchlight, 14.2f, irisY + 1f, 2.1f, 2.1f);
                 }
+                g.DrawArc(lid, -18f, eyeY - 1.4f, 13f, Math.Max(3f, eyeH + 3f), 188f, 164f);
+                g.DrawArc(lid, 9f, eyeY - 1.4f, 13f, Math.Max(3f, eyeH + 3f), 188f, 164f);
+            }
+
+            // Nose bridge and nostril are deliberately understated to retain the illustrated style.
+            using (Pen noseShade = new Pen(Color.FromArgb(88, 126, 83, 70), 1.25f))
+            using (Pen noseLight = new Pen(Color.FromArgb(92, 255, 239, 218), 1.0f))
+            {
+                noseShade.StartCap = LineCap.Round;
+                noseShade.EndCap = LineCap.Round;
+                noseLight.StartCap = LineCap.Round;
+                noseLight.EndCap = LineCap.Round;
+                g.DrawBezier(noseShade, 1f, -34f, 0f, -29f, -1f, -25f, 1f, -23f);
+                g.DrawLine(noseLight, -1f, -23f, 3f, -23f);
             }
 
             // Round glasses for Galih
@@ -1504,15 +1595,18 @@ namespace AndaiSajaEngine
                 }
             }
 
-            // Expressive Eyebrows
-            using (Pen brow = new Pen(hair, 2.6f))
+            // Expressive curved eyebrows with mood-driven asymmetry.
+            using (Pen brow = new Pen(Color.FromArgb(235, 48, 39, 37), 2.4f))
+            using (Pen browSoft = new Pen(Color.FromArgb(90, 202, 169, 144), 1.0f))
             {
                 brow.StartCap = LineCap.Round;
                 brow.EndCap = LineCap.Round;
-                float dyL = (p.BrowMood == 2) ? 3f : (p.BrowMood == 1 ? -2f : 0f);
-                float dyR = (p.BrowMood == 2) ? -2f : (p.BrowMood == 1 ? -2f : 0f);
-                g.DrawLine(brow, -20, -52 + dyL, -6, -52 + dyR);
-                g.DrawLine(brow, 8, -52 + dyR, 22, -52 + dyL);
+                float dyL = (p.BrowMood == 2) ? 3.2f : (p.BrowMood == 1 ? -2.2f : 0f);
+                float dyR = (p.BrowMood == 2) ? -1.8f : (p.BrowMood == 1 ? -2.0f : 0f);
+                g.DrawBezier(brow, -21f, -51f + dyL, -16f, -55f + dyL, -10f, -55f + dyR, -5f, -51f + dyR);
+                g.DrawBezier(brow, 8f, -51f + dyR, 13f, -55f + dyR, 19f, -55f + dyL, 23f, -51f + dyL);
+                g.DrawLine(browSoft, -18f, -52f + dyL, -8f, -52f + dyR);
+                g.DrawLine(browSoft, 11f, -52f + dyR, 21f, -52f + dyL);
             }
 
             // MOUTH (STRICTLY ACTIVE SPEAKER ONLY!)
@@ -1544,18 +1638,26 @@ namespace AndaiSajaEngine
 
             g.Restore(headSt);
 
+            // Hand landmarks are derived from the same two-segment arm rig, so held props follow the wrist.
+            PointF rightHand = GetArmHandPoint(16f, -94f, p.RightArmUpper, p.RightArmLower);
+            PointF leftHand = GetArmHandPoint(-18f, -94f, p.LeftArmUpper, p.LeftArmLower);
+
             // Front arm + Props
             DrawArm(g, 16, -94, p.RightArmUpper, p.RightArmLower, top, skin);
 
             // Props attached smoothly
             if (p.Prop == "camera_eye" || p.Prop == "camera_low")
             {
-                float cy = (p.Prop == "camera_eye") ? MathEx.Lerp(-70f, -142f, p.PropT) : -68f;
-                float cx = (p.Prop == "camera_eye") ? MathEx.Lerp(18f, 34f, p.PropT) : 14f;
+                float cx = (p.Prop == "camera_eye")
+                    ? MathEx.Lerp(rightHand.X - 12f, 30f, p.PropT)
+                    : rightHand.X - 12f;
+                float cy = (p.Prop == "camera_eye")
+                    ? MathEx.Lerp(rightHand.Y - 12f, -142f, p.PropT)
+                    : rightHand.Y - 12f;
                 using (Pen strap = new Pen(Color.FromArgb(255, 36, 38, 42), 3f))
                 {
-                    g.DrawLine(strap, -10, -106, cx, cy + 8);
-                    g.DrawLine(strap, 10, -106, cx + 16, cy + 8);
+                    g.DrawLine(strap, -10f, -106f, cx, cy + 8f);
+                    g.DrawLine(strap, 10f, -106f, cx + 16f, cy + 8f);
                 }
                 using (SolidBrush cb = new SolidBrush(Color.FromArgb(255, 42, 46, 54)))
                 {
@@ -1568,8 +1670,8 @@ namespace AndaiSajaEngine
                 using (SolidBrush bat = new SolidBrush(Color.FromArgb(255, 58, 64, 72)))
                 using (SolidBrush grn = new SolidBrush(Color.FromArgb(255, 92, 198, 122)))
                 {
-                    g.FillRectangle(bat, 28, -74, 16, 22);
-                    g.FillRectangle(grn, 31, -71, 10, 5);
+                    g.FillRectangle(bat, rightHand.X - 7f, rightHand.Y - 13f, 16f, 22f);
+                    g.FillRectangle(grn, rightHand.X - 4f, rightHand.Y - 10f, 10f, 5f);
                 }
             }
             else if (p.Prop == "bouquet")
@@ -1578,46 +1680,109 @@ namespace AndaiSajaEngine
                 using (SolidBrush fl = new SolidBrush(Color.FromArgb(255, 250, 232, 224)))
                 using (SolidBrush rs = new SolidBrush(Color.FromArgb(255, 226, 152, 148)))
                 {
-                    g.FillEllipse(lf, 18, -72, 40, 32);
-                    g.FillEllipse(fl, 22, -76, 18, 18);
-                    g.FillEllipse(rs, 36, -72, 16, 16);
-                    g.FillEllipse(fl, 28, -62, 16, 16);
+                    g.FillEllipse(lf, rightHand.X - 18f, rightHand.Y - 25f, 40f, 32f);
+                    g.FillEllipse(fl, rightHand.X - 14f, rightHand.Y - 29f, 18f, 18f);
+                    g.FillEllipse(rs, rightHand.X, rightHand.Y - 25f, 16f, 16f);
+                    g.FillEllipse(fl, rightHand.X - 8f, rightHand.Y - 15f, 16f, 16f);
                 }
             }
             else if (p.Prop == "ukulele")
             {
+                // The instrument is positioned from both wrist landmarks; the neck reaches the fretting hand.
+                PointF ukeCenter = new PointF(
+                    (leftHand.X + rightHand.X) * 0.5f + 8f,
+                    (leftHand.Y + rightHand.Y) * 0.5f - 19f);
                 GraphicsState us = g.Save();
-                g.TranslateTransform(18, -44);
-                g.RotateTransform(-18f);
-                using (SolidBrush uWood = new SolidBrush(Color.FromArgb(255, 188, 132, 78)))
-                using (SolidBrush uHole = new SolidBrush(Color.FromArgb(255, 68, 44, 28)))
+                g.TranslateTransform(ukeCenter.X, ukeCenter.Y);
+                g.RotateTransform(-13f);
+                using (SolidBrush wood = new SolidBrush(Color.FromArgb(255, 178, 119, 69)))
+                using (LinearGradientBrush bodyWood = new LinearGradientBrush(
+                    new RectangleF(-21f, -17f, 40f, 34f),
+                    Color.FromArgb(255, 218, 164, 105),
+                    Color.FromArgb(255, 126, 76, 43),
+                    LinearGradientMode.Horizontal))
+                using (SolidBrush soundHole = new SolidBrush(Color.FromArgb(255, 65, 42, 29)))
+                using (Pen neck = new Pen(wood, 9f))
+                using (Pen fret = new Pen(Color.FromArgb(205, 236, 207, 157), 1.1f))
+                using (Pen stringPen = new Pen(Color.FromArgb(205, 245, 225, 190), 0.7f))
                 {
-                    g.FillEllipse(uWood, -28, -18, 46, 36);
-                    g.FillRectangle(uWood, 12, -5, 48, 10);
-                    g.FillEllipse(uHole, -8, -7, 14, 14);
+                    g.FillEllipse(bodyWood, -21f, -17f, 40f, 34f);
+                    g.DrawEllipse(new Pen(Color.FromArgb(110, 78, 47, 31), 1.2f), -21f, -17f, 40f, 34f);
+                    g.FillEllipse(soundHole, -9f, -5f, 10f, 10f);
+                    g.DrawLine(neck, -2f, -1f, -56f, -8f);
+                    g.DrawLine(fret, -16f, -7f, -17f, 5f);
+                    g.DrawLine(fret, -27f, -8f, -28f, 4f);
+                    g.DrawLine(fret, -38f, -9f, -39f, 3f);
+                    g.DrawLine(stringPen, -3f, -4f, -55f, -11f);
+                    g.DrawLine(stringPen, -3f, -1f, -55f, -8f);
+                    g.DrawLine(stringPen, -3f, 2f, -55f, -5f);
                 }
                 g.Restore(us);
+                // Fingertips sit over the neck and strings rather than floating beside the instrument.
+                DrawHandOverlay(g, leftHand, skin);
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "pencil")
             {
-                using (Pen pen = new Pen(Color.FromArgb(255, 224, 178, 72), 4f))
+                using (Pen pencilBody = new Pen(Color.FromArgb(255, 205, 151, 55), 4.2f))
+                using (Pen pencilHighlight = new Pen(Color.FromArgb(170, 255, 224, 145), 1.0f))
                 {
-                    g.DrawLine(pen, 26, -60, 56, -48);
+                    g.DrawLine(pencilBody, rightHand.X - 3f, rightHand.Y - 2f, rightHand.X + 28f, rightHand.Y - 13f);
+                    g.DrawLine(pencilHighlight, rightHand.X - 2f, rightHand.Y - 3.5f, rightHand.X + 26f, rightHand.Y - 14.5f);
                 }
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "phone")
             {
-                using (SolidBrush ph = new SolidBrush(Color.FromArgb(255, 42, 48, 56)))
+                using (GraphicsPath phonePath = RoundedRect(
+                    new RectangleF(rightHand.X - 8f, rightHand.Y - 34f, 18f, 31f), 4f))
+                using (LinearGradientBrush ph = new LinearGradientBrush(
+                    new RectangleF(rightHand.X - 8f, rightHand.Y - 34f, 18f, 31f),
+                    Color.FromArgb(255, 74, 82, 91),
+                    Color.FromArgb(255, 25, 29, 35),
+                    LinearGradientMode.Horizontal))
+                using (Pen phoneEdge = new Pen(Color.FromArgb(220, 17, 20, 24), 1.2f))
                 {
-                    g.FillRectangle(ph, 22, -142, 14, 26);
+                    g.FillPath(ph, phonePath);
+                    g.DrawPath(phoneEdge, phonePath);
+                    using (SolidBrush screen = new SolidBrush(Color.FromArgb(210, 202, 225, 233)))
+                        g.FillRectangle(screen, rightHand.X - 5.5f, rightHand.Y - 29f, 13f, 20f);
                 }
+                DrawHandOverlay(g, rightHand, skin);
             }
             else if (p.Prop == "icedtea")
             {
-                DrawIcedTeaCup(g, 38, -50, t, false);
+                DrawIcedTeaCup(g, rightHand.X + 2f, rightHand.Y - 18f, t, false);
+                DrawHandOverlay(g, rightHand, skin);
             }
 
             g.Restore(rootSt);
+        }
+
+        // Returns the wrist position generated by the same articulated arm angles used for drawing.
+        private PointF GetArmHandPoint(float x, float y, float upperDeg, float lowerDeg)
+        {
+            double a1 = upperDeg * Math.PI / 180.0;
+            double a2 = (upperDeg + lowerDeg) * Math.PI / 180.0;
+            float wristX = x - (float)Math.Sin(a1) * 42f - (float)Math.Sin(a2) * 42f;
+            float wristY = y + (float)Math.Cos(a1) * 42f + (float)Math.Cos(a2) * 42f;
+            return new PointF(wristX, wristY);
+        }
+
+        private void DrawHandOverlay(Graphics g, PointF hand, Color skinCol)
+        {
+            RectangleF palm = new RectangleF(hand.X - 7f, hand.Y - 7f, 14f, 12f);
+            using (LinearGradientBrush palmBrush = new LinearGradientBrush(
+                palm,
+                MathEx.LerpColor(skinCol, Color.White, 0.18f),
+                MathEx.LerpColor(skinCol, Color.FromArgb(255, 154, 107, 88), 0.20f),
+                LinearGradientMode.Horizontal))
+            using (Pen crease = new Pen(Color.FromArgb(75, 111, 72, 61), 0.8f))
+            {
+                g.FillEllipse(palmBrush, palm);
+                g.DrawArc(crease, hand.X - 4.5f, hand.Y - 2f, 8f, 5f, 8f, 145f);
+                g.DrawLine(crease, hand.X + 1.5f, hand.Y + 1f, hand.X + 3.5f, hand.Y + 3f);
+            }
         }
 
         private void DrawLimb(Graphics g, float x, float y, float w, float len, float angleDeg, Color col)
@@ -1625,9 +1790,19 @@ namespace AndaiSajaEngine
             GraphicsState st = g.Save();
             g.TranslateTransform(x, y);
             g.RotateTransform(angleDeg);
-            using (SolidBrush sb = new SolidBrush(col))
+            RectangleF limbRect = new RectangleF(-w * 0.5f, 0f, w, len);
+            using (GraphicsPath limb = RoundedRect(limbRect, w * 0.45f))
+            using (LinearGradientBrush sb = new LinearGradientBrush(
+                limbRect,
+                MathEx.LerpColor(col, Color.White, 0.12f),
+                MathEx.LerpColor(col, Color.Black, 0.18f),
+                LinearGradientMode.Horizontal))
+            using (Pen edge = new Pen(Color.FromArgb(38, 45, 40, 39), 0.9f))
             {
-                g.FillPath(sb, RoundedRect(new RectangleF(-w * 0.5f, 0, w, len), w * 0.45f));
+                g.FillPath(sb, limb);
+                g.DrawPath(edge, limb);
+                using (Pen highlight = new Pen(Color.FromArgb(62, 255, 247, 232), 1.0f))
+                    g.DrawLine(highlight, -w * 0.20f, 8f, -w * 0.20f, len - 9f);
             }
             g.Restore(st);
         }
@@ -1637,16 +1812,63 @@ namespace AndaiSajaEngine
             GraphicsState st = g.Save();
             g.TranslateTransform(x, y);
             g.RotateTransform(upperDeg);
-            using (SolidBrush sb = new SolidBrush(sleeveCol))
+
+            RectangleF sleeveRect = new RectangleF(-8f, 0f, 16f, 46f);
+            using (GraphicsPath sleeve = RoundedRect(sleeveRect, 7f))
+            using (LinearGradientBrush sleeveBrush = new LinearGradientBrush(
+                sleeveRect,
+                MathEx.LerpColor(sleeveCol, Color.White, 0.15f),
+                MathEx.LerpColor(sleeveCol, Color.Black, 0.19f),
+                LinearGradientMode.Horizontal))
+            using (Pen sleeveSeam = new Pen(Color.FromArgb(74, 31, 34, 35), 0.9f))
             {
-                g.FillPath(sb, RoundedRect(new RectangleF(-8, 0, 16, 46), 7));
+                g.FillPath(sleeveBrush, sleeve);
+                g.DrawPath(sleeveSeam, sleeve);
+                using (Pen fold = new Pen(Color.FromArgb(72, 255, 247, 230), 1.1f))
+                {
+                    fold.StartCap = LineCap.Round;
+                    fold.EndCap = LineCap.Round;
+                    g.DrawBezier(fold, -5f, 11f, -2f, 18f, -4f, 27f, -5f, 35f);
+                }
             }
-            g.TranslateTransform(0, 42);
+
+            // Elbow volume at the joint, followed by a shaded forearm.
+            using (SolidBrush jointShadow = new SolidBrush(Color.FromArgb(38, 65, 42, 36)))
+                g.FillEllipse(jointShadow, -7.5f, 36f, 15f, 15f);
+
+            g.TranslateTransform(0f, 42f);
             g.RotateTransform(lowerDeg);
-            using (SolidBrush sk = new SolidBrush(skinCol))
+            RectangleF forearmRect = new RectangleF(-6.5f, 0f, 13f, 42f);
+            using (GraphicsPath forearm = RoundedRect(forearmRect, 6f))
+            using (LinearGradientBrush skinBrush = new LinearGradientBrush(
+                forearmRect,
+                MathEx.LerpColor(skinCol, Color.White, 0.16f),
+                MathEx.LerpColor(skinCol, Color.FromArgb(255, 145, 99, 82), 0.18f),
+                LinearGradientMode.Horizontal))
+            using (Pen skinEdge = new Pen(Color.FromArgb(36, 92, 61, 52), 0.8f))
             {
-                g.FillPath(sk, RoundedRect(new RectangleF(-6.5f, 0, 13, 40), 6));
-                g.FillEllipse(sk, -8, 34, 16, 16);
+                g.FillPath(skinBrush, forearm);
+                g.DrawPath(skinEdge, forearm);
+                using (Pen highlight = new Pen(Color.FromArgb(85, 255, 237, 212), 1.0f))
+                    g.DrawLine(highlight, -2.8f, 7f, -2.8f, 33f);
+            }
+
+            // Palm and fingers: small, controlled shapes so hands read as hands at 1080p.
+            using (LinearGradientBrush handBrush = new LinearGradientBrush(
+                new RectangleF(-8f, 33f, 16f, 18f),
+                MathEx.LerpColor(skinCol, Color.White, 0.14f),
+                MathEx.LerpColor(skinCol, Color.FromArgb(255, 145, 99, 82), 0.15f),
+                LinearGradientMode.Horizontal))
+            using (Pen fingerLine = new Pen(Color.FromArgb(78, 112, 73, 62), 0.75f))
+            {
+                g.FillEllipse(handBrush, -8f, 33f, 16f, 18f);
+                for (int i = 0; i < 4; i++)
+                {
+                    float fx = -5.6f + i * 3.5f;
+                    g.FillPath(handBrush, RoundedRect(new RectangleF(fx, 43f, 3.2f, 8f - Math.Abs(1.5f - i) * 0.5f), 1.5f));
+                    g.DrawLine(fingerLine, fx + 0.7f, 47f, fx + 2.4f, 47f);
+                }
+                g.DrawArc(fingerLine, -5f, 39f, 9f, 8f, 195f, 125f);
             }
             g.Restore(st);
         }
