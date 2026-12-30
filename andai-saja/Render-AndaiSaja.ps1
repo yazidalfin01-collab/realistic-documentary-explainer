@@ -2,10 +2,12 @@
 .SYNOPSIS
     Peluncur Render Lokal Windows - "Andai Saja Dulu Aku Bicara" (Demo Adegan 1-3)
 .DESCRIPTION
-    Menjalankan render 1920x1080 (auto 60 fps / minimal 30 fps) langsung di laptop Windows
-    menggunakan mesin C# .NET GDI+ multi-thread + FFmpeg, lengkap dengan resume/checkpoint,
-    kemajuan langsung, 29 blok dialog audio bahasa Indonesia tertanam, rig bergerak halus,
-    lip-sync RMS aktif-pembicara, dan watermark DEVA LAZZIALE (tanpa subtitle dialog).
+    Menjalankan full demo 14 shot pada 1920x1080 @ 30 fps, atau satu shot kos malam
+    dengan -SampleKos, langsung di laptop Windows menggunakan mesin C# .NET GDI+ multi-thread
+    + FFmpeg. Full dan sample memiliki cache, checkpoint, concat list, dan output terpisah.
+    Folder audio tetap lokal; semua audio yang dirujuk diverifikasi sebelum render dimulai.
+    Mempertahankan 29 blok dialog, lip-sync RMS aktif-pembicara, kamera, watermark,
+    dan resume/checkpoint (tanpa subtitle dialog).
 #>
 param(
     [int]$ForceFps = 0,
