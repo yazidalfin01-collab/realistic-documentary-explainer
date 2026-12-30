@@ -252,6 +252,10 @@ namespace AndaiSajaEngine
                     g.TextRenderingHint = TextRenderingHint.AntiAliasGridFit;
 
                     DrawScene(g, shot, (float)t, (float)shot.Duration);
+                    if (shot.Scene != null && shot.Scene.StartsWith("AD2_KOS", StringComparison.Ordinal))
+                    {
+                        DrawCinematicVignette(g, 34);
+                    }
                     DrawWatermark(g, shot.Watermark);
                 }
 
@@ -328,6 +332,24 @@ namespace AndaiSajaEngine
             else if (sc == "CLOSING")
             {
                 DrawClosingCard(g, t, dur);
+            }
+        }
+
+        // Subtle edge falloff gives the night-room shots a more photographic, cinematic depth
+        // without changing the established warm gouache palette or crushing the shadows.
+        private void DrawCinematicVignette(Graphics g, int strength)
+        {
+            using (GraphicsPath oval = new GraphicsPath())
+            {
+                oval.AddEllipse(-120f, -90f, _w + 240f, _h + 180f);
+                using (PathGradientBrush vignette = new PathGradientBrush(oval))
+                {
+                    vignette.CenterColor = Color.FromArgb(0, 16, 18, 22);
+                    vignette.SurroundColors = new Color[] {
+                        Color.FromArgb(strength, 20, 23, 28)
+                    };
+                    g.FillPath(vignette, oval);
+                }
             }
         }
 
@@ -1354,10 +1376,16 @@ namespace AndaiSajaEngine
             g.TranslateTransform(p.X, p.Y + walkBob);
             g.ScaleTransform(p.Scale * p.Facing, p.Scale);
 
-            // Soft ground shadow
-            using (SolidBrush sh = new SolidBrush(Color.FromArgb(46, 26, 30, 34)))
+            // Soft contact shadow: concentrated beneath the character, feathered at the edges.
+            using (GraphicsPath shadowPath = new GraphicsPath())
             {
-                g.FillEllipse(sh, -48, -10, 96, 22);
+                shadowPath.AddEllipse(-53f, -12f, 106f, 25f);
+                using (PathGradientBrush shadow = new PathGradientBrush(shadowPath))
+                {
+                    shadow.CenterColor = Color.FromArgb(66, 28, 30, 34);
+                    shadow.SurroundColors = new Color[] { Color.FromArgb(0, 28, 30, 34) };
+                    g.FillPath(shadow, shadowPath);
+                }
             }
 
             // LEGS (grounded at Y=0)
@@ -1689,36 +1717,44 @@ namespace AndaiSajaEngine
             else if (p.Prop == "ukulele")
             {
                 // The instrument is positioned from both wrist landmarks; the neck reaches the fretting hand.
-                PointF ukeCenter = new PointF(
-                    (leftHand.X + rightHand.X) * 0.5f + 8f,
-                    (leftHand.Y + rightHand.Y) * 0.5f - 19f);
+                // The soundbox stays near the strumming (right) hand; the neck is aimed at the fretting wrist.
+                PointF ukeCenter = new PointF(rightHand.X - 18f, rightHand.Y - 13f);
+                float neckDx = leftHand.X - ukeCenter.X;
+                float neckDy = leftHand.Y - ukeCenter.Y;
+                float neckLength = (float)Math.Sqrt(neckDx * neckDx + neckDy * neckDy);
+                float neckAngle = (float)(Math.Atan2(neckDy, neckDx) * 180.0 / Math.PI);
+                float ukeRotation = neckAngle - 180f;
                 GraphicsState us = g.Save();
                 g.TranslateTransform(ukeCenter.X, ukeCenter.Y);
-                g.RotateTransform(-13f);
+                g.RotateTransform(ukeRotation);
                 using (SolidBrush wood = new SolidBrush(Color.FromArgb(255, 178, 119, 69)))
                 using (LinearGradientBrush bodyWood = new LinearGradientBrush(
                     new RectangleF(-21f, -17f, 40f, 34f),
-                    Color.FromArgb(255, 218, 164, 105),
-                    Color.FromArgb(255, 126, 76, 43),
+                    Color.FromArgb(255, 224, 174, 119),
+                    Color.FromArgb(255, 116, 68, 42),
                     LinearGradientMode.Horizontal))
                 using (SolidBrush soundHole = new SolidBrush(Color.FromArgb(255, 65, 42, 29)))
+                using (Pen bodyEdge = new Pen(Color.FromArgb(125, 78, 47, 31), 1.2f))
                 using (Pen neck = new Pen(wood, 9f))
                 using (Pen fret = new Pen(Color.FromArgb(205, 236, 207, 157), 1.1f))
                 using (Pen stringPen = new Pen(Color.FromArgb(205, 245, 225, 190), 0.7f))
                 {
                     g.FillEllipse(bodyWood, -21f, -17f, 40f, 34f);
-                    g.DrawEllipse(new Pen(Color.FromArgb(110, 78, 47, 31), 1.2f), -21f, -17f, 40f, 34f);
+                    g.DrawEllipse(bodyEdge, -21f, -17f, 40f, 34f);
                     g.FillEllipse(soundHole, -9f, -5f, 10f, 10f);
-                    g.DrawLine(neck, -2f, -1f, -56f, -8f);
-                    g.DrawLine(fret, -16f, -7f, -17f, 5f);
-                    g.DrawLine(fret, -27f, -8f, -28f, 4f);
-                    g.DrawLine(fret, -38f, -9f, -39f, 3f);
-                    g.DrawLine(stringPen, -3f, -4f, -55f, -11f);
-                    g.DrawLine(stringPen, -3f, -1f, -55f, -8f);
-                    g.DrawLine(stringPen, -3f, 2f, -55f, -5f);
+                    float neckEnd = Math.Max(58f, neckLength);
+                    g.DrawLine(neck, -12f, -1f, -neckEnd, 0f);
+                    for (int fretIndex = 1; fretIndex <= 5; fretIndex++)
+                    {
+                        float fx = -12f - (neckEnd - 12f) * fretIndex / 6f;
+                        g.DrawLine(fret, fx, -5f, fx, 5f);
+                    }
+                    g.DrawLine(stringPen, -3f, -4f, -neckEnd, -4f);
+                    g.DrawLine(stringPen, -3f, -1f, -neckEnd, -1f);
+                    g.DrawLine(stringPen, -3f, 2f, -neckEnd, 2f);
                 }
                 g.Restore(us);
-                // Fingertips sit over the neck and strings rather than floating beside the instrument.
+                // The fretting hand lands at the neck end; the strumming hand overlaps the soundbox.
                 DrawHandOverlay(g, leftHand, skin);
                 DrawHandOverlay(g, rightHand, skin);
             }
