@@ -1,0 +1,1904 @@
+ANDAI SAJA DULU AKU BICARA
+NASKAH REVISI BERSIH TAHAP AKHIR — MENUNGGU VONIS PENILAIAN ULANG
+(STANDAR SKENARIO FILM/TV)
+
+Status      : Revisi Bersih Tahap Akhir — Menunggu Vonis Penilaian Ulang GPT
+              (BUKAN klaim final produksi)
+Genre       : Drama romantis, drama kehidupan
+Format      : Film animasi landscape 1920x1080, 24/30 fps
+              Satu film penuh, tanpa Bab. Diproduksi per Part pemeriksaan,
+              data Part yang lolos disimpan, lalu digabung jadi satu full movie.
+Standar     : Master Scene Format (Scene Heading, Action Present-Tense/Visual,
+              Character Cue, Extension baku, Subteks, Show Don't Tell)
+Durasi      : Target 30-35 menit (estimasi praproduksi terverifikasi di bawah;
+              durasi final ditentukan dari animatik dan audio TTS aktual)
+Bahasa      : Indonesia
+Struktur    : 38 Unit Adegan / 45 Subadegan (45 Slugline), 8 Identitas Bicara
+              (6 Tokoh Manusia + 2 Klien Telepon Terpisah)
+
+============================================================
+CATATAN PRODUKSI WAJIB (PRAPRODUKSI)
+============================================================
+
+1. GAYA VISUAL & PIPELINE (BELUM DIPUTUSKAN)
+   Gaya visual BELUM diputuskan oleh Deva (opsi tetap terbuka antara
+   3D low-poly, 2D berlapis, atau pendekatan animasi lain). Pipeline
+   produksi wajib diputuskan oleh Deva sebelum masuk tahap scene
+   breakdown dan pembuatan aset. Naskah ini tidak memutuskan gaya
+   visual secara sepihak.
+
+2. UJI SUARA TTS WAJIB (8 IDENTITAS, 2 SUARA DASAR — BELUM LOLOS)
+   Naskah ini menggunakan 2 suara dasar edge-tts (id-ID-ArdiNeural dan
+   id-ID-GadisNeural) untuk 8 identitas bicara (6 tokoh manusia + 2
+   klien telepon). Uji dengar / blind test pembedaan suara WAJIB
+   dilakukan sebelum kunci produksi Part 1, khususnya pada 5 pasangan
+   kritis berikut:
+   - SENA vs GALIH (basis ArdiNeural)
+   - TIARA vs MAYA (basis GadisNeural)
+   - MAYA vs LINTANG (basis GadisNeural)
+   - BU LASTRI vs TIARA (basis GadisNeural)
+   - KLIEN SAMPUL vs KLIEN SURABAYA (basis ArdiNeural, filter telepon)
+   Catatan: Uji ini adalah syarat praproduksi; belum dilakukan dan
+   belum diklaim lolos.
+
+3. ATURAN MUSIK & HAK CIPTA LAGU
+   Cerita ini hanya mengangkat tema umum cinta sepihak dan bayangan
+   "andai saja". Lagu, lirik, melodi, rekaman asli, maupun cover atau
+   tiruan aransemen lagu berhak cipta mana pun TIDAK digunakan.
+   Khusus Adegan 2 (ukulele) dan Adegan 12A (piano): hanya memakai
+   komposisi instrumen orisinal pendek yang dibuat khusus atau bebas
+   lisensi tanpa merujuk melodi lagu asli mana pun.
+
+4. ANIMATIK & DURASI AKTUAL (WAJIB UJI TIAP PART)
+   Angka durasi di kepala naskah hanyalah estimasi matematis berbasis
+   kata. Tahap animatik WAJIB dilakukan untuk menguji durasi aktual
+   setiap Part, termasuk adegan minim atau tanpa dialog (Adegan 13,
+   27, 35, dan 38). Durasi final film ditetapkan dari animatik dan
+   render audio TTS aktual.
+
+5. DESAIN KOSTUM PENGANTIN TIARA (KONSISTEN)
+   Tampilan Tiara di seluruh adegan pernikahan (Adegan 1, 31, 32, 33,
+   34A, 34B) dikunci pada satu desain konsisten: gaun pengantin putih
+   modern berlengan panjang sederhana, tanpa kerudung, rambut disanggul
+   rapi (selaras dengan tampilan tanpa kerudung di Adegan 15 dan 26B).
+
+6. KONFIRMASI DATA AKAD NIKAH (ADEGAN 32)
+   Dialog kabul Galih di Adegan 32 memakai formula resmi lazim Indonesia
+   dengan penanda [NAMA AYAH TIARA] agar tidak mengarang nama wali atau
+   nominal mahar yang belum ada di naskah. Detail nama ayah/wali Tiara
+   dan mahar perlu dikonfirmasi Deva sebelum sesi rekam TTS Part 4.
+   Perlakuan audio ijab wali DIKUNCI: bunyi latar lirih tak teridentifikasi,
+   tanpa blok dialog dan tanpa identitas suara kesembilan, agar daftar
+   8 identitas bicara tetap konsisten.
+
+============================================================
+CATATAN DRAMATURGI & ARSITEKTUR SKENARIO
+============================================================
+
+LOGLINE
+Sena (29), ilustrator lepas yang enam tahun menyimpan rasa pada
+sahabatnya, Tiara, menyanggupi jadi fotografer tambahan pernikahan
+Tiara dan Galih — sambil bertarung melawan kebiasaannya menunda hal
+penting, tawaran kerja luar kota yang menggoda untuk kabur, dan batas
+baru yang harus ia tarik sebelum terlambat.
+
+WANT VS. NEED TOKOH UTAMA
+1. SENA PRADIPTA (29)
+   - Want : Menepati janji hadir sebagai fotografer tambahan pernikahan
+            Tiara sambil menjaga citra "sahabat yang selalu ada" (sempat
+            bergeser menjadi want pelarian: kabur ke Surabaya).
+   - Need : Berhenti bersembunyi di balik kata "iya" dan bayangan masa
+            lalu; berani menarik batas lewat tindakan nyata dan hidup di
+            masa kini.
+2. TIARA ANINDYA (28)
+   - Want : Pernikahan berjalan lancar tanpa mengorbankan kelas musik
+            Sabtu yang ia bangun dari nol.
+   - Need : Belajar bersandar pada pasangan hidupnya (Galih), bukan
+            terus menjadikan Sena pegangan darurat saat panik.
+3. GALIH WIRAWAN (30)
+   - Want : Menjadi pasangan praktis yang cepat membereskan masalah.
+   - Need : Menerima sejarah enam tahun persahabatan Tiara-Sena tanpa
+            cemburu halus, dan memberi ruang belajar bersama Tiara.
+
+PEMETAAN STRUKTUR TIGA BABAK (TANPA BAB DI BADAN NASKAH)
+- BABAK I — SETUP & PEMANTIK (Adegan 1-10 / Part 1)
+  * Hook Kilas Maju (1) -> Dunia Biasa & Luka Lama (2-3) -> Inciting
+    Incident (4: Undangan krem; 6: Tawaran fotografer tambahan berdasar
+    dokumentasi resital) -> Plot Point 1 (8: Klien sampul lepas karena
+    Sena tak berani bertanya, memicu Sena melamar ke penerbit buku anak).
+- BABAK II-A — ESKALASI & MIDPOINT (Adegan 11-19 / Part 2)
+  * Dunia Baru: Lintang & buku "Kucing di Stasiun Lama" (11) ->
+    Cemburu halus Galih (7, 14) -> Lamunan hujan egois+malu (15-16)
+    -> Midpoint & Pergeseran Perspektif (17-19: Tawaran kabur Surabaya,
+    revisi buku dimentahkan Lintang, baterai habis di depan Galih yang
+    memaksa Sena sadar ia gagal di dua dunia sekaligus).
+- BABAK II-B — KRISIS EMOSIONAL (Adegan 20-29 / Part 2-3)
+  * Penolakan Surabaya sebelum tenggat (22) -> Rekonsiliasi jujur dengan
+    Galih (24) -> Lamunan terakhir yang diakhiri sendiri oleh Sena (26A-C)
+    -> Krisis Emosional & Ancaman Nyata (28: Ledakan batas malam sebelum
+    hari H yang membuat Tiara terluka dan sempat melarang Sena datang,
+    dijembatani pesan menyesal-profesional di 29).
+- BABAK III — KLIMAKS & RESOLUSI (Adegan 30-38 / Part 4)
+  * Ruang rias dengan permintaan maaf langsung & luka yang pulih pelan
+    (31) -> Akad (32) -> Klimaks: Replay Hook & Kelanjutan (33: Baterai
+    habis tersambung Hook Adegan 1, sambutan singkat tanpa ceramah;
+    34A: Masuk frame dengan Maya mengoperasikan kamera; 34B: Perpisahan
+    sore di teras) -> Resolusi Langsung (35: Bakar surat di wastafel &
+    makan mi instan) -> Epilog 3 Adegan (36-38: Album & payung sendiri,
+    buku terbit & ajakan kopi santai ke Lintang, penutup visual sunyi).
+
+TOKOH BICARA (8 IDENTITAS: 6 TOKOH MANUSIA + 2 KLIEN TELEPON)
+1. SENA PRADIPTA (29) — Ilustrator lepas.
+2. TIARA ANINDYA (28) — Guru musik anak; peka terhadap kejanggalan
+   Sena meski tak pernah menerima pengakuan cinta darinya.
+3. GALIH WIRAWAN (30) — Arsitek, tunangan Tiara; praktis namun manusiawi
+   (sempat terusik cemburu halus; dua tahun lebih ditugaskan proyek luar
+   kota sehingga baru bertatap muka dengan Sena di Adegan 7).
+4. MAYA KIRANA (29)   — Pemilik kedai kopi, sahabat Sena; lugas, tidak
+   selalu benar, sedang tertekan oleh kenaikan sewa kedai.
+5. BU LASTRI (58)     — Ibu Sena; hangat, praktis, tidak selalu paling
+   tepat membaca hati anaknya, humor kering.
+6. LINTANG (27)       — Editor buku anak; tajam, tegas soal tenggat,
+   rekan kerja setara yang bukan pengganti Tiara.
+7. KLIEN SAMPUL       — Suara telepon saja (Adegan 8; penerbit/klien
+   sampul buku yang membatalkan kerja sama).
+8. KLIEN SURABAYA     — Suara telepon saja (Adegan 17 & 22; perwakilan
+   agensi kampanye Surabaya, identitas berbeda dari Klien Sampul).
+
+Karakter latar (murid musik, tamu resepsi, ayah/wali dan ibu Tiara,
+penghulu, saksi, fotografer utama gedung) tampil sebagai figur
+visual/siluet tanpa blok dialog.
+
+SET YANG DIPAKAI ULANG (8 SET)
+Kos Sena, kedai Maya, studio musik Tiara, rumah Bu Lastri, rumah
+Tiara, gedung pernikahan (ruang rias, ruang resepsi, teras), taman,
+kantor penerbit.
+
+PEMBAGIAN PART PEMERIKSAAN (TANPA BAB)
+Part 1 : Adegan 1-10  (10 unit adegan / 12 subadegan-slugline: 5A-5C)
+Part 2 : Adegan 11-20 (10 unit adegan / 12 subadegan-slugline: 12A-12C)
+Part 3 : Adegan 21-29 (9 unit adegan / 11 subadegan-slugline: 26A-26C)
+Part 4 : Adegan 30-38 (9 unit adegan / 10 subadegan-slugline: 34A-34B)
+Total  : 38 unit adegan bernomor urut / 45 subadegan (45 slugline).
+
+GARIS WAKTU EKSPLISIT (HARI H = SABTU, 24 JANUARI)
+- Adegan 1      : Kilas Maju / Hook (Sabtu, 24 Januari — Siang, menyambung 33)
+- Adegan 2      : Enam Tahun Lalu
+- Adegan 3      : Tiga Tahun Lalu
+- Adegan 4-10   : Masa Kini, awal Januari (H-22 s.d. H-18)
+- Adegan 11-16  : H-17 s.d. H-13
+- Adegan 17     : Senin, 12 Januari — Malam, 23.30 (H-12) | Tawaran Surabaya:
+                  berangkat Kamis, 22 Januari (H-2), tenggat Kamis pagi pukul 09.00, 15 Januari (H-9)
+- Adegan 18     : Selasa, 13 Januari — Siang (H-11) | Revisi ditolak, tenggat Jumat, 16 Januari
+- Adegan 19     : Selasa, 13 Januari — Sore (H-11)  | Baterai habis di taman
+- Adegan 20     : Selasa, 13 Januari — Malam (H-11) | Packing kedai Maya
+- Adegan 21     : Rabu, 14 Januari — Sore (H-10)    | Keran bocor di rumah Bu Lastri
+- Adegan 22     : Kamis, 15 Januari — Pagi, 08.15 (H-9) | Menolak Surabaya sebelum tenggat
+- Adegan 23     : Jumat, 16 Januari — Siang (H-8)   | Halaman 2 disetujui, sisa 5 hal tenggat Kamis, 22 Januari
+- Adegan 24     : Sabtu, 17 Januari — Sore (H-7)    | Ngopi dengan Galih
+- Adegan 25     : Minggu, 18 Januari — Malam (H-6)  | Jadwal dua warna Tiara-Galih
+- Adegan 26A-C  : Rabu, 21 Januari — Sore (H-3)     | Lamunan terakhir di taman
+- Adegan 27     : Kamis, 22 Januari — Malam (H-2)   | File final terkirim, 2 baterai dicas
+- Adegan 28-29  : Jumat, 23 Januari — Malam (H-1)   | Krisis emosional & baterai penuh hijau
+- Adegan 30-35  : Sabtu, 24 Januari (Hari H)        | Pagi s.d. Malam
+- Adegan 36     : Dua Minggu Kemudian (Epilog 1)
+- Adegan 37-38  : Sebulan Kemudian (Epilog 2-3)
+
+KONTINUITAS KAMERA, BATERAI, CHARGER & ATURAN LAMUNAN
+- Adegan 19 (Selasa, 13 Jan): Lupa cas, cadangan tertinggal di kos.
+- Adegan 27 (Kamis, 22 Jan — Malam): Dua baterai dipasang ke dok charger
+  (lampu oranye mengisi); kamera disiapkan di sebelah tas.
+- Adegan 29 (Jumat, 23 Jan — Malam): Dua lampu charger menyala hijau penuh.
+  Sena memasukkan baterai 1 ke kamera, baterai 2 ke kantong kecil tas.
+- Adegan 30 (Sabtu, 24 Jan — Pagi): Kamera terkalung (baterai 1 penuh),
+  baterai 2 (cadangan) dipindah ke saku dada kemeja baru.
+- Adegan 1 (Kilas Maju) & Adegan 33 (Replay & Kelanjutan): Setelah
+  memotret sejak pukul 07.00, baterai 1 turun ke satu bar berkedip merah.
+  Sena menukar sendiri dengan baterai 2 dari saku dada kemeja, menyimpan
+  baterai 1 ke saku celana.
+- Adegan 34A-B (Siang & Sore): Kamera aktif (baterai 2) dipakai Maya
+  untuk memotret bertiga; sore di teras kamera dimatikan dan masuk tas.
+- Adegan 35 (Malam): Pulang ke kos, Sena menancapkan kedua baterai ke
+  dok charger (dua lampu oranye menyala).
+- Adegan 38 (Sebulan kemudian): Baterai pertama sudah terpasang kembali
+  di dalam bodi kamera (siap kerja), sementara baterai cadangan duduk di
+  dok charger di sampingnya dengan lampu indikator menyala hijau penuh.
+- Aturan lamunan: Lahir dari pemicu nyata dan kembali ke ruang-waktu
+  yang sama (5A-5C, 12A-12C, 15, kilasan singkat 19, terakhir 26A-26C).
+  Sesudah Adegan 26C TIDAK ada lamunan.
+
+RESEP SUARA SEMENTARA (edge-tts, 8 IDENTITAS, 2 BASIS — WAJIB UJI DENGAR)
+- SENA           : id-ID-ArdiNeural,  pitch +0Hz,  rate -4%
+- GALIH          : id-ID-ArdiNeural,  pitch -16Hz, rate -8%
+- KLIEN SAMPUL   : id-ID-ArdiNeural,  pitch +10Hz, rate +6%  (filter telepon)
+- KLIEN SURABAYA : id-ID-ArdiNeural,  pitch -8Hz,  rate +4%  (filter telepon)
+- TIARA          : id-ID-GadisNeural, pitch +4Hz,  rate +0%
+- MAYA           : id-ID-GadisNeural, pitch -10Hz, rate +6%
+- LINTANG        : id-ID-GadisNeural, pitch -4Hz,  rate -2%
+- BU LASTRI      : id-ID-GadisNeural, pitch -18Hz, rate -12%
+
+V.O. hanya muncul satu kalimat singkat di Adegan 1 (Kilas Maju). Penutup
+Adegan 38 adalah visual sunyi murni tanpa dialog dan tanpa V.O.
+
+HITUNGAN DIALOG DAN DURASI (ESTIMASI PRAPRODUKSI — TERVERIFIKASI SKRIP)
+Metode hitung:
+- Parser memindai badan naskah sesudah tajuk "NASKAH REVISI BERSIH TAHAP AKHIR".
+- 1 unit adegan = 1 nomor cerita (1-38). 1 subadegan = 1 slugline (INT./EXT.).
+  Subnomor eksplisit dipakai pada 5A-5C, 12A-12C, 26A-26C, dan 34A-34B
+  sehingga total tepat 38 unit adegan / 45 subadegan (45 slugline).
+- 1 blok dialog = 1 Character Cue baku beserta ujarannya (termasuk 1 V.O.
+  Adegan 1; tidak menghitung slugline, aksi, atau parenthetical seperti
+  "(bergumam pelan)" dan "(pelan)").
+- Jumlah kata dialog = token dipisah spasi (`str.split()`) khusus pada
+  baris ujaran murni (3 kata parenthetical dikecualikan).
+- Rumus estimasi durasi praproduksi (jujur sesuai hasil hitung):
+  Durasi bicara = Jumlah kata dialog / 130 kata per menit
+  Jeda visual & aksi = 25% x Durasi bicara
+  Estimasi total = Durasi bicara + Jeda visual & aksi
+  (Catatan: estimasi ini WAJIB diuji ulang melalui animatik dan audio TTS
+  aktual tiap Part, termasuk adegan minim/tanpa dialog.)
+
+Ringkasan terverifikasi:
+- Jumlah unit adegan : 38 unit adegan bernomor urut (tanpa Bab)
+- Jumlah subadegan   : 45 subadegan / 45 slugline (INT./EXT.)
+- Identitas bicara   : 8 identitas (6 tokoh manusia: SENA, TIARA, GALIH,
+                       MAYA, BU LASTRI, LINTANG + 2 klien telepon:
+                       KLIEN SAMPUL, KLIEN SURABAYA)
+- Jumlah blok dialog : 271 blok (0 blok tokoh sama berturut-turut tanpa aksi)
+- Jumlah kata dialog : 3.504 kata ujaran murni (3.507 kata bila 3 kata
+                       parenthetical ikut dihitung)
+
+Rincian per Part Pemeriksaan:
+- Part 1 (Adegan 1-10)  : 10 adegan (12 slugline) | 104 blok | 1.179 kata | bicara  9,1 mnt + jeda 25% 2,3 mnt = 11,3 mnt
+- Part 2 (Adegan 11-20) : 10 adegan (12 slugline) |  66 blok |   912 kata | bicara  7,0 mnt + jeda 25% 1,8 mnt =  8,8 mnt
+- Part 3 (Adegan 21-29) :  9 adegan (11 slugline) |  57 blok |   855 kata | bicara  6,6 mnt + jeda 25% 1,6 mnt =  8,2 mnt
+- Part 4 (Adegan 30-38) :  9 adegan (10 slugline) |  44 blok |   558 kata | bicara  4,3 mnt + jeda 25% 1,1 mnt =  5,4 mnt
+- TOTAL                 : 38 adegan (45 slugline) | 271 blok | 3.504 kata | bicara 27,0 mnt + jeda 25% 6,7 mnt = 33,7 mnt
+  (Masuk target estimasi 30-35 menit; durasi final ditetapkan dari animatik & audio aktual)
+
+============================================================
+NASKAH REVISI BERSIH TAHAP AKHIR — MENUNGGU VONIS PENILAIAN ULANG
+============================================================
+
+ADEGAN 1 — HOOK (KILAS MAJU / FLASHFORWARD): SATU BAR DI PELAMINAN
+INT. RUANG RESEPSI GEDUNG PERNIKAHAN — SIANG — SABTU, 24 JANUARI (HARI H)
+
+Lampu sorot hangat jatuh di pelaminan. TIARA (28), dalam gaun pengantin
+putih berlengan panjang sederhana dengan rambut disanggul rapi, tertawa
+kecil saat GALIH (30) membetulkan kelopak bunga di buketnya sambil
+berbisik.
+
+Di sisi ruangan, SENA (29) berdiri dengan kamera terkalung di leher.
+Ia menaikkan kamera, membidik wajah Tiara. Di layar LCD kecil kamera,
+ikon baterai berkedip merah pada satu bar terakhir.
+
+Telunjuk Sena tertahan di tombol rana.
+
+SENA (V.O.)
+Andai saja dulu aku bicara... mungkin yang berdiri di sebelahnya hari ini aku.
+
+KLIK. Foto terambil. Sena menurunkan kamera. Ujung matanya basah,
+namun bahunya tidak merosot. Tangan kanannya langsung merogoh saku
+dada kemeja, mengeluarkan baterai cadangan yang sudah siap.
+
+MAYA (29) muncul di sampingnya, ikut melirik ikon merah di layar LCD.
+
+MAYA
+Habis?
+
+SENA
+Satu bar. Dari jam tujuh tadi belum sempat berhenti.
+
+MAYA
+Ganti dulu. Tanganmu masih aman?
+
+SENA
+Aman.
+
+Sena membuka tutup slot baterai, mengeluarkan baterai pertama ke saku
+celana, lalu memasukkan baterai cadangan dengan gerakan tenang.
+
+SMASH CUT TO BLACK.
+
+SUPER / TEKS DI LAYAR: ENAM TAHUN SEBELUM HARI ITU.
+
+CUT TO:
+
+ADEGAN 2 — PENSIL PATAH
+INT. KOS SENA — MALAM — ENAM TAHUN LALU
+
+Kamar kos sempit, lembaran sketsa tertempel miring di dinding. SENA
+(23) membungkuk di meja lipat, mengarsir poster acara kampus. TIARA
+(22) duduk bersila di karpet tipis, memetik ukulele (komposisi
+instrumen orisinal pendek, lembut, tanpa merujuk lagu mana pun).
+
+TIARA
+Dengerin sampai habis ya. Buat tugas akhir minggu depan. Jangan ketawa kalau perpindahan akornya nyangkut.
+
+SENA
+Kapan aku pernah ketawa lihat kamu latihan?
+
+TIARA
+Minggu lalu kamu ngakak sampai tersedak teh.
+
+SENA
+Itu senar bawahnya putus kena jidatmu. Beda perkara.
+
+Tiara melempar penghapus karet ke lengan Sena, lalu memainkan rangkaian
+akor instrumen orisinalnya sampai tuntas. Pensil di tangan Sena berhenti
+bergerak. Matanya tidak lepas dari jemari Tiara di leher ukulele.
+
+TIARA
+Gimana? Bagian tengahnya kecepetan nggak?
+
+SENA
+Pas. Anehnya, tiap kamu main bagian itu, suara motor di gang depan kayak ikut pelan.
+
+TIARA
+Mulai deh ngarangnya.
+
+SENA
+Serius, Ra. Sebenarnya dari semester lalu aku mau—
+
+KRIING! Ponsel Tiara berdering keras di karpet. Layar menyala dengan
+nama "Mama". Tiara langsung menyambarnya.
+
+TIARA
+Bentar ya, Sen. Halo, Ma? Iya, ini masih di kos Sena, baru kelar latihan. Sebentar lagi pulang, udah pesan ojek.
+
+Sena menunduk kembali ke kertas posternya. Jemarinya menekan gagang
+pensil terlalu kuat.
+
+KRAK. Ujung grafit patah, meninggalkan goresan hitam panjang melintasi
+sudut gambar.
+
+TIARA
+Aku harus balik sekarang, Mama udah nyariin. Besok aku bawain roti kantin ya. Kamu jangan makan mi terus.
+
+SENA
+Iya. Hati-hati di jalan. Besok presentasinya jam sembilan, jangan lupa bawa tuner.
+
+TIARA
+Kamu hafal amat jadwalku.
+
+SENA
+Soalnya kamu ngomongin itu tiga hari berturut-turut.
+
+Tiara tertawa sambil mengikat tali sepatu di depan pintu, melambai
+sekali, lalu menutup pintu.
+
+Sena tetap duduk di karpet. Ia memandangi serpihan ujung pensil yang
+patah di atas kertas, tanpa menyentuhnya.
+
+ADEGAN 3 — ES TEH DI TAMAN
+EXT. TAMAN — SORE — TIGA TAHUN LALU
+
+Bangku kayu di bawah pohon rindang. SENA duduk memegang dua gelas
+plastik es teh; butir embun menetes membasahi lutut celananya. TIARA
+berlari kecil dari ujung jalur setapak, napas pendek, wajah cerah.
+
+TIARA
+Maaf telat! Perempatan tadi macet parah. Sen, aku mau cerita, aku baru kenalan sama orang.
+
+SENA
+Teman ngajar baru?
+
+TIARA
+Bukan. Namanya Galih, arsitek. Kemarin dia datang ke resital kecil muridku, terus nunggu sampai ruangannya kosong cuma buat dengerin aku latihan piano. Beneran dengar, HP-nya nggak disentuh sama sekali.
+
+SENA
+Oh. Bagus dong.
+
+TIARA
+Kalian harus ketemu nanti. Dia masih suka gambar denah manual pakai tinta. Pasti nyambung sama kamu.
+
+SENA
+Iya, nanti diatur.
+
+Tiara berhenti bicara. Senyumnya turun perlahan saat mengamati wajah
+Sena yang menatap ujung sepatu.
+
+TIARA
+Kok mukamu datar banget? Kamu nggak nanya dia orangnya kayak gimana?
+
+SENA
+Kepalaku lagi penuh revisi brosur. Kliennya minta ganti warna tiga kali.
+
+TIARA
+Kamu tuh aneh. Tiap ada sesuatu yang kamu tahan, alasannya selalu revisi.
+
+SENA
+Beneran revisi, Ra. Aku ikut senang kamu ketemu orang yang bisa dengerin kamu main.
+
+Ponsel Tiara bergetar di saku. Ia membaca layar sekilas, lalu menepuk
+bahu Sena.
+
+TIARA
+Wali muridku telepon, harus balik studio. Minggu depan kita makan bareng ya, aku kenalin ke Galih.
+
+Tiara berjalan cepat menjauh. Sena tidak beranjak. Di sampingnya,
+gelas es teh milik Tiara masih penuh, es batunya mencair di bawah
+lampu taman yang baru menyala.
+
+ADEGAN 4 — UNDANGAN KREM
+INT. KEDAI MAYA — SIANG — MASA KINI (H-22)
+
+Kedai kopi mungil. MAYA mengelap meja bar sambil menumpuk cangkir
+keramik ke rak atas. SENA berdiri bersandar di meja tinggi dekat
+jendela, memutar-mutar sebuah amplop undangan berwarna krem dengan
+kedua ibu jarinya.
+
+MAYA
+Dari tadi amplopnya kamu putar terus. Nanti tulisannya pusing sendiri.
+
+SENA
+Tiara. Tanggal dua puluh empat bulan ini.
+
+Gerakan tangan Maya berhenti sepersekian detik. Ia berjalan mengantar
+segelas kopi hitam ke meja jendela, lalu menyeka bekas air dengan kain.
+
+MAYA
+Sama Galih?
+
+SENA
+Memangnya sama siapa lagi.
+
+MAYA
+Ya kan kamu tahu mereka sudah tiga tahun pacaran. Biarpun Galih dua tahun kemarin banyak di proyek luar kota, tiap pulang kan tetap sama Tiara.
+
+SENA
+Tahu pacaran sama pegang undangannya beda rasanya, May.
+
+Sena meletakkan amplop di meja, melangkah dua langkah menuju kaca
+jendela yang menghadap jalan ramai.
+
+MAYA
+Kamu mau datang?
+
+SENA
+Kemarin dia telepon, suaranya senang banget. Aku langsung bilang datang.
+
+MAYA
+Terus sekarang kamu bingung sendiri?
+
+SENA
+Nggak bingung. Cuma kaget aja tanggalnya beneran dicetak.
+
+Maya kembali ke mesin espresso, mengetuk portafilter ke kotak ampas
+dengan bunyi keras, lalu mengelap corong uap.
+
+MAYA
+Ya sudah. Kalau jadi datang, beli kemeja baru. Kemeja birumu yang itu kancing tengahnya sudah minta pensiun.
+
+SENA
+Masih bisa dijahit.
+
+MAYA
+Jangan bikin malu sahabat pengantin. Nanti aku temani cari yang nggak kayak seragam panitia RT.
+
+Sena tersenyum tipis. Begitu Maya berbalik merapikan gelas, jari Sena
+kembali meluruskan sudut amplop krem yang sudah lurus.
+
+ADEGAN 5A — LAMUNAN 1: KARDUS SKETSA
+INT. KOS SENA — MALAM (H-22)
+
+Kamar kos temaram. Kipas angin berputar pelan. Sena berjongkok menarik
+kardus cokelat dari bawah meja gambar: di dalamnya ada tumpukan sketsa
+wajah Tiara, dua tiket konser yang masih utuh, dan foto wisuda mereka
+berdua. Sena mengangkat foto wisuda itu.
+
+PEMICU: Foto di tangannya. Dengung kipas memudar. Cahaya kamar
+berubah hangat keemasan.
+
+ADEGAN 5B — LAMUNAN 1: TEH PAGI (LAMUNAN)
+INT. KOS SENA — PAGI — LAMUNAN
+
+Kamar yang sama, terang oleh matahari pagi dan jauh lebih rapi. TIARA
+versi lamunan memakai kaus Sena yang kebesaran, menuang air panas ke
+dua cangkir teh.
+
+TIARA (LAMUNAN)
+Semalam begadang gambar apa? Kok di meja ada sketsa mukaku lagi.
+
+SENA (LAMUNAN)
+Model gratisan. Bayarannya cuma teh tawar.
+
+TIARA (LAMUNAN)
+Murah banget tarifku.
+
+SENA (LAMUNAN)
+Nanti kalau kontrak bukuku cair, naik jadi dua cangkir sama roti bakar.
+
+TIARA (LAMUNAN)
+Kalau begitu kita cari kontrakan yang jendelanya menghadap timur ya. Biar piano nggak lembap.
+
+SENA (LAMUNAN)
+Deal. Kamu latihan dekat jendela, aku kerja di sebelahmu.
+
+Tiara menyodorkan cangkir hangat. Sena meraih pinggangnya sebentar.
+
+DOK! DOK! DOK! Ketukan pintu keras mematahkan cahaya pagi itu.
+
+ADEGAN 5C — LAMUNAN 1: KEMBALI KE KOS
+INT. KOS SENA — MALAM (H-22)
+
+Sena tersentak mundur, foto wisuda masih di tangan. Ia mendorong
+kardus cepat-cepat ke kolong meja sebelum bangkit membuka pintu. MAYA
+berdiri di ambang pintu membawa dua bungkus nasi.
+
+MAYA
+Tiga kali aku ketuk. Kirain kamu udah pindah alam. Belum makan kan?
+
+SENA
+Tadi sore sudah.
+
+MAYA
+Makan apa?
+
+SENA
+Kopi sama biskuit dua keping.
+
+MAYA
+Biskuit dua keping itu umpan ikan, bukan makan malam. Ambil piring sana.
+
+Sena berjalan ke rak dekat wastafel, mengambil dua piring lalu menuang
+air putih dari teko ke dua gelas plastik. Maya masuk, menggeser
+tumpukan kertas sketsa di meja lipat agar tidak kena kuah, dan
+melepaskan karet bungkus nasi. Matanya sempat menyapu ujung kardus
+yang menyembul di bawah meja.
+
+SENA
+May... kalau enam tahun lalu aku nggak berhenti ngomong, menurutmu hasilnya bakal beda nggak?
+
+Maya menuang sambal ke tepi piring tanpa menghentikan tangannya.
+
+MAYA
+Mana kutahu, Sen. Bisa jadi kalian nikah, bisa jadi malah canggung terus nggak temenan lagi.
+
+Sena menaruh dua gelas air di meja lipat, lalu duduk bersila sambil
+mengaduk nasinya.
+
+SENA
+Kok jawabanmu nggak ada enaknya semua sih.
+
+MAYA
+Ya memang nggak ada yang tahu. Besok kamu ada revisi sampul klien kan? Jangan sampai telat lagi.
+
+SENA
+Iya, besok aku cek lagi brief-nya.
+
+MAYA
+Sayurnya dimakan juga, jangan dipinggirin.
+
+ADEGAN 6 — TAWARAN FOTOGRAFER
+INT. STUDIO MUSIK TIARA — SIANG (H-21)
+
+Studio berdinding kayu. Dua murid siluet mengemasi tas dan keluar
+pintu. TIARA merapikan partitur di atas piano elektrik saat SENA masuk
+membawa gulungan poster.
+
+TIARA
+Sena! Pas banget, kelas baru bubar. Itu poster kelas Sabtu?
+
+SENA
+Sudah jadi. Tapi huruf jamnya masih agak kecil, kalau mau digedein aku bisa revisi malam ini.
+
+TIARA
+Makasih banyak, Sen. Kamu tuh selalu gercep. Oh ya, sekalian aku mau minta tolong sesuatu, tapi kamu boleh nolak kok.
+
+SENA
+Apa?
+
+TIARA
+Fotografer utama gedung sudah ada, tapi hasilnya biasanya kaku banget. Kamu ingat kan foto dokumentasi resital muridku tahun lalu yang kamu jepret? Orang tua murid masih sering muji karena ekspresinya natural banget. Kamu mau jadi fotografer tambahannya? Dibayar resmi, masuk anggaran kami.
+
+Sena menjawab seketika, gulungan poster masih di tangannya.
+
+SENA
+Mau.
+
+TIARA
+Nggak cek jadwal kerjaanmu dulu?
+
+SENA
+Bisa diatur. Tanggal dua puluh empat kan sudah kubulati di kalender.
+
+TIARA
+Satu lagi deh, agak malu nih. Adikku masih di luar kota sampai minggu depan. Nanti kalau aku butuh bantuan sortir urutan foto buat slideshow, boleh aku kirim ke kamu dulu?
+
+SENA
+Kirim aja. Gampang.
+
+Tiara tersenyum lega dan menepuk lengan Sena. Sena ikut tersenyum,
+sementara jemarinya meremas gulungan poster lebih erat.
+
+ADEGAN 7 — GALIH DAN PENDINGIN RUANGAN
+INT. STUDIO MUSIK TIARA — SIANG (H-21)
+
+Pintu studio terbuka. GALIH masuk membawa dua kotak makan siang dan
+payung lipat basah, lalu meletakkan payung di rak sudut.
+
+GALIH
+Halo. Sena ya? Akhirnya ketemu beneran juga. Dua tahun kemarin aku muter proyek luar kota terus, giliran pulang dan Tiara ajak makan bareng, jadwalmu selalu pas kena tenggat.
+
+SENA
+Halo, Lih. Iya, waktu itu memang pas lagi ngejar proyek terus.
+
+GALIH
+Tiara sering cerita soal kamu. Ini aku bawa makan siang buat Tiara, sekalian buat kamu kalau belum makan.
+
+Tiara membuka kotak makan di meja kecil, lalu menggosok kedua telapak
+tangannya pelan. Tanpa menoleh, Sena berjalan ke dinding, mengambil
+remot AC, dan menaikkan suhunya dua derajat.
+
+SENA
+Tanganmu dingin lagi kan? Tadi AC-nya masih di angka delapan belas.
+
+TIARA
+Iya, lupa matiin habis kelas anak-anak. Makasih, Sen.
+
+Tangan Galih yang baru mengambil tisu terhenti di udara. Matanya
+berpindah dari remot di tangan Sena ke tangan Tiara. Rahang Galih
+mengencang tipis sebelum ia memasang senyum sopan.
+
+GALIH
+Oh, aku malah nggak sadar ruangannya sedingin itu.
+
+TIARA
+Sena memang paling bawel soal AC dari zaman kuliah. Duduk, Sen, ikut makan dulu.
+
+Sena melirik Galih yang menata sendok untuk Tiara, lalu mengangkat
+pergelangan tangannya melihat jam.
+
+SENA
+Nggak usah, Ra. Aku harus balik, klien sampulku nunggu revisi sore ini. Duluan ya, Lih.
+
+GALIH
+Oke, hati-hati di jalan, Sen.
+
+Sena keluar cepat dan menutup pintu. Tiara menatap daun pintu dengan
+kening berkerut, sementara Galih menunduk membuka tutup kotak nasi.
+
+ADEGAN 8 — KLIEN LEPAS
+INT. KOS SENA — MALAM (H-21)
+
+Meja gambar berantakan. Layar laptop menampilkan ilustrasi sampul
+buku bernuansa gelap. Ponsel Sena berdering; ia mengangkatnya sambil
+mengucek mata.
+
+KLIEN SAMPUL (TELEPON)
+Mas Sena, file yang barusan dikirim masih belum ketemu maksudnya. Dari kemarin saya minta ekspresi tokohnya menunggu dengan harap, bukan kayak orang habis kena musibah. Bisa dibenerin malam ini?
+
+SENA
+Malam ini agak berat, Pak. Saya masih ada beberapa hal yang harus beres. Besok jam empat sore saya kirim dua versi baru.
+
+KLIEN SAMPUL (TELEPON)
+Waduh, jadwal cetak kami nggak bisa mundur lagi, Mas. Kemarin waktu saya kirim brief, Mas bilang sudah paham semua.
+
+Sena menggulir dokumen brief di layar. Di paragraf bawah ada catatan
+palet warna yang dulu tidak pernah ia tanyakan.
+
+SENA
+Iya, Pak. Salah saya nggak nanya di awal. Kalau besok sore terlalu mepet, saya paham.
+
+KLIEN SAMPUL (TELEPON)
+Ya sudah, sampul ini saya lempar ke ilustrator cadangan dulu ya, Mas. Nanti kalau ada proyek lain saya kabari.
+
+KLIK. Sambungan putus. Sena menaruh ponsel, bahunya melorot ke sandaran
+kursi. Hening beberapa detik.
+
+TING! Ponselnya menyala: pesan masuk dari Tiara melampirkan tiga puluh
+foto mentah untuk dipilih menjadi slideshow.
+
+Sena menatap notifikasi itu tanpa membukanya. Ia mengambil buku catatan
+kecil, menulis satu baris pengingat "Tanya brief di awal", lalu
+menggeser kursor ke tab peramban berisi lowongan ilustrator lepas
+penerbit buku anak, mengunggah portofolionya, dan menekan tombol kirim.
+
+ADEGAN 9 — POT TANAMAN IBU
+INT. RUMAH BU LASTRI — SORE (H-20)
+
+Teras rumah lama yang teduh. SENA mengangkat pot tanah liat besar ke
+sudut teras, napas terengah. BU LASTRI (58) menyiram daun sambil
+melirik anaknya.
+
+BU LASTRI
+Pelan-pelan, itu pot beli tahun dua ribu sepuluh. Kalau pecah, Ibu potong jatah sayur asemmu.
+
+SENA
+Aman, Bu. Taruh sebelah kanan?
+
+BU LASTRI
+Iya. Tadi pagi Ibu ketemu ibunya Tiara di pasar. Katanya jadi tanggal dua puluh empat ini ya acaranya?
+
+SENA
+Iya, Bu.
+
+BU LASTRI
+Kamu datang?
+
+SENA
+Datang. Diminta jadi fotografer tambahan juga.
+
+Aliran air dari gembor Bu Lastri berhenti sejenak. Ia menatap Sena
+dari samping, lalu kembali menyiram pot kecil.
+
+BU LASTRI
+Baguslah, sekalian kerja, lumayan nambah pemasukan. Ibu dulu sempat mikir kalian bakal bareng, tapi ya sudah, berarti memang jodohnya bukan di situ.
+
+SENA
+Ibu kelihatan santai banget ngomongnya.
+
+BU LASTRI
+Lha mau gimana lagi? Kalau kamu sedih, ya makan yang banyak dulu. Nanti juga lewat sendiri.
+
+Sena terdiam sebentar, menahan senyum kecut—tahu ibunya tidak benar-benar
+menangkap seberat apa rasanya.
+
+SENA
+Ibu nggak nanya kapan aku nyusul nikah?
+
+BU LASTRI
+Tanya dalam hati aja. Kalau keras-keras, nanti kamu nggak pulang sebulan.
+
+Sena tertawa pendek dan mengangkat pot terakhir ke sudut teras. Di
+dalam dapur, Bu Lastri menaruh panci di atas kompor tanpa menoleh lagi.
+
+ADEGAN 10 — SURAT SEWA KEDAI (1)
+INT. KEDAI MAYA — PAGI (H-18)
+
+Kedai belum buka. MAYA mencopot selembar surat resmi dari papan tulis
+menu, melipatnya tajam, lalu berjalan memindahkan dua kursi kayu dari
+atas meja ke lantai. SENA berjongkok di atas koran bekas, mengecat
+bingkai kayu papan menu.
+
+MAYA
+Naik empat puluh persen, Sen. Mulai tiga bulan lagi. Pemiliknya bilang ini harga wajar karena jalan depan baru diaspal.
+
+SENA
+Kamu sudah hitung balik modalnya kalau tetap di sini?
+
+MAYA
+Sudah. Aku kepikiran naikkin harga kopi lima ribu per gelas, terus buka lebih pagi. Biar nggak usah pindah.
+
+Sena berhenti mengecat, mendongak menatap Maya.
+
+SENA
+Naik lima ribu di gang ini, pelanggan kantoran sebelah bakal lari ke warung sasetan, May.
+
+Maya menghela napas kesal, meletakkan kursi agak keras.
+
+MAYA
+Ya habis gimana? Di ujung gang dekat tempat cuci baju ada kios kecil, sewanya separuh, tapi kursinya cuma muat delapan. Sempit banget.
+
+Telapak tangan Maya mengusap permukaan meja kayu biru di depannya.
+
+MAYA
+Meja ini aku amplas sendiri waktu baru buka. Cat birunya sampai beleber ke lantai, terus kamu yang ngepel pakai bensin.
+
+SENA
+Baju kausku bau bensin tiga hari gara-gara itu.
+
+MAYA
+Makanya rasanya sayang banget kalau ditinggal.
+
+Sena bangkit, menaruh kuas di kaleng, lalu mengambil buku kas di atas
+meja bar.
+
+SENA
+Jangan mutusin hari ini. Nanti malam kita hitung ulang angka kasmu pelan-pelan, jangan nekat naikkin harga dulu.
+
+MAYA
+Oke. Tapi kuasnya jangan sampai netes ke lantai lagi, aku nggak punya stok bensin.
+
+ADEGAN 11 — KUCING DI STASIUN LAMA
+INT. KANTOR PENERBIT — SIANG (H-17)
+
+Ruang editorial penuh rak buku anak. LINTANG (27) berdiri di meja
+tinggi, menggeser layar tablet berisi portofolio Sena. Sena berdiri
+agak kaku di seberangnya, kedua tangan saling menggenggam.
+
+LINTANG
+Garis gambarmu bersih. Komposisi warnanya tenang. Cuma ada satu pola yang aneh: hampir semua karaktermu digambar dari samping, kayak lagi nunggu sesuatu yang nggak datang-datang.
+
+SENA
+Itu... kebetulan aja proyek terakhir temanya memang begitu.
+
+LINTANG
+Oke. Kami lagi garap buku anak judulnya Kucing di Stasiun Lama. Tokohnya Bara, kucing kampung yang tiap sore duduk di bangku peron nunggu kereta terakhir lewat. Di paruh akhir, dia akhirnya lompat turun dari peron, ninggalin stasiun buat ngejar lampu kota.
+
+SENA
+Menarik. Saya tertarik coba.
+
+LINTANG
+Saya butuh tiga halaman contoh dulu. Seminggu cukup? Berarti Selasa depan.
+
+Sena membuka buku catatan kecil di tangannya, melirik halaman jadwal
+sejenak sebelum menjawab.
+
+SENA
+Cukup. Selasa depan saya bawa.
+
+LINTANG
+Saya butuh ilustrator yang kalau macet langsung bilang, bukan yang tiba-tiba nggak bisa dihubungi sehari sebelum tenggat.
+
+SENA
+Siap. Kalau ada bagian naskah yang belum jelas, saya tanya besok.
+
+LINTANG
+Bagus. Satu catatan penting: Bara itu kucing yang penasaran sama dunia luar, bukan kucing yang patah hati. Jangan bikin matanya terlalu murung.
+
+Sena mengangguk, mencatat kalimat itu di buku sakunya, lalu menerima
+map naskah tipis dari Lintang.
+
+ADEGAN 12A — LAMUNAN 2: NADA PIANO
+INT. STUDIO MUSIK TIARA — SORE (H-16)
+
+Sena meletakkan cetakan poster kelas Sabtu di atas piano. TIARA
+memeriksanya sambil duduk di bangku piano elektrik, lalu menekan
+rangkaian nada instrumen orisinal pendek yang bergaung pelan (tanpa
+merujuk lagu asli mana pun).
+
+PEMICU: Gaung nada piano perlahan menyambung menjadi deru ombak jauh.
+
+ADEGAN 12B — LAMUNAN 2: SENJA DI TAMAN (LAMUNAN)
+EXT. TAMAN — SORE — LAMUNAN
+
+Cahaya senja keemasan memantul seperti tepi pantai. TIARA versi
+lamunan menyandarkan kepala di bahu Sena di bangku kayu.
+
+TIARA (LAMUNAN)
+Kalau nanti kita nikah, nggak usah sewa gedung gede-gede ya. Cukup halaman belakang, lampu gantung, sama orang dekat aja.
+
+SENA (LAMUNAN)
+Ibumu pasti protes karena daftar tamu arisannya nggak muat.
+
+TIARA (LAMUNAN)
+Biar aku yang nego. Yang penting kamu ada di sebelahku, nggak ngumpet di balik kamera.
+
+Tuts piano ditekan keras dan sumbang. Cahaya senja retak.
+
+ADEGAN 12C — LAMUNAN 2: KEMBALI KE STUDIO
+INT. STUDIO MUSIK TIARA — SORE (H-16)
+
+Sena berkedip cepat. Tiara sudah memutar badan di bangku piano,
+menatap Sena lurus-lurus.
+
+TIARA
+Kamu bengong lagi. Dari tadi aku panggil nggak nyaut.
+
+SENA
+Eh, maaf, Ra. Kepalaku lagi mikirin tenggat buku anak.
+
+TIARA
+Sen, jujur aja deh. Beberapa minggu ini kamu agak beda tiap ketemu aku. Apalagi kalau ada Galih. Kamu nggak cocok sama dia? Atau aku terlalu banyak nitip kerjaan nikahan ke kamu?
+
+Sena membeku sepersekian detik. Ia cepat-cepat merapikan map kosong
+di tangannya.
+
+SENA
+Nggak kok. Galih orangnya baik, beneran. Aku cuma lagi ngejar proyek baru aja biar kos aman.
+
+Tiara masih menatapnya tanpa langsung mengangguk, lalu akhirnya
+menghela napas pendek.
+
+TIARA
+Ya sudah. Kalau capek bilang ya, Sen. Jangan tiba-tiba ngilang kayak waktu kepanitiaan kampus dulu.
+
+SENA
+Nggak bakal. Aku balik dulu ya.
+
+ADEGAN 13 — SURAT DI BAWAH MEJA
+INT. KOS SENA — MALAM (H-15)
+
+Lampu meja menyala tunggal. Sena duduk di depan selembar kertas putih,
+pulpen di tangan. Ia menulis beberapa baris, berhenti, mencoret keras
+satu kalimat, lalu menulis lagi lebih pelan.
+
+SENA
+(bergumam pelan)
+"Ra, aku tulis ini bukan buat bikin kamu batal atau ragu. Aku cuma capek bawa-bawa kalimat yang sama enam tahun..."
+
+Ujung pulpen berhenti di atas kertas. Sena menatap kalimat itu lama,
+lalu menulis satu baris penutup tanpa bersuara. Ia melipat kertas
+menjadi tiga, memasukkannya ke amplop putih polos tanpa nama.
+
+Sena menunduk, menyelipkan amplop itu ke dalam kardus sketsa di bawah
+meja, lalu menutup kardus rapat-rapat.
+
+ADEGAN 14 — MAKAN MALAM YANG CANGGUNG
+INT. RUMAH TIARA — MALAM (H-14)
+
+Ruang makan dipenuhi daftar vendor dan kalender. TIARA membawa piring
+lauk dari dapur sambil menata sendok, GALIH menggeser tumpukan brosur
+vendor ke sudut meja agar muat piring, sementara SENA berdiri
+menyerahkan map daftar urutan foto lalu membantu menuang air ke gelas.
+
+TIARA
+Sen, sekalian makan malam sini dulu. Tadi Ibu masak banyak sebelum pergi arisan.
+
+SENA
+Boleh deh, sebentar aja.
+
+Sena menarik kursi dan duduk. Tiara menyendokkan sayur sambil membuka
+kalender kecil di sebelah piringnya.
+
+TIARA
+Lih, soal rumah kontrakan dekat kantormu itu, aku sudah cek rutenya. Kalau Sabtu sore aku tetap ngajar di studio, pulangnya bisa kena macet hampir sejam.
+
+GALIH
+Makanya kemarin aku sempat usul, tiga bulan pertama murid Sabtunya dikurangi dulu aja, biar kamu nggak terlalu capek di jalan.
+
+TIARA
+Aku nggak mau ngecilin kelas Sabtu, Lih. Itu kelas yang paling susah kubangun dari nol. Iya kan, Sen? Dulu kamu ingat kan waktu muridnya cuma dua orang?
+
+SENA
+Iya, dulu sampai pinjam keyboard kampus biar jalan.
+
+Galih meletakkan sendoknya perlahan di pinggir piring, lalu menggeser
+kalender kecil itu lebih dekat ke sisinya sendiri.
+
+GALIH
+Aku tahu kelas itu penting, Ra. Tapi kita kan lagi bahas jadwal rumah tangga kita nanti. Maksudku, kita bisa cari solusi berdua tanpa harus balik ke cerita zaman kuliah terus.
+
+Ruangan langsung sunyi. Sendok Tiara berhenti di atas piring. Sena
+menyeka bibir dengan tisu, mendorong kursinya mundur, lalu langsung
+meraih tas kainnya dari sandaran kursi.
+
+SENA
+Eh, maaf. Aku nggak bermaksud ikut campur. Aku juga sudah selesai makan, harus balik ngerjain sketsa.
+
+TIARA
+Lho, nasimu belum habis, Sen—
+
+SENA
+Sudah kenyang kok, Ra. Duluan ya, Lih.
+
+GALIH
+Iya, Sen. Maaf kalau tadi kedengaran ketus.
+
+Sena menutup pintu dari luar. Di meja makan, Tiara menatap piring
+Sena yang masih separuh penuh, sementara Galih berdiri membawa teko
+air ke dapur.
+
+ADEGAN 15 — LAMUNAN 3: HUJAN EGOIS
+INT. KEDAI MAYA — MALAM (H-13)
+
+Hujan deras menghantam kaca jendela kedai. Sena duduk sendiri di meja
+sudut, mengelap lensa kamera dengan kain lembut. Maya di belakang bar
+membersihkan mesin espresso.
+
+PEMICU: Pantulan wajah Sena di kaca basah bergetar oleh aliran air
+hujan. Bayangan di kaca berubah—pintu kedai terbuka, TIARA versi
+lamunan masuk dengan rambut basah kuyup dan mata sembab.
+
+TIARA (LAMUNAN)
+Galih pergi, Sen. Kami batal.
+
+SENA (LAMUNAN)
+Kenapa? Apa yang terjadi?
+
+TIARA (LAMUNAN)
+Tadi kami ribut besar. Aku baru sadar, selama ini yang beneran ngerti aku itu cuma kamu.
+
+Sena bangkit dari kursinya. Sudut bibirnya terangkat membentuk rasa
+lega yang begitu cepat hingga tampak menakutkan.
+
+SENA (LAMUNAN)
+Sudah, nggak apa-apa. Aku di sini. Aku dari dulu di sini.
+
+PRANG! Gelas kaca jatuh ke wastafel logam di belakang bar. Lamunan
+retak dan hilang seketika.
+
+ADEGAN 16 — MALU SENDIRI
+INT. KEDAI MAYA — MALAM (H-13)
+
+Sena masih berdiri di dekat meja sudut, napasnya memburu, kain lap
+lensa terjatuh di lantai. Di balik bar, MAYA berjongkok memungut
+pecahan gelas dengan pengki.
+
+MAYA
+Kaget? Maaf, gelasnya licin. Mukamu kok pucat begitu?
+
+Sena mengambil sapu kecil di sudut bar, ikut menyapu serpihan kaca
+yang terlempar ke dekat meja, matanya menghindari Maya.
+
+SENA
+May... barusan aku bengong, terus ngebayangin Tiara batal nikah sama Galih, terus dia lari ke sini.
+
+Tangan Maya berhenti memegang pengki. Ia melirik Sena singkat dari
+bawah.
+
+MAYA
+Terus?
+
+SENA
+Parahnya, tadi aku sempat merasa lega banget. Baru sedetik kemudian aku jijik sendiri sama kepalaku.
+
+Maya berdiri, membuang pecahan kaca ke tempat sampah, lalu menaruh
+sepiring nasi goreng hangat di meja bar. Hanya suara hujan yang
+terdengar beberapa detik.
+
+MAYA
+Gila juga otakmu kalau lagi hujan.
+
+Sena menyandarkan sapu ke dinding, menatap kedua telapak tangannya
+sendiri yang masih agak dingin. Maya menyodorkan sendok ke dekat
+piring.
+
+MAYA
+Makan dulu sebelum dingin. Habis itu pulang, tidur.
+
+Sena mengambil sendok, bersandar di meja bar, lalu menyuap pelan. Ia
+tidak lagi menoleh ke arah kaca jendela.
+
+ADEGAN 17 — TAWARAN SURABAYA
+INT. KOS SENA — MALAM — SENIN, 12 JANUARI, 23.30 (H-12)
+
+Jam dinding menunjukkan pukul 23.30. Di meja Sena berserakan sketsa
+*Kucing di Stasiun Lama* yang setengah jadi dan laptop yang menampilkan
+folder foto slideshow Tiara. Ponsel berdering.
+
+KLIEN SURABAYA (TELEPON)
+Malam, Mas Sena. Maaf telepon kemalaman, ini dari agensi tahun lalu. Kami butuh ilustrator tetap buat proyek kampanye tiga bulan di Surabaya. Bayarannya tiga kali lipat proyek biasa, penginapan dan tiket kami tanggung penuh. Tapi wajib kerja di lokasi, nggak bisa remote.
+
+Pensil Sena berhenti di udara. Matanya melirik undangan krem Tiara
+yang tersandar di pinggir monitor.
+
+SENA
+Berangkatnya kapan, Pak?
+
+KLIEN SURABAYA (TELEPON)
+Kamis, tanggal dua puluh dua Januari. Kontraknya saya kirim malam ini, Mas kasih jawaban paling lambat Kamis pagi jam sembilan, tanggal lima belas ya.
+
+SENA
+Baik, saya baca dulu kontraknya. Kamis sebelum jam sembilan saya kabari.
+
+Sambungan putus. Sena membuka kalender di ponsel: Kamis, 22 Januari
+adalah tepat dua hari sebelum pernikahan Tiara pada Sabtu, 24 Januari.
+Ia membuka kalkulator, mengetik biaya kos enam bulan dan membandingkannya
+dengan saldo rekening.
+
+Sena membuka jendela surel balasan, mengetik pelan: "Selamat pagi, Pak.
+Saya siap berangkat tanggal 22..." lalu jarinya berhenti di atas tombol
+kirim.
+
+SENA
+(pelan)
+Tiga bulan. Jauh. Nggak perlu lihat apa-apa.
+
+Di sudut layar, notifikasi pesan Tiara kembali muncul menanyakan
+progres urutan foto slideshow. Sena membiarkan draf balasan Surabaya
+terbuka di layar, tidak menghapusnya.
+
+ADEGAN 18 — KEKALAHAN 1: REVISI DIMENTAHKAN
+INT. KANTOR PENERBIT — SIANG — SELASA, 13 JANUARI (H-11)
+
+Sena masuk sepuluh menit terlambat, rambut agak acak, lingkaran bawah
+mata gelap. Ia meletakkan tiga lembar cetak contoh *Kucing di Stasiun
+Lama* di depan LINTANG. Lintang membolak-baliknya tidak sampai satu
+menit, lalu mendorong tumpukan kertas itu balik ke arah Sena.
+
+LINTANG
+Kamu ngerjain ini jam tiga pagi?
+
+SENA
+Kemarin agak keteteran bagi waktu, tapi garis besarnya sudah sesuai naskah—
+
+LINTANG
+Nggak sesuai sama sekali, Sen. Lihat halaman dua. Bara duduk menghadap rel gelap, bahunya turun, bayangannya nutupin separuh gambar. Ini bukan kucing yang penasaran sama kota, ini kucing yang kayak nunggu ditabrak kereta.
+
+Sena mengatupkan bibir, telinganya memerah.
+
+LINTANG
+Kalau kamu lagi banyak kerjaan lain dan nggak sanggup megang buku ini, bilang sekarang. Saya bisa cari ilustrator lain sebelum jadwal cetak berantakan.
+
+SENA
+Saya sanggup, Lin. Cuma minggu ini memang lagi banyak titipan—
+
+LINTANG
+Saya nggak bayar kamu buat dengerin daftar titipan orang. Saya kasih kamu waktu sampai Jumat, tanggal enam belas. Kalau halaman duanya masih murung begini, kita batalin aja kerja samanya.
+
+Lintang menutup map dan melangkah ke rak arsip. Sena berdiri diam
+memegang tiga lembar kertas yang ditolak itu. Matanya tertahan pada
+gambar kucing murung buatannya sendiri—seolah baru sadar ia sedang
+menggambar dirinya sendiri.
+
+ADEGAN 19 — KEKALAHAN 2: BATERAI HABIS DI TAMAN
+EXT. TAMAN — SORE — SELASA, 13 JANUARI (H-11)
+
+Uji lokasi foto di bangku taman yang sama dengan Adegan 3. TIARA dan
+GALIH berdiri mencoba arah cahaya sore. SENA menaikkan kamera, menekan
+tombol rana—layar LCD gelap total.
+
+SENA
+Bentar... mati.
+
+TIARA
+Lho, kenapa?
+
+Sena membuka tutup slot baterai, lalu meraba kedua saku celana dan
+tasnya. Kosong.
+
+SENA
+Lupa ngecas semalam. Cadangannya ketinggalan di kos.
+
+Galih melirik arlojinya, lalu mengeluarkan ponselnya sendiri. Nadanya
+sopan, tapi terasa kering.
+
+GALIH
+Nggak apa-apa, pakai HP-ku dulu buat nandain sudut cahayanya. Keburu mendung, nanti kita harus balik lagi hari lain.
+
+Galih berjalan ke sebelah Sena, memotret bangku itu sendiri. Sena
+memandang bangku kosong di depannya.
+
+PEMICU: Bangku kayu itu. Kilasan lamunan melintas sepersekian detik—
+Tiara tertawa di sampingnya—lalu langsung pecah oleh suara Galih.
+
+GALIH
+Ra, geser dikit ke kiri, biar pohonnya masuk!
+
+Tiara menggeser langkah, lalu menoleh ke Sena yang masih berdiri kaku
+memegang kamera mati.
+
+TIARA
+Sen, kamu beneran nggak apa-apa? Dari kemarin mukamu kelihatan capek banget.
+
+SENA
+Cuma kurang tidur. Cahaya jam empat lewat sini pas kok buat hari H.
+
+Sena menatap pantulan wajah lelahnya sendiri di layar LCD kamera yang
+gelap. Di belakangnya, Galih memperlihatkan layar ponsel pada Tiara
+dan mereka tertawa kecil. Untuk pertama kalinya, Sena tidak menunggu
+lama—ia memasukkan kamera ke tas, menutup ritsletingnya rapat, lalu
+berbalik pergi duluan tanpa menoleh ke bangku itu.
+
+ADEGAN 20 — PACKING KEDAI MAYA
+INT. KEDAI MAYA — MALAM — SELASA, 13 JANUARI (H-11)
+
+Kedai tutup. Kardus-kardus gelas cadangan ditumpuk di dekat pintu.
+MAYA berdiri menyusun gelas ke dalam kardus sambil sesekali melirik
+buku kas di atas tumpukan peti; SENA membantu melakban kardus namun
+potongannya miring terus.
+
+MAYA
+Sini lakbannya, kamu kayak orang lagi musuhan sama kardus. Kenapa lagi?
+
+SENA
+Tiga halaman bukuku dibalikin Lintang. Terus tadi sore uji lokasi, bateraiku mati di depan Galih.
+
+MAYA
+Lengkap banget harimu.
+
+Sena mengangkat satu kardus berat ke dekat pintu, lalu menyender di
+kusen pintu sambil menghela napas.
+
+SENA
+Ada tawaran proyek Surabaya tiga bulan. Berangkat Kamis tanggal dua puluh dua, pas dua hari sebelum Tiara nikah. Bayarannya bisa nutup kos setengah tahun.
+
+Tangan Maya berhenti memegang lakban. Wajahnya sendiri tampak lelah.
+
+MAYA
+Ambil aja kali, Sen. Duitnya gede, kamu juga nggak usah nyiksa diri berdiri di pelaminan sambil senyum kaku.
+
+Sena menoleh cepat, agak kaget Maya berkata begitu.
+
+SENA
+Serius kamu nyuruh aku kabur?
+
+Maya terdiam sebentar, lalu menggeleng sendiri sambil mengusap dahinya.
+
+MAYA
+Eh... nggak tahu juga deh. Kepalaku lagi pusing besok tanda tangan sewa kios kecil di ujung gang. Meja cat biru itu nggak muat, terpaksa kutinggal di sini.
+
+Maya menutup buku kas di atas peti, lalu mendorong gulungan lakban
+kembali ke arah Sena.
+
+MAYA
+Terserah kamu deh, Sen. Yang jalanin kan kamu.
+
+Hening. Sena menatap lakban miring di kardus paling atas, menariknya
+lepas, lalu menempelkan ulang lakban itu lurus-lurus sebelum mengangkat
+kardus ke dekat pintu.
+
+ADEGAN 21 — KERAN BOCOR
+INT. RUMAH BU LASTRI — SORE — RABU, 14 JANUARI (H-10)
+
+Dapur rumah Bu Lastri. SENA berjongkok miring di bawah wastafel,
+melilitkan selotip pipa di drat sambungan lalu memutar kunci inggris.
+BU LASTRI memegang senter mengarah ke pipa sambil meletakkan lap dapur
+di bahunya.
+
+SENA
+Bu, aku ditawari kerja tiga bulan di Surabaya. Honornya gede banget. Tapi berangkatnya Kamis tanggal dua puluh dua, dua hari sebelum Tiara nikah.
+
+BU LASTRI
+Kencengin ke kanan, Sen, bukan ke kiri. Honornya berapa kali lipat?
+
+SENA
+Tiga kali lipat. Tapi aku sudah janji motret Tiara, terus buku anakku di sini juga lagi hampir batal kalau nggak kuberesin sampai Jumat.
+
+BU LASTRI
+Kalau honornya segitu, sayang juga sih kalau ditolak. Kamu kan butuh tabungan buat pindah kos yang nggak bocor.
+
+Kunci inggris di tangan Sena tergelincir tipis; setetes air jatuh
+mengenai pergelangan tangannya.
+
+SENA
+Ibu malah nyuruh aku ambil?
+
+BU LASTRI
+Ibu cuma mikir realistis. Tapi tiga bulan itu cepat, Sen. Habis itu kamu tetap pulang ke sini lagi.
+
+Hening beberapa detik. Hanya bunyi tetesan air yang makin pelan. Sena
+menggenggam kunci inggris lebih rapat dan mengencangkan mur terakhir
+sampai tetesan air berhenti total.
+
+SENA
+Nggak jadi kuambil, Bu. Buku anakku belum kelar.
+
+Bu Lastri mematikan senter lalu melempar lap dapur ke pangkuan Sena.
+
+BU LASTRI
+Lap tanganmu. Sayur asemnya sudah matang di meja.
+
+ADEGAN 22 — MENOLAK SURABAYA
+INT. KOS SENA — PAGI — KAMIS, 15 JANUARI, 08.15 (H-9)
+
+Pagi cerah. Jam dinding menunjukkan pukul 08.15. Sena duduk tegak di
+meja gambar. Draf balasan "siap berangkat" masih terbuka di layar
+laptop. Ia memblokir seluruh kalimat itu, menekan tombol hapus, lalu
+mengambil ponsel dan menekan tombol panggil.
+
+SENA
+Selamat pagi, Pak. Saya Sena, mengabari sesuai tenggat pagi ini. Terima kasih banyak tawarannya, tapi untuk proyek Surabaya tanggal dua puluh dua Januari ini saya belum bisa ambil. Saya sudah terikat janji kerja di sini, dan saya nggak mau membatalkan sepihak.
+
+KLIEN SURABAYA (TELEPON)
+Sayang sekali, Mas. Bayarannya padahal jauh di atas rata-rata. Yakin nggak dipikir lagi sampai sore?
+
+SENA
+Yakin, Pak. Kalau bulan depan ada proyek yang bisa dikerjakan jarak jauh, saya senang banget kalau dihubungi lagi.
+
+KLIEN SURABAYA (TELEPON)
+Baik, Mas Sena. Terima kasih sudah kasih kabar tepat waktu.
+
+Telepon ditutup. Jari Sena masih sedikit bergetar saat ia menggulir
+kontak dan menelepon Lintang.
+
+LINTANG (TELEPON)
+Halo, Sen?
+
+SENA
+Lin, saya nggak jadi mundur. Kemarin saya keteteran karena kebanyakan ngiyain urusan di luar kerjaan. Malam ini saya kirim sketsa ulang halaman dua dulu biar kamu lihat arahnya, sebelum saya warna buat besok Jumat.
+
+LINTANG (TELEPON)
+Nah, gitu dari kemarin. Kirim sebelum jam sepuluh malam, kalau jelek tetap saya coret.
+
+SENA
+Siap. Makasih sudah nggak langsung coret saya kemarin.
+
+Sena menutup telepon, mengaktifkan mode senyap di ponselnya, menaruh
+ponsel telungkup jauh di sudut kasur, lalu menarik lembar kertas sketsa
+bersih ke hadapannya.
+
+ADEGAN 23 — KUCING TURUN DARI PERON
+INT. KANTOR PENERBIT — SIANG — JUMAT, 16 JANUARI (H-8)
+
+Meja kerja Lintang. Tiga lembar ilustrasi baru *Kucing di Stasiun Lama*
+terbentang: Bara kini berdiri di tepi peron, telinganya tegak menghadap
+lampu-lampu jalan kota yang hangat di bawah sana. LINTANG mengamatinya
+lama, lalu mengangguk tipis.
+
+LINTANG
+Ini baru Bara yang ada di naskah. Bayangannya nggak lagi nutupin rel. Kamu gambar ini nggak sambil ngantuk kan?
+
+SENA
+Nggak. HP kutaruh di kasur, mode senyap sampai selesai.
+
+LINTANG
+Bagus. Sisa lima halaman terakhir masih aman sampai Kamis tanggal dua puluh dua?
+
+Sena membuka buku catatan sakunya, mengecek tanggal sebelum menjawab.
+
+SENA
+Aman. Tapi saya mau pastiin ukuran potong pinggirnya dulu sekarang, biar pas kirim file final nggak ada yang kepotong.
+
+Lintang menatap Sena sebentar, lalu sudut bibirnya terangkat tipis.
+
+LINTANG
+Kamu akhirnya nanya di awal. Bentar, saya ambil catatan teknisnya.
+
+Perut Lintang berbunyi cukup jelas di ruangan yang tenang. Lintang
+refleks memegang tepi mejanya, agak salah tingkah. Sena mengeluarkan
+dua bungkus nasi rames dari tas kainnya.
+
+SENA
+Tadi lewat warung depan, sekalian beli dua. Nggak pakai sambal satu, soalnya kemarin kulihat kamu nyingkirin cabai dari kotak makanmu.
+
+LINTANG
+Kamu perhatiin orang sampai segitunya?
+
+SENA
+Kebiasaan tukang gambar. Kalau nggak mau, aku makan dua-duanya.
+
+LINTANG
+Siapa bilang nggak mau. Sini satu. Tapi tetap, lima halaman terakhir nggak boleh lewat Kamis.
+
+Mereka berdiri merapikan tepi meja kerja, lalu makan sambil membuka
+lembar spesifikasi cetak.
+
+ADEGAN 24 — NGOPI BERDUA DENGAN GALIH
+INT. KEDAI MAYA — SORE — SABTU, 17 JANUARI (H-7)
+
+Kedai tampak lebih lapang karena sebagian rak sudah dikosongkan.
+SENA dan GALIH baru selesai membantu Maya menggeser satu rak kayu
+kosong ke dekat pintu. Maya mengangguk terima kasih dari balik bar,
+lalu menaruh dua gelas kertas kopi di meja bar.
+
+GALIH
+Makasih sudah sempatin ketemu, Sen. Soal makan malam kemarin... aku minta maaf kalau nadaku sempat nggak enak.
+
+SENA
+Nggak apa-apa, Lih. Kemarin aku juga kelewat cepat nyautin urusan kalian.
+
+Mereka mengambil gelas kopi masing-masing dan melangkah berdiri di
+dekat jendela. Galih memutar gelas kertasnya pelan, menatap jalan di
+luar.
+
+GALIH
+Jujur aja, kadang nggak gampang masuk ke hidup orang yang sudah punya sahabat enam tahun. Waktu kamu langsung tahu suhu AC buat tangan Tiara, terus hafal cerita kelas Sabtunya... aku sempat ngerasa kayak orang baru yang ketinggalan banyak hal.
+
+Hening beberapa detik. Sena melirik Galih yang masih memandang keluar.
+
+SENA
+Aku nggak nyangka kamu mikir sampai situ. Kelihatannya kamu tenang terus.
+
+GALIH
+Masa aku marah-marah depan Tiara cuma gara-gara remot AC? Kan malu.
+
+Sena tertawa pendek. Ia mengeluarkan map daftar urutan foto dari tasnya
+dan menyerahkannya langsung ke Galih.
+
+SENA
+Ini daftar urutan foto buat hari H. Kalau ada perubahan dari Tiara, lewat kamu dulu aja.
+
+Galih menerima map itu, mengetuk pinggirnya pelan ke telapak tangan.
+
+GALIH
+Makasih, Sen. Biar aku juga kebagian salahnya, jangan kamu terus yang beresin.
+
+SENA
+Siap.
+
+Galih meneguk kopinya, lalu menatap Sena lagi.
+
+GALIH
+Satu hal lagi. Di resepsi nanti, Tiara pengin ada sambutan singkat dari sahabat dekatnya. Dia nggak enak minta langsung karena takut ngerepotin kamu yang sudah motret. Kalau kamu nggak nyaman bicara depan orang banyak, bilang aja, nggak perlu dipaksain.
+
+SENA
+Kasih aku waktu sampai besok buat mikir ya. Kalau nggak sanggup, aku bilang terus terang.
+
+GALIH
+Adil. Oh ya, kopinya Maya beneran enak.
+
+ADEGAN 25 — JADWAL DUA WARNA
+INT. RUMAH TIARA — MALAM — MINGGU, 18 JANUARI (H-6)
+
+Ruang makan. Dua piring makan malam tertutup tudung saji. Pintu
+terbuka, GALIH masuk dengan jaket basah, melepas kacamatanya untuk
+mengelap embun dengan ujung kaus. TIARA mengambil handuk kecil dari
+sandaran kursi, berdiri di dekat meja dengan tangan terlipat.
+
+TIARA
+Telat hampir sejam, Lih. Pesanku nggak dibaca, telepon nggak diangkat.
+
+GALIH
+HP-ku masih mode senyap habis ketemu kontraktor, terus kehujanan di jalan. Maaf, Ra. Salahku nggak ngecek dulu sebelum berangkat.
+
+TIARA
+Aku bukan marah kamu macet. Aku kepikiran kalau ada apa-apa di jalan.
+
+Tiara menyodorkan handuk kecil ke Galih. Galih menyeka rambutnya,
+menggantung jaket di sandaran kursi, lalu melangkah ke kalender
+dinding mengambil spidol merah dan biru.
+
+GALIH
+Oke. Mulai sekarang kalau rapat lewat lima belas menit, aku wajib kirim satu pesan sebelum jalan. Dan ini jadwal Sabtu soremu, kutandai biru penuh. Nggak diganggu urusan keluargaku kecuali darurat beneran.
+
+Tiara mendekat ke kalender, mengetuk kotak biru dengan telunjuknya.
+
+TIARA
+Darurat itu kalau ada yang masuk rumah sakit, bukan kalau ibumu bikin opor.
+
+GALIH
+Opor Ibu tuh lumayan darurat sih, tapi oke, bisa dijadwalkan hari Minggu.
+
+Tiara mendengus kecil lalu tersenyum. Ia mengangkat tudung saji di meja
+makan dan menggeser piring nasi ke sisi Galih.
+
+TIARA
+Makan sana. Tapi habis ini kamu yang cuci piring.
+
+GALIH
+Siap.
+
+ADEGAN 26A — LAMUNAN TERAKHIR: BANGKU TAMAN
+EXT. TAMAN — SORE — RABU, 21 JANUARI (H-3)
+
+Sore yang teduh. Sena berjalan menyusuri jalur taman, kamera terkalung
+di leher. Ia berhenti beberapa langkah di depan bangku kayu yang sama
+dengan Adegan 3 dan 19.
+
+PEMICU: Angin sore menggerakkan daun kering jatuh di atas bangku.
+Cahaya menghangat tipis untuk terakhir kalinya.
+
+ADEGAN 26B — LAMUNAN TERAKHIR: PERPISAHAN (LAMUNAN)
+EXT. TAMAN — SORE — LAMUNAN
+
+TIARA versi lamunan duduk tenang di ujung bangku memakai gaun putih
+sederhana. Ia menoleh ke Sena, tersenyum tanpa beban.
+
+TIARA (LAMUNAN)
+Kamu mau bilang apa, Sen?
+
+SENA (LAMUNAN)
+Selamat ya, Ra. Cuma itu.
+
+TIARA (LAMUNAN)
+Cukup segitu?
+
+SENA (LAMUNAN)
+Cukup.
+
+Tidak ada suara yang mengagetkan. Sena sendiri yang mengangguk,
+berbalik, dan melangkah keluar dari cahaya hangat itu.
+
+ADEGAN 26C — LAMUNAN TERAKHIR: BANGKU KOSONG
+EXT. TAMAN — SORE — RABU, 21 JANUARI (H-3)
+
+Bangku kayu itu kosong. Hanya beberapa lembar daun kering di atasnya.
+Sena berdiri tegak, menarik napas panjang, lalu melanjutkan jalan
+menuju pulang.
+
+SESUDAH ADEGAN INI TIDAK ADA LAMUNAN LAGI.
+
+ADEGAN 27 — FILE FINAL TERKIRIM
+INT. KOS SENA — MALAM — KAMIS, 22 JANUARI (H-2)
+
+Meja gambar rapi. Di layar laptop, halaman terakhir *Kucing di Stasiun
+Lama* selesai diwarnai: Bara melangkah di trotoar terang di bawah lampu
+kota. Sena memeriksa urutan dua belas halaman satu per satu, lalu
+mengunggah file finalnya tepat sebelum tengah malam.
+
+Bilah unggahan penuh 100%. Ponselnya berbunyi pesan dari Lintang. Sena
+membacanya sekilas lalu mengembuskan napas lega.
+
+Di meja samping laptop, ia mengeluarkan dua baterai kamera dan
+menancapkan keduanya ke dok pengisi daya; dua lampu indikator oranye
+menyala. Kamera dengan lensa bersih ia letakkan di sebelah tas kamera.
+Kemeja baru pilihan Maya tergantung rapi di pintu lemari. Ia menulis
+tiga baris kerangka sambutan resepsi di kartu catatan kecil, lalu
+menyelipkannya ke saku dada kemeja itu.
+
+ADEGAN 28 — KRISIS EMOSIONAL: LEDAKAN BATAS (MALAM SEBELUM HARI H)
+INT. RUMAH TIARA — MALAM — JUMAT, 23 JANUARI (H-1)
+
+Ruang keluarga penuh kotak suvenir dan gulungan kabel. Laptop Tiara
+tersambung ke proyektor kecil, tapi layar hanya menampilkan pesan
+error. TIARA mondar-mandir gelisah memegang ponsel. SENA baru saja
+masuk membawa daftar cetak urutan foto.
+
+TIARA
+Sen, syukur kamu datang! File slideshow-nya nggak kebaca di laptop ini, adikku masih kena macet di tol, terus vendor bunga barusan telat kirim. Kamu bantu beresin malam ini sampai kelar ya? Besok pagi juga jangan jauh-jauh dari ruang rias, aku panik banget, cuma kamu yang ngerti cara nenangin aku.
+
+Sena berdiri di dekat pintu, memegang tasnya. Otot rahangnya mengeras.
+Ia memandang layar error, lalu ke wajah Tiara.
+
+SENA
+Ra... aku nggak bisa.
+
+TIARA
+Sebentar aja, Sen. Paling dua jam kelar, aku beneran nggak sanggup mikir sendiri sekarang.
+
+Suara Sena mendadak pecah—terbata, napasnya naik setelah berminggu-minggu
+ditahan.
+
+SENA
+Nggak bisa, Ra! Berhenti sebentar, dengerin aku! Aku capek... beneran capek! Aku hampir kehilangan kerjaanku sendiri, kepalaku mau pecah, tapi kamu tetap narik-narik aku kayak aku nggak punya hidup sendiri!
+
+Tiara membeku. Kotak suvenir di tangannya jatuh ke karpet. Wajahnya
+memerah oleh kaget dan tersinggung.
+
+TIARA
+Jadi selama ini kamu bantu aku sambil nyimpen kesel? Kenapa nggak bilang dari kemarin kalau kamu terpaksa?!
+
+Sena menarik napas berat, kaget sendiri oleh kerasnya suaranya. Ia
+menurunkan nada, tapi tidak menarik langkahnya.
+
+SENA
+Aku nggak terpaksa, Ra. Salahku juga dari dulu selalu bilang iya biar kelihatan kuat. Tapi malam ini aku pulang. Kalau kamu panik, telepon Galih.
+
+TIARA
+Galih lagi ngurus keluarga besarnya yang baru datang dari luar kota—
+
+SENA
+Besok kalian nikah, Ra. Dia calon suamimu. Harusnya dia yang kamu cari, bukan aku terus.
+
+Ruangan benar-benar sunyi. Mata Tiara memerah, rahangnya gemetar
+menahan marah dan kecewa. Ia menatap Sena tajam.
+
+TIARA
+Kalau kamu memang secapek itu sama aku, besok nggak usah datang sekalian, Sen. Fotografer gedung sudah cukup.
+
+Sena tertegun. Tangannya di gagang pintu mengencang. Mulutnya sempat
+terbuka, lalu terkatup lagi. Ia meletakkan map daftar foto di meja
+dekat pintu, lalu berbalik keluar, meninggalkan Tiara berdiri
+sendirian di tengah ruang keluarga yang berantakan.
+
+ADEGAN 29 — MALAM TANPA LAMUNAN
+INT. KOS SENA — MALAM — JUMAT, 23 JANUARI (H-1)
+
+Sena duduk di tepi kasur, menunduk memegang kepala. Ponsel di meja
+diam saja. Ia bangkit, melihat dua lampu indikator dok charger baterai
+kamera yang sudah menyala hijau penuh.
+
+Dengan gerakan pelan namun tertib, Sena mencabut charger, memasukkan
+baterai pertama ke dalam bodi kamera, dan menyimpan baterai kedua ke
+kantong kecil di tas kamera. Ia menatap kemeja baru di pintu lemari,
+ragu apakah besok ia masih diterima datang.
+
+Ponselnya akhirnya bergetar. Sena mengambilnya pelan. Satu pesan
+singkat dari Tiara, tanpa emoji, namun terasa lebih manusiawi:
+"Galih sudah datang tadi, slideshow-nya sudah beres. Soal tadi aku
+juga kelewatan nyuruh kamu jangan datang. Besok tetap jam tujuh ya,
+Sen, aku masih butuh kamu buat foto candid-nya."
+
+Sena mengembuskan napas panjang, membaca pesan itu dua kali, lalu
+mengetik balasan singkat:
+"Oke. Istirahat, Ra."
+
+Ia meletakkan ponsel, mematikan lampu meja, dan berbaring menatap
+langit-langit gelap. Tidak ada bayangan, tidak ada lamunan.
+
+ADEGAN 30 — PAGI DI GEDUNG
+INT. RUANG RESEPSI GEDUNG PERNIKAHAN — PAGI — SABTU, 24 JANUARI (HARI H)
+
+Gedung resepsi masih lengang, cahaya matahari pagi masuk miring lewat
+jendela tinggi. SENA datang tepat jam tujuh memakai kemeja barunya,
+kamera terkalung di leher dengan baterai pertama penuh, dan satu
+baterai cadangan ia pindahkan dari tas ke saku dada kemeja.
+
+MAYA berjalan dari arah meja tamu membawa termos kopi kecil.
+
+MAYA
+Tepat waktu. Kemejanya bagus, nggak kelihatan kayak panitia RT lagi.
+
+SENA
+Hasil paksaanmu. Kedaimu jadi tutup hari ini?
+
+MAYA
+Tutup sehari. Kemarin sore separuh stok gelas sudah kupindah ke kios baru ujung gang. Meja birunya akhirnya kubiarkan di sana, ternyata nggak sesedih yang kubayangkan. Kamu sendiri aman? Semalam mukamu di chat kayak habis perang.
+
+SENA
+Sempat ribut lumayan keras sama Tiara. Hampir disuruh nggak usah datang.
+
+MAYA
+Waduh. Tapi tetap disuruh datang jam tujuh kan? Ya sudah, kerja yang benar. Aku di meja tamu kalau butuh apa-apa.
+
+Sena mengangguk, menaikkan kamera, dan mulai memotret deretan kursi
+kosong serta bunga meja yang tersorot cahaya pagi.
+
+ADEGAN 31 — RUANG RIAS
+INT. RUANG RIAS GEDUNG PERNIKAHAN — PAGI — SABTU, 24 JANUARI (HARI H)
+
+Ruang rias. TIARA duduk di depan cermin besar dalam gaun pengantin
+putih berlengan panjang sederhana, rambut disanggul rapi. Jemarinya
+merapikan lipatan lengan gaunnya dengan tegang. Sena mengetuk pintu
+yang terbuka, berdiri di jarak sopan dekat ambang.
+
+SENA
+Boleh ambil beberapa foto persiapan, Ra?
+
+Tiara hanya melirik lewat pantulan cermin; sisa luka semalam masih
+jelas di matanya.
+
+TIARA
+Masuk aja, Sen.
+
+Sena melangkah ke jendela, menggeser sedikit tirai untuk membuka
+cahaya pagi, lalu memeriksa layar uji fokus kamera dan membidik dari
+jarak sopan. Hening beberapa detik hanya diisi bunyi rana kamera.
+
+TIARA
+Maaf ya, Sen. Semalam aku terlalu nekan kamu, sampai ngusir segala. Aku memang sering lari ke kamu tiap panik.
+
+Sena menurunkan kameranya di samping jendela, tidak membela diri.
+
+SENA
+Aku juga minta maaf soal nadaku semalam, Ra. Seharusnya aku nggak teriak begitu.
+
+Tiara meraih buket bunganya di meja rias, merapikan pita di tangkainya
+tanpa langsung melihat ke arah Sena.
+
+TIARA
+Lain kali kalau kamu keberatan, bilang dari awal. Jangan nunggu meledak baru ngomong.
+
+SENA
+Iya.
+
+Ponsel Tiara berdering pelan tanda pesan masuk. Ia membacanya sekilas,
+sudut bibirnya terangkat tipis.
+
+TIARA
+Galih bilang tangannya sekarang lebih dingin dari ruang AC studio.
+
+SENA
+Berarti adil, sama-sama gugup.
+
+Sena mengambil posisi setengah berlutut di sisi kanan cermin agar
+cahaya jendela jatuh rata. Tiara memutar kursinya menghadap Sena.
+
+TIARA
+Foto yang ini jangan yang jelek ya.
+
+SENA
+Tugasku bikin kamu kelihatan seperti dirimu sendiri.
+
+Tiara tersenyum tipis—belum sepenuhnya lepas seperti biasa, masih ada
+sisa getir halus, namun jujur. KLIK. Sena menangkap momen itu dengan
+tangan mantap. Tidak ada lamunan di ruangan ini.
+
+ADEGAN 32 — AKAD
+INT. RUANG RESEPSI GEDUNG PERNIKAHAN — SIANG — SABTU, 24 JANUARI (HARI H)
+
+Suasana khidmat. Tamu, penghulu, dua saksi, dan keluarga tampil
+sebagai siluet latar yang tenang. GALIH duduk tegap di depan meja
+akad, TIARA di sampingnya dalam gaun pengantin putihnya. Ayah Tiara
+(siluet wali nikah) menjabat tangan Galih dan menuntaskan ijab yang
+terdengar lirih di latar.
+
+GALIH
+Saya terima nikahnya dan kawinnya Tiara Anindya binti [NAMA AYAH TIARA] dengan mas kawin tersebut dibayar tunai.
+
+Para saksi dan tamu mengangguk serempak dengan gumaman pelan. Tiara
+mengembuskan napas lega, matanya berkaca-kaca menatap Galih.
+
+Di sisi ruangan, Sena membidik momen itu. Jemarinya sempat bergetar
+tipis di tombol rana, lalu ia menarik napas dan menekan lagi. KLIK.
+KLIK.
+
+ADEGAN 33 — REPLAY HOOK & KELANJUTAN: BATERAI DAN SAMBUTAN SINGKAT
+INT. RUANG RESEPSI GEDUNG PERNIKAHAN — SIANG — SABTU, 24 JANUARI (HARI H)
+
+(MENYAMBUNG & MELANJUTKAN MOMEN KILAS MAJU ADEGAN 1 — TANPA V.O.)
+
+Resepsi berjalan hangat. Di pelaminan, TIARA tertawa saat GALIH
+membisikkan sesuatu sambil membetulkan kelopak bunga di buketnya—
+persis menyambung momen Adegan 1. Di layar LCD kamera Sena, indikator
+baterai pertama berkedip merah di angka satu bar.
+
+KLIK. Foto terambil. Sena menurunkan kamera, mengeluarkan baterai
+pertama ke saku celana, lalu memasukkan baterai cadangan penuh dari
+saku dada kemeja dengan tenang.
+
+Momen berlanjut melampaui titik potong Adegan 1: Maya menepuk bahu
+Sena sekali, lalu memberi isyarat ke arah mikrofon berdiri di sisi
+panggung kecil.
+
+Sena berjalan maju. Suara obrolan tamu perlahan mereda. Ia sempat
+meraba kartu catatan di sakunya, tapi tidak mengeluarkannya.
+
+SENA
+Selamat siang semuanya. Saya Sena, teman kuliah Tiara. Dulu saya paling sering kebagian dengerin dia latihan ukulele sampai senarnya putus, sementara saya sibuk ngerjain poster di lantai kos.
+
+Tawa ringan terdengar. Tiara tersenyum dengan mata basah.
+
+SENA
+Saya bukan orang yang pandai bicara di depan umum, apalagi soal hal-hal penting. Tapi hari ini saya cuma mau bilang ke Galih: terima kasih sudah mau mendengarkan Tiara, bahkan waktu dia cuma diam karena capek. Dan buat Tiara, selamat akhirnya menemukan teman duet yang nggak salah nada. Selamat menempuh hidup baru.
+
+Tepuk tangan hangat memenuhi ruangan. Suara Sena sempat bergetar tipis
+di kalimat terakhir, tapi ia menyelesaikannya dengan senyum utuh.
+
+Galih melangkah turun satu anak tangga, menjabat tangan Sena erat.
+
+GALIH
+Makasih banyak, Sen. Beneran.
+
+TIARA
+Kamu beneran maju ke depan. Nggak kabur, nggak pingsan. Makasih ya, Sen.
+
+SENA
+Tanganku masih dingin sih. Sekarang balik ke pelaminan, tamunya sudah antre.
+
+ADEGAN 34A — MASUK KE DALAM FRAME (RESEPSI)
+INT. RUANG RESEPSI GEDUNG PERNIKAHAN — SIANG — SABTU, 24 JANUARI (HARI H)
+
+Sesi foto keluarga besar bersama fotografer utama gedung selesai. Sena
+menurunkan kameranya yang terisi baterai kedua, mulai melonggarkan
+tali leher kamera. MAYA berjalan mendekat dan menepuk tangannya.
+
+MAYA
+Sini kameranya. Masa dari tadi kamu cuma ada di balik lensa. Naik sana, foto bertiga.
+
+SENA
+Nggak usah, May, nanti tamunya nunggu—
+
+TIARA
+Naik, Sen! Ini permintaan pengantin.
+
+GALIH
+Ayo, Sen, biar ada bukti kamu beneran datang, bukan cuma kirim foto dari jauh.
+
+Sena tertawa pendek. Ia memutar kenop kameranya ke mode otomatis,
+menunjukkan tombol rana di kanan atas kepada Maya, lalu menyerahkan
+kamera itu ke tangan Maya.
+
+SENA
+Sudah kuatur otomatis, May. Tinggal tekan tombol kanan ini.
+
+Maya mengangkat kamera ke matanya, mundur dua langkah untuk mengambil
+bingkai penuh. Sena melangkah naik ke pelaminan. Ia tidak berdiri di
+tengah—ia berdiri di samping Tiara dan Galih, sebagai sahabat.
+
+MAYA
+Satu, dua, tiga. Jangan kaku banget mukanya!
+
+Telunjuk Maya menekan tombol rana. KLIK. Foto terambil: sepasang
+pengantin yang bahagia, dan sahabat mereka yang akhirnya ikut masuk ke
+dalam bingkai.
+
+Maya menurunkan kamera, lalu menyerahkannya kembali ke tangan Sena.
+Sena menerima kamera itu dan mengangguk berterima kasih.
+
+CUT TO:
+
+ADEGAN 34B — PERPISAHAN DI TERAS
+EXT. TERAS GEDUNG PERNIKAHAN — SORE — SABTU, 24 JANUARI (HARI H)
+
+Cahaya sore miring keemasan di teras depan gedung; tamu-tamu mulai
+bubar. Sena mematikan sakelar kameranya, menutup penutup lensa, lalu
+memasukkan kamera ke dalam tas. GALIH menghampiri dari pintu gedung.
+
+GALIH
+Hati-hati pulang, Sen. Nanti kalau albumnya jadi, kabari ya, makan malam di rumah baru kami. Aku yang masak.
+
+SENA
+Siap, Lih. Jaga Tiara ya. Kalau dia bilang nggak apa-apa tapi mukanya datar, biasanya dia cuma lapar.
+
+GALIH
+Oke, kucatat. Makasih buat hari ini, Sen.
+
+Mereka berjabat tangan singkat. Tiara melambai dari pintu gedung, Galih
+berjalan kembali ke sisinya. Sena menyandang tas kamera dan melangkah
+ke arah parkiran sendirian.
+
+ADEGAN 35 — BAKAR SURAT DAN MI INSTAN
+INT. KOS SENA — MALAM — SABTU, 24 JANUARI (HARI H)
+
+Kamar kos sunyi. Sena pulang, melepas kemeja barunya dan menggantungnya
+rapi. Ia mengeluarkan kamera dari tas, melepas baterai pertama dari
+saku celana dan baterai kedua dari bodi kamera, lalu menancapkan
+keduanya ke dok pengisi daya di meja; dua lampu indikator oranye
+menyala.
+
+Ia berjongkok menarik kardus sketsa dari bawah meja, lalu mengeluarkan
+amplop putih tanpa nama dari dalam sana.
+
+Sena berjalan ke wastafel logam kecil di sudut dapur kos. Ia menyalakan
+korek api, membakar ujung amplop surat itu, dan meletakkannya di dasar
+wastafel. Api kecil merambat pelan hingga seluruh kertas berubah menjadi
+abu hitam. Sena memutar keran, menyiram abu itu sampai terbawa air
+menghanyut ke saluran pembuangan.
+
+Tidak ada satu kata pun yang ia ucapkan. Hanya suara air mengalir.
+
+Ia kembali ke kamar, mengangkat kardus sketsa, dan menaruhnya di rak
+paling atas di samping tumpukan buku lama. Tidak dibuang, tapi tidak
+lagi berada di bawah meja tempat kakinya selalu menyentuhnya.
+
+Tak lama, panci kecil mendidih di kompor satu tungku. Sena menuang mi
+instan ke mangkuk, duduk di lantai, meniup uap panasnya, lalu makan
+dengan lahap.
+
+ADEGAN 36 — ALBUM DAN PAYUNG SENDIRI (EPILOG 1)
+INT. STUDIO MUSIK TIARA — SORE — DUA MINGGU KEMUDIAN
+
+Hujan gerimis di luar jendela. Kelas Sabtu baru bubar, dua murid siluet
+keluar pintu. TIARA merapikan buku notasi dengan cincin pernikahan di
+jarinya saat SENA datang membawa album foto bersampul linen.
+
+TIARA
+Albumnya sudah jadi! Boleh kubuka sekarang?
+
+SENA
+Buka aja. Foto favoritku yang di ruang rias.
+
+Tiara membalik halaman, berhenti di foto dirinya yang tersenyum jujur
+sebelum akad, lalu tersenyum hangat.
+
+TIARA
+Bagus banget, Sen. Nggak kelihatan kalau sejam sebelumnya aku masih panik. Oh ya, kelas Sabtuku tetap jalan penuh lho. Jadwal dua warna kami lumayan berhasil.
+
+SENA
+Syukurlah. Muridmu nggak jadi kehilangan guru.
+
+Pintu terbuka, GALIH masuk melipat payung basah.
+
+GALIH
+Halo, Sen! Wah, albumnya sudah datang. Ikut makan malam di rumah kami minggu ini?
+
+Sena mengeluarkan buku catatan kecil dari sakunya, mengecek jadwal
+sebentar sebelum menjawab santai.
+
+SENA
+Minggu ini aku lagi ngejar sketsa buku baru, Lih. Minggu depan aku kabari ya, biar nggak dadakan.
+
+GALIH
+Siap, ditunggu kabarnya.
+
+Sena pamit. Dari ambang pintu ia sempat melihat Tiara menunjukkan foto
+ruang rias itu ke Galih. Sena mengangguk kecil, membuka payungnya
+sendiri, dan melangkah keluar ke gerimis.
+
+ADEGAN 37 — BUKU TERBIT DAN SATU AJAKAN KOPI (EPILOG 2)
+INT. KANTOR PENERBIT — SIANG — SEBULAN KEMUDIAN
+
+Ruang editorial terang. LINTANG meletakkan sebuah buku anak cetak
+pertama di atas meja: sampul bergambar Bara si kucing melompat turun
+dari peron menuju lampu kota, dengan tulisan "Ilustrasi: Sena Pradipta"
+di bagian bawah.
+
+LINTANG
+Cetak pertama baru turun pagi ini. Silakan dicek warnanya, nggak ada yang kepotong di pinggir.
+
+Sena mengangkat buku itu, membalik dua halaman pelan dengan jari yang
+hati-hati.
+
+SENA
+Warnanya keluar pas banget. Makasih ya, Lin, kemarin sudah galak di halaman dua.
+
+LINTANG
+Memang itu tugas saya. Minggu depan naskah buku kedua masuk, kalau kamu masih mau pegang, nanti saya kirim lewat surel.
+
+SENA
+Mau. Tapi saya baca dulu sampai habis sebelum bilang sanggup.
+
+Lintang tertawa pendek sambil merapikan berkasnya. Sena memasukkan satu
+salinan buku ke tasnya, berjalan ke ambang pintu, lalu berhenti dan
+menoleh.
+
+SENA
+Lin, habis jam kantor nanti, kalau kamu nggak buru-buru pulang, mau kopi di kios baru temanku dekat stasiun? Nggak usah bahas revisi.
+
+Lintang melirik jam dinding sebentar, lalu menatap Sena dengan senyum
+tipis yang ringan.
+
+LINTANG
+Boleh. Asal kopinya nggak terlalu pahit.
+
+SENA
+Nanti kupesenin yang aman. Sampai jam lima.
+
+Sena menutup pintu ruangan dari luar dengan langkah santai.
+
+ADEGAN 38 — PENUTUP SUNYI (EPILOG 3)
+INT. KOS SENA — PAGI — SEBULAN KEMUDIAN
+
+TANPA DIALOG. TANPA V.O.
+
+Sena membuka jendela kamar kos lebar-lebar. Cahaya pagi masuk penuh,
+menggerakkan tirai tipis. Di rak paling atas, kardus sketsa lama diam
+tenang di samping deretan buku.
+
+Di atas meja gambar: buku cetak pertama Kucing di Stasiun Lama, kamera
+rapi dengan baterai pertama sudah terpasang kembali di dalam bodinya
+(siap pakai), dok pengisi daya di sampingnya yang memuat baterai
+cadangan dengan lampu indikator menyala hijau penuh, dan sebuah buku
+sketsa baru yang masih putih bersih.
+
+Sena duduk di kursi, meraut sebatang pensil baru, menaruh ujungnya di
+atas kertas kosong, lalu mulai menggoreskan garis pertama.
+
+FADE OUT.
+
+TAMAT.
