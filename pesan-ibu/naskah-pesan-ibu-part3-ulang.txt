@@ -1,6 +1,6 @@
 PESAN IBU — JALAN PULANG
 PART 3: NADIA TIDAK MAU JADI PENGGANTI IBU
-NASKAH ULANG TOTAL — DIPANJANGKAN, KONFLIK DITAMBAH
+NASKAH ULANG TOTAL — DIPANJANGKAN, KONFLIK DITAMBAH, REVISI KECIL GPT
 
 Genre: drama keluarga
 Format: landscape 16:9, satu full movie sekali posting
@@ -144,7 +144,7 @@ ILHAM
 Tulis yang adil, Kak. Tapi sisakan satu hari aku tidak cuci piring kalau tryout.
 
 NADIA
-Kita atur. Adil bukan berarti semua orang mengerjakan jumlah yang sama setiap hari. Adil berarti tidak ada satu orang menanggung semuanya.
+Kita atur bergiliran, sesuai jadwal tryoutmu.
 
 ADEGAN 3 — FLASHBACK 2012, INT. RUMAH LAMA, RUANG TENGAH — SORE
 VISUAL: Nadia kecil tujuh tahun memegang buku gambar. Bagas kecil mengerjakan PR. Ilham kecil menangis karena mainannya jatuh. Ibu Sari membawa pakaian bersih.
@@ -238,7 +238,7 @@ NADIA
 Jelas seperti itu membuatku tenang. Aku capek dengan bantuan yang berubah jadi utang budi.
 
 FAJAR
-Bantuan yang baik tidak membuat orang merasa terikat. Kalau kamu tidak cocok dengan kosnya, bilang saja tidak cocok.
+Kalau kosnya tidak cocok, bilang saja tidak cocok.
 
 VISUAL TAMBAHAN: Ponsel Bagas bergetar. Pesan supervisor gudang masuk: shift Bagas minggu depan ditukar sepihak, bentrok jadwal antar Nadia survei kos dan jaga Ilham.
 
@@ -280,7 +280,7 @@ Tugas kakak bukan hadir di semua tempat. Tugas kakak jujur soal batasnya, lalu k
 Ponsel Bagas bergetar lagi.
 
 BAGAS
-Supervisor menjawab: tukar Selasa diterima, Sabtu aku bebas. Ternyata berani bicara tidak selalu membuatku kehilangan kerja.
+Supervisor menjawab: tukar Selasa diterima, Sabtu aku bebas. Tapi aku kehilangan tunjangan shift Sabtu dan namaku dicatat sebagai yang meminta tukar. Berani bicara ada harganya, tapi aku tidak kehilangan kerja.
 
 ILHAM
 Berarti di gudang juga sama seperti di rumah. Kalau diam, orang mengira Kakak sanggup semuanya.
@@ -289,7 +289,7 @@ ADEGAN 5 — RABU 16 SEPTEMBER 2026, INT. RUMAH LAMA, RUANG TENGAH — MALAM
 VISUAL: Buku pengeluaran terbuka. Laci meja rendah terbuka sedikit, map coklat DOKUMEN KELUARGA terlihat. Nadia menutup laci tanpa membuka map.
 
 NADIA
-Kita hitung uang rumah sekarang. Gaji Kak Bagas tiga juta seratus bersih sesudah BPJS. Transport empat ratus lima puluh, rumah sejuta lima ratus, tabungan tiga ratus.
+Kita hitung uang rumah sekarang. Gaji Kak Bagas tiga juta seratus bersih sesudah BPJS. Transport empat ratus lima puluh, rumah sejuta lima ratus, tabungan tiga ratus. Sisanya delapan ratus lima puluh ribu untuk makan Kak Bagas di gudang, pulsa, dan cadangan pribadinya — bukan uang hilang, dan bukan untuk ditambalkan diam-diam.
 
 BAGAS
 Kamu bicara seperti pengawas gudang. Aku jadi merasa sedang diperiksa karena mencuri barang.
@@ -360,12 +360,15 @@ ILHAM
 Aku juga begitu soal kursus desain. Kalau gagal, aku coba lagi. Aku tidak mau menyembunyikan mauku selamanya.
 
 BAGAS
-Kita bertiga belajar gagal tanpa saling menyalahkan. Itu lebih sulit daripada masak nasi, tapi harus kita coba.
+Kalau gagal, kita coba lagi. Jangan disembunyikan.
 
 
 ============================================================
 PART PEMERIKSAAN 2 — ADEGAN 6 SAMPAI 10
 ============================================================
+
+SISIPAN — RABU 16 SEPTEMBER 2026, INT. RUMAH LAMA, RUANG TENGAH — MALAM, LANJUTAN ADEGAN 5
+VISUAL: Buku pengeluaran masih terbuka. Nadia menunjuk kalender shift Bagas di dinding.
 
 NADIA
 Kak, supervisor itu bukan cuma soal Sabtu. Kalau setiap minggu shift Kakak diubah sepihak, jadwal rumah kita ikut kacau terus.
@@ -407,7 +410,7 @@ BAGAS
 Ilham kelas dua belas, tryoutnya berat. Aku shift bergantian sore dan malam. Kadang pulang badan sudah habis.
 
 LARAS
-Capek itu nyata. Tapi capek bukan alasan menjadikan adik perempuanmu pengganti ibu di rumah.
+Capek itu nyata, Bagas. Tapi Nadia tetap berangkat lima Oktober.
 
 Bagas meletakkan pulpen.
 
@@ -415,7 +418,7 @@ BAGAS
 Aku janji kepada Ibu menjaga mereka. Kalau Nadia pergi dan rumah berantakan, rasanya aku gagal menjaga.
 
 LARAS
-Menjaga bukan menahan. Kamu menjaga Nadia dengan membiarkan dia bekerja, menjaga Ilham dengan mengajarinya mandiri.
+Kamu sudah melepasnya, Bagas. Sekarang buktikan di rumah.
 
 BAGAS
 Aku tidak menahan. Aku cuma takut dan tidak tahu cara mengatakannya tanpa terdengar melarang.
@@ -456,7 +459,7 @@ BAGAS
 Aku tidak menyalahkanmu. Sedih iya, karena rumah akan berubah. Tapi sedihku bukan larangan untukmu.
 
 NADIA
-Sedih itu boleh, Kak. Yang tidak boleh adalah sedih dijadikan tali supaya aku tetap tinggal di dapur.
+Sedih itu boleh, Kak. Aku tetap berangkat, tapi aku pulang akhir bulan.
 
 Ilham berhenti menulis dan mendengar dari ruang tengah.
 
@@ -627,13 +630,19 @@ BAGAS
 Terima kasih sudah jujur, Bu. Kami tidak akan menyeret Ibu jadi saksi ke mana-mana. Cukup kami bertiga yang tahu.
 
 BU WATI
+Anak saya minta sesudah ini jangan datang lagi menanyakan Ayahmu ke rumah ini. Kalau perlu bicara, lewat dia dulu. Saya tidak mau ribut dengan anak saya sendiri.
+
+NADIA
+Baik, Bu. Kami hormati itu. Ibu sudah membantu cukup, sisanya urusan kami bertiga.
+
+BU WATI
 Bagus. Dan Nadia, berangkat kerja itu bukan dosa. Jangan dengarkan tetangga yang bilang anak perempuan harus tinggal menjaga rumah sampai tua.
 
 NADIA
 Tetangga sebelah sudah bilang begitu kemarin, Bu. Katanya kasihan Bagas dan Ilham ditinggal perempuan rumah.
 
 BU WATI
-Yang kasihan itu kalau kamu tinggal tapi hatimu marah setiap hari. Rumah yang dijaga dengan marah tidak akan tenang.
+Jangan dengarkan mereka, Nadia.
 
 BU WATI
 Satu lagi, Nadia. Kalau tetangga bertanya kenapa kamu berangkat, jawab saja kerja. Tidak perlu menjelaskan seluruh hidupmu kepada orang yang hanya ingin bergosip.
@@ -729,6 +738,9 @@ Iya. Terima kasih, Fajar. Sampai ketemu di kelas terakhir sebelum aku mulai kerj
 PART PEMERIKSAAN 3 — ADEGAN 11 SAMPAI 15
 ============================================================
 
+SISIPAN — MINGGU 20 SEPTEMBER 2026, INT. GUDANG DISTRIBUSI, RUANG ISTIRAHAT — SORE
+VISUAL: Kalender dinding September 2026. Bagas memegang pengumuman jadwal November dari supervisor: giliran malam dua minggu berturut-turut, 9–20 November 2026. Laras membaca pengumuman itu di sampingnya. Ini pengumuman untuk November, bukan kejadian November.
+
 BAGAS
 Laras, supervisor mengubah shiftku lagi untuk November. Aku diminta malam dua minggu berturut-turut.
 
@@ -736,7 +748,7 @@ LARAS
 Kamu terima diam saja atau kamu tawarkan tukar seperti kemarin?
 
 BAGAS
-Aku tawarkan tukar, tapi kali ini memang tidak ada yang bisa menggantikan. Aku harus tidur siang dan Ilham harus berani di rumah sendiri sore hari.
+Aku tawarkan tukar, tapi kali ini memang tidak ada yang bisa menggantikan. Kalau aku menolak, giliran lemburku bulan depan dicabut. Jadi aku terima: tidur siang, dan Ilham harus berani di rumah sendiri sore hari.
 
 LARAS
 Berarti di rumah kalian harus bicara lagi. Jangan sampai Ilham sakit atau kelaparan karena kamu tidur dan Nadia jauh.
@@ -1119,7 +1131,7 @@ NADIA
 Terima kasih. Aku mau jadi rekan yang membantu, bukan orang yang menanggung semua kesalahan tim.
 
 BU RINA
-Itu sikap yang benar. Rapi bukan berarti sendirian, Nadia. Rapi berarti semua orang tahu bagiannya.
+Itu sikap yang benar. Di sini daftar tugasnya jelas, Nadia.
 
 
 ============================================================
@@ -1265,10 +1277,16 @@ Kamu tetap kakak kami, tetap anak Ibu, tetap bagian rumah ini. Pekerjaanmu tidak
 Nadia membagikan buah ke piring Bagas dan Ilham.
 
 NADIA
-Presentasi arsipku Jumat depan bulan November. Doakan datanya diterima pimpinan cabang.
+Presentasi arsipku Jumat tiga belas November. Doakan datanya diterima pimpinan cabang.
 
 ILHAM
 Pasti bisa. Kakak rapi, datanya jelas, dan Kakak tidak menyembunyikan kesalahan orang lain.
+
+ILHAM
+Oh iya, formulir pilihan kursus desain sudah kukumpulkan ke guru BK. Tryout matematikaku naik sedikit, belum bagus, tapi tidak turun lagi.
+
+NADIA
+Bagus. Itu hasil kamu bicara jujur, bukan hasil aku mengingatkan dari jauh.
 
 ILHAM
 Kak Nadia, besok sebelum kembali ke Karawang, ajari aku membuat sop tanpa Kak Bagas memotong bawang terlalu besar.
@@ -1436,7 +1454,7 @@ NADIA
 Kamu tidak malu menjawab begitu kepada ibumu? Orang biasanya takut dianggap tidak serius.
 
 FAJAR
-Serius itu bukan memaksa masuk ke hidup orang. Serius itu mendengar jawabanmu dan tidak mengubahnya jadi tekanan.
+Aku dengar jawabanmu, Nadia. Itu cukup.
 
 NADIA
 Kalau nanti kamu lelah menunggu dan memilih orang lain, aku tidak akan menagih. Kita sudah jelas dari awal.
@@ -1454,7 +1472,7 @@ ADEGAN 20 — KAMIS 19 SAMPAI MINGGU 29 NOVEMBER 2026, HALTE KARAWANG DAN RUMAH 
 VISUAL: Nadia menunggu bus membawa map presentasi, Fajar berhenti dengan jarak wajar. Kemudian Nadia pulang akhir bulan, membuka map coklat DOKUMEN KELUARGA di ruang tengah, menemukan kwitansi cicilan rumah.
 
 FAJAR
-Presentasi kemarin bagaimana? Aku dengar dari Bu Rina datamu diterima pimpinan cabang.
+Presentasi minggu lalu bagaimana? Aku dengar dari Bu Rina datamu diterima pimpinan cabang.
 
 NADIA
 Berhasil. Ilham sudah sehat, aku tidak membatalkan presentasi waktu dia demam. Kami membagi tugas bertiga.
@@ -1482,13 +1500,15 @@ Manusiawi kalau kecewa sedikit. Tapi kecewa bukan alasan memaksa atau membuatmu 
 
 Bus Nadia datang. Ia naik, Fajar melambaikan tangan dan berjalan ke arah berlawanan.
 
-Minggu 29 November di rumah lama. Nadia membuka map coklat untuk mencari fotokopi KTP, menemukan amplop CICILAN RUMAH dan kwitansi menguning.
+PENANDA WAKTU: Kalender kos Nadia. Kamis 19 November ia kembali ke kos. Jumat 27 November, dari gaji November, ia mentransfer kirim rumah delapan ratus ribu ke rekening cadangan rumah dan Bagas membalas mutasinya cocok. Sabtu 28 November sore Nadia naik bus dari Karawang, tiba di halte dekat rumah malam hari, Bagas dan Ilham menjemput. Minggu 29 November pagi di rumah lama.
+
+Nadia membuka map coklat untuk mencari fotokopi KTP, menemukan amplop CICILAN RUMAH dan kwitansi menguning. Kamera mendekat: kwitansi terbaca jelas dan tercetak, bukan tulisan tangan — nama Pak Rahman, tanggal 12 Maret 2018, dan alamat tercetak JL. KENANGA NO. 8.
 
 NADIA
 Kak, Ham, sini. Ada kwitansi cicilan rumah di map dokumen keluarga. Namanya Pak Rahman, tanggal dua belas Maret dua ribu delapan belas.
 
 BAGAS
-Kwitansi apa? Alamat lamanya Jalan Kenanga nomor delapan. Ibu menyimpan ini di map sejak lama?
+Kwitansi apa? Alamatnya tercetak jelas, Jalan Kenanga nomor delapan. Ibu menyimpan ini di map sejak lama?
 
 ILHAM
 Ayah membayar rumah ini? Berarti Ayah pernah membantu, sama seperti amplop titipan Bu Wati.
@@ -1517,12 +1537,12 @@ NADIA
 Pertanyaan itu hak kita. Besok aku kembali ke Karawang, tapi pencarian ini tetap bagianku juga.
 
 BAGAS
-Kita mulai dari alamat lama Jalan Kenanga nomor delapan dan bertanya lagi kepada Bu Wati. Tidak ada yang pergi sendiri.
+Kita mulai dari alamat lama Jalan Kenanga nomor delapan. Kalau perlu bicara dengan Bu Wati lagi, kita izin lewat anaknya dulu, seperti janjinya. Tidak ada yang pergi sendiri.
 
 Ilham menulis namanya di kolom masak nasi jadwal minggu depan. Nadia memasukkan kwitansi ke map dan menutupnya.
 
 NADIA
-Rumah ini tetap berdiri, kita tetap bertiga. Pertanyaan tentang Ayah kita hadapi bersama, pelan-pelan, tanpa ada yang ditinggal sendirian lagi, dan tanpa ada yang harus menjadi pengganti Ibu untuk membuktikan sayangnya kepada keluarga ini.
+Kita hadapi pertanyaan tentang Ayah bertiga, pelan-pelan.
 
 ILHAM
 Besok Kak Nadia kembali ke Karawang, aku yang memasak nasi pagi. Kak Bagas jangan mengambil alih, biar aku membuktikan jadwalku.
@@ -1538,7 +1558,8 @@ PENUTUP PRODUKSI
 - Empat Part pemeriksaan digabung menjadi satu full movie sesudah lolos.
 - Jangan tambahkan surat kedua dan jangan jelaskan penyakit Ibu.
 - Fajar bukan pacar, Nadia tidak menikah, Bagas tidak kaya mendadak.
-- Teks email, jadwal, kuitansi klinik Rp185.000, dan kwitansi cicilan Pak Rahman harus terbaca.
+- Teks email, jadwal, kuitansi klinik Rp185.000, dan kwitansi cicilan Pak Rahman harus terbaca; alamat JL. KENANGA NO. 8 tercetak jelas pada kwitansi, bukan hanya diucapkan.
+- Penanda waktu perjalanan Nadia: transfer 27 November, bus pulang Sabtu 28 November sore, tiba malam, Minggu 29 November pagi membuka map.
 - Telepon: yang ditelepon tidak muncul di lokasi penelepon.
 - Jembatan Part 4: mencari Ayah bertiga, Ayah tidak mudah dimaafkan dan bukan pahlawan tiba-tiba.
 
