@@ -30,7 +30,11 @@ A. DATA KONTINUITAS DAN KEPUTUSAN TERKUNCI
 - Laras tetap rekan kerja Bagas, bukan pacar.
 
 3. PEKERJAAN DAN ANGKA UANG
-- Upah Bagas kontrak: Rp3.100.000 per bulan sebelum transport. Ia menyisihkan Rp450.000 transport, Rp1.500.000 kebutuhan rumah, Rp300.000 tabungan, sisanya kebutuhan pribadi dan cadangan.
+- Upah Bagas kontrak: Rp3.100.000 per bulan bersih yang diterima sesudah potongan BPJS. Ia menyisihkan Rp450.000 transport, Rp1.500.000 kebutuhan rumah, Rp300.000 tabungan, sisanya Rp850.000 untuk kebutuhan pribadi dan cadangan.
+- Jadwal shift Bagas tertulis di kalender dapur dan bergantian sore/malam tiap minggu. Khusus 9–20 November ia mengambil giliran malam dua minggu berturut-turut hasil tukar jadwal dengan Laras; Laras mengambil giliran sore Bagas dan akan dibalas pada Desember. Karena itu Bagas tidur siang pada 9 November dan tetap giliran malam pada 17 November.
+- Gaji Nadia dibayar tiap akhir bulan. Gaji pertama masuk 31 Oktober 2026 untuk masa kerja 5–31 Oktober; kiriman rumah kedua Rp800.000 ditransfer 27 November 2026 dari gaji November. Uang kiriman masuk ke rekening cadangan rumah yang dipegang Bagas, lalu dicatat di buku pengeluaran.
+- Sertifikat kelas lanjutan diterbitkan lembaga kursus, terbit 30 September 2026, diambil sendiri oleh Nadia sebelum berangkat, lalu diserahkan ke personalia kantor Karawang saat ia mulai bekerja untuk verifikasi. Bu Rina tidak menerbitkan sertifikat itu.
+- Map coklat dokumen keluarga disimpan di laci meja rendah ruang tengah sejak awal cerita. Isinya fotokopi kartu keluarga, kuitansi lama, dan amplop cicilan rumah; map itu terlihat beberapa kali sebelum kwitansi ditemukan pada Adegan 35.
 - Nadia di toko fotokopi: Rp15.000 per jam, sekitar 48 jam per bulan, menerima sekitar Rp720.000. Ia membayar kelas lanjutan Rp300.000 per bulan dan transport Rp180.000; sisanya ditabung.
 - Tawaran baru Nadia: staf administrasi dan arsip digital di perusahaan jasa logistik di Karawang, kontrak awal enam bulan, gaji Rp3.800.000 per bulan, jam kerja Senin–Jumat 08.00–17.00, mulai 5 Oktober 2026.
 - Kos perempuan dekat tempat kerja: Rp700.000 per bulan termasuk listrik dasar dan air; deposit Rp350.000.
@@ -41,8 +45,8 @@ A. DATA KONTINUITAS DAN KEPUTUSAN TERKUNCI
 4. TOKOH
 NADIA — langsung dan praktis. Ia mencintai rumahnya, tetapi menolak hidupnya berhenti menjadi pengurus semua orang.
 BAGAS — belajar bahwa menjaga adik tidak berarti menahan masa depan adik. Ia masih mudah merasa bersalah.
-ILHAM — ingin dianggap dewasa, tetapi takut rumah berubah dan takut ditinggal lagi.
-FAJAR — tenang, rapi, menghormati batas dan keluarga Nadia. Kedekatan dibangun lewat kerja sama dan adab.
+ILHAM — ingin dianggap dewasa, tetapi takut rumah berubah dan takut ditinggal lagi. Ia kelas 12, nilai tryout matematikanya turun, dan belum berani bilang ia ingin kursus desain grafis sesudah lulus, bukan langsung kuliah seperti harapan Bagas.
+FAJAR — tenang, rapi, menghormati batas Nadia. Ia mengejar sertifikasi teknisi pindai pada Desember agar kontrak vendornya diperpanjang; dulu ia sempat berhenti kuliah untuk membantu keluarganya dan belajar bahwa bantuan yang tidak jelas batasnya bisa berubah jadi utang budi. Kedekatan dibangun lewat kerja sama dan adab.
 IBU SARI — hanya flashback. Hangat, tidak sempurna, kadang menutupi luka agar anak-anak tidak ikut menanggungnya.
 BU WATI — tetangga lama. Ia pernah dititipi amplop oleh Ayah, tetapi tidak tahu seluruh cerita dan tidak membenarkan Ayah.
 
@@ -122,7 +126,7 @@ Kakak memang mau pergi?
 NADIA
 Aku mau kerja. Aku mau belajar hidupku sendiri. Bukan pergi ninggalin kalian.
 
-Nadia menggeser ponsel ke tengah meja agar Bagas dan Ilham bisa membaca email itu sendiri. Judul muncul di atas gambar yang masih hidup:
+Nadia menggeser ponsel ke tengah meja agar Bagas dan Ilham bisa membaca email itu sendiri. Gambar tetap berjalan; judul memudar masuk sebagai tulisan di bagian bawah layar, tidak membekukan adegan:
 
 PESAN IBU — JALAN PULANG
 PART 3: NADIA TIDAK MAU JADI PENGGANTI IBU
@@ -267,7 +271,13 @@ NADIA
 Kamu selalu begitu. Nawarin, tapi ngasih jarak.
 
 FAJAR
-Aku nggak mau bantuan berubah jadi beban.
+Dulu aku berhenti kuliah setahun buat bantu rumah. Semua orang bilang nanti dibalas, ujungnya aku yang nggak enak nolak apa pun. Sejak itu aku maunya jelas di depan.
+
+NADIA
+Sertifikasimu Desember itu juga buat itu?
+
+FAJAR
+Iya. Kalau lulus, kontrak vendor diperpanjang. Kalau nggak, aku cari kerja lagi. Makanya aku nggak mau nambah urusan orang.
 
 Nadia mengangguk. Ia menyimpan berkas digital dan memberi nama file dengan rapi.
 
@@ -279,7 +289,7 @@ Setuju. Jelas itu baik.
 
 ADEGAN 5 — RABU 16 SEPTEMBER 2026, INT. RUMAH LAMA, RUANG TENGAH — MALAM
 ------------------------------------------------------------
-VISUAL: Buku pengeluaran terbuka di meja rendah. Nadia menulis tiga kolom: RUMAH, NADIA, CADANGAN. Bagas duduk di kursi, Ilham di lantai bersandar ke dinding.
+VISUAL: Buku pengeluaran terbuka di meja rendah. Laci meja rendah terbuka sedikit; di dalamnya terlihat map coklat tua bertuliskan DOKUMEN KELUARGA. Nadia mendorong laci itu tertutup tanpa membuka mapnya, lalu menulis tiga kolom: RUMAH, NADIA, CADANGAN. Bagas duduk di kursi, Ilham di lantai bersandar ke dinding.
 
 NADIA
 Gaji Kakak tiga juta seratus. Transport empat ratus lima puluh. Rumah sejuta lima ratus. Tabungan tiga ratus. Sisanya jangan hilang tanpa catatan.
@@ -370,14 +380,11 @@ Bagas menatap daftar barang.
 BAGAS
 Aku janji sama Ibu menjaga mereka.
 
-LARAS
-Menjaga Nadia bukan menahannya di dapur.
-
 BAGAS
 Aku nggak menahan. Aku cuma takut.
 
 LARAS
-Bilang takutmu ke dia. Jangan ubah takut jadi larangan.
+Ya bilang saja takut. Jangan diam, terus di rumah mukamu kayak orang marah.
 
 Pak Dedi lewat membawa map. Bagas kembali memeriksa daftar dan menandai baris yang benar.
 
@@ -518,7 +525,7 @@ Saya nggak membela, Bu. Saya cuma mau ingatan saya nggak berdiri sendiri.
 BU WATI
 Ingatanmu nyata. Saya saksinya soal amplop itu. Sisanya, Ayahmu sendiri yang harus jawab kalau dia berani datang.
 
-Nadia mengangguk. Ia pamit dan berjalan pulang membawa tasnya lebih erat.
+Nadia mengangguk. Ia pamit, lalu di jalan pulang mengirim pesan kepada Bagas: “Kak, Bu Wati bilang Ayah pernah dua kali titip amplop buat Ibu. Nanti kita bicara bertiga. Jangan tanya Bu Wati sendiri dulu.” Bagas membalas: “Iya. Kita tunggu kamu pulang.”
 
 ADEGAN 10 — SABTU 19 SEPTEMBER 2026, EXT. KOS PEREMPUAN DI KARAWANG — SIANG
 ------------------------------------------------------------
@@ -531,7 +538,7 @@ NADIA
 Kamar mandinya?
 
 IBU KOS
-Dua kamar satu kamar mandi. Bersihkannya giliran.
+Dua kamar berbagi satu kamar mandi. Bersihkannya giliran.
 
 Bagas memeriksa jendela dan kunci pintu.
 
@@ -578,7 +585,7 @@ Bagas menjabat tangan Fajar. Tidak ada candaan soal pasangan. Mereka berjalan ke
 
 ADEGAN 11 — SENIN 21 SEPTEMBER 2026, INT. RUMAH LAMA, DAPUR — MALAM
 ------------------------------------------------------------
-VISUAL: Minggu percobaan jadwal baru. Bagas memasak telur dan sayur. Ilham memasak nasi. Nadia duduk di meja makan mengerjakan berkas, sengaja tidak bangkit membantu. Asap tipis naik dari wajan Bagas.
+VISUAL: Hari-hari awal percobaan jadwal baru. Bagas memasak telur dan sayur. Ilham memasak nasi. Nadia duduk di meja makan mengerjakan berkas, sengaja tidak bangkit membantu. Asap tipis naik dari wajan Bagas.
 
 ILHAM
 Kak Bagas, telurnya coklat.
@@ -589,7 +596,25 @@ Ini namanya matang merata.
 NADIA
 Itu gosong merata.
 
-Bagas mengangkat wajan dari kompor dan membuang bagian paling gosong ke tempat sampah. Ia memasak telur kedua dengan api lebih kecil.
+Bagas mengangkat wajan dari kompor dan membuang bagian paling gosong ke tempat sampah. Saat membuka tempat beras untuk menambah nasi, ia berhenti: beras tinggal segenggam. Token listrik berbunyi dari dinding.
+
+BAGAS
+Beras habis. Aku lupa beli kemarin.
+
+Nadia setengah bangkit dari kursi, lalu duduk lagi dan menggenggam berkasnya.
+
+NADIA
+Aku nggak keluar. Kalian yang jadwal belanja.
+
+ILHAM
+Token juga bunyi, Kak.
+
+BAGAS
+Aku beli beras sama token sekarang. Ham, jangan tinggalkan kompor.
+
+Bagas mengambil dompet cadangan belanja, mencatat jumlahnya di buku, dan berlari keluar. Ilham menurunkan api dan menunggu di dapur. Nadia tetap duduk, sesekali menoleh ke pintu, tetapi tidak mengambil alih. Dua puluh menit kemudian Bagas pulang membawa beras dan struk token; mereka makan lebih malam dari biasanya.
+
+Bagas memasak telur kedua dengan api lebih kecil.
 
 ILHAM
 Nasi aku bagaimana?
@@ -629,10 +654,10 @@ ADEGAN 12 — RABU 23 SEPTEMBER 2026, INT. TOKO FOTOKOPI — SORE
 VISUAL: Nadia melayani pelanggan mencetak berkas. Pemilik toko memeriksa mesin di belakang. Fajar masuk membawa map kelompok, menunggu sampai pelanggan selesai.
 
 FAJAR
-Sertifikat kelas lanjutan keluar minggu depan. Kamu bisa ambil sebelum berangkat.
+Sertifikat kelas lanjutan terbit tiga puluh September. Ambil di loket lembaga kursus, bawa KTP. Jangan sampai ketinggalan sebelum berangkat.
 
 NADIA
-Bagus. Buat berkas kerja.
+Bagus. Nanti kuserahkan ke personalia kantor buat verifikasi, aslinya kembali ke aku.
 
 FAJAR
 Di Karawang nanti, kelompok kita selesai. Tapi kalau kamu butuh contoh format arsip, aku kirim. Nggak usah sungkan.
@@ -706,7 +731,7 @@ Nadia mengambil telur dari kantong dan menyusunnya di rak. Matanya basah, tetapi
 
 ADEGAN 14 — SABTU 26 SEPTEMBER 2026, INT. RUMAH LAMA, KAMAR IBU — SORE
 ------------------------------------------------------------
-VISUAL: Nadia mengemasi tas besar di lantai kamar Ibu. Baju kerja dilipat rapi. Meja rias di belakangnya; foto Ibu dan Ayah berbingkai di atas meja, sisir Ibu di sampingnya. Ilham duduk di ambang pintu memegang bantal.
+VISUAL: Di meja kecil dekat pintu terlihat map coklat DOKUMEN KELUARGA yang baru diambil Nadia dari laci ruang tengah untuk mencari fotokopi KTP; ia belum membukanya dan meletakkannya kembali sesudah menemukan fotokopi di saku map. Nadia mengemasi tas besar di lantai kamar Ibu. Baju kerja dilipat rapi. Meja rias di belakangnya; foto Ibu dan Ayah berbingkai di atas meja, sisir Ibu di sampingnya. Ilham duduk di ambang pintu memegang bantal.
 
 ILHAM
 Kakak bawa foto Ibu?
@@ -731,7 +756,7 @@ Telepon juga. Jangan cuma bercanda terus.
 Ilham menunduk.
 
 ILHAM
-Aku takut rumah sepi. Dulu Ibu pergi. Ayah pergi. Sekarang Kakak.
+Aku takut rumah sepi. Dulu Ibu sudah nggak ada. Ayah pergi. Sekarang Kakak harus jauh.
 
 Nadia duduk di lantai menghadap Ilham.
 
@@ -760,9 +785,6 @@ Ibu juga nggak minta itu.
 
 ILHAM
 Ibu minta kita saling jaga.
-
-NADIA
-Saling. Bukan aku menjaga kalian, kalian dijaga.
 
 Bagas menatap jadwal baru di dinding.
 
@@ -834,7 +856,7 @@ Nadia tertawa dan meletakkan lap.
 
 ADEGAN 17 — MINGGU 4 OKTOBER 2026, EXT. HALTE DEKAT RUMAH LAMA — PAGI
 ------------------------------------------------------------
-VISUAL: Nadia membawa tas besar dan tas kecil. Bagas membantu mengangkat tas besar ke halte. Ilham membawa bekal dalam kotak. Bus antarkota mendekat dari ujung jalan.
+VISUAL: Nadia membawa tas besar dan tas kecil. Bagas membantu mengangkat tas besar ke halte. Ilham membawa bekal dalam kotak. Bus antarkota arah Karawang mendekat dari ujung jalan; papan rutenya terbaca jelas.
 
 ILHAM
 Bekal nasi sama telur. Telur Kak Bagas, nasi aku.
@@ -976,6 +998,20 @@ Kita bagi. Aku cuci, kamu keringkan dan sapu.
 Mereka bekerja bersama. Ilham menyapu ruang makan, Bagas memasak tempe dan sayur.
 
 ILHAM
+Tryout matematikaku turun lagi, Kak. Guru BK nanya mau kuliah di mana. Aku belum jawab.
+
+BAGAS
+Kamu maunya apa?
+
+ILHAM
+Kursus desain dulu. Tapi takut Kakak kecewa.
+
+BAGAS
+Nanti kita hitung biayanya. Jangan sembunyikan formulirnya kayak piring kotor.
+
+Ilham mengeluarkan formulir pilihan sesudah lulus dari tas dan meletakkannya di meja.
+
+ILHAM
 Kak Nadia telepon tadi. Dia dapat pujian arsipnya rapi.
 
 BAGAS
@@ -1054,15 +1090,12 @@ Aku yang masak nasi. Tetap pulen.
 Mereka makan bertiga.
 
 NADIA
-Gaji pertama sudah masuk. Kos kubayar, kirim rumah delapan ratus sudah kutransfer ke buku cadangan. Cek, Kak.
+Gaji pertama sudah masuk kemarin, tiga puluh satu Oktober. Kos kubayar, kirim rumah delapan ratus sudah kutransfer ke rekening cadangan rumah. Cek mutasinya, Kak.
 
-Bagas membuka ponsel dan melihat catatan transfer.
+Bagas membuka ponsel dan melihat mutasi rekening cadangan, lalu mencatatnya di buku pengeluaran.
 
 BAGAS
 Sudah masuk. Terima kasih, Nad.
-
-NADIA
-Itu bagianku. Bukan tebusan supaya aku boleh kerja.
 
 ILHAM
 Kami tahu. Kakak tetap boleh kerja walau nggak kirim sebesar itu.
@@ -1092,10 +1125,10 @@ VISUAL: Nadia membersihkan meja rias. Foto Ibu dan Ayah tetap berbingkai. Ia men
 Bagas masuk membawa kain lap.
 
 BAGAS
-Bu Wati cerita soal amplop?
+Pesanmu Jumat lalu soal Bu Wati itu... amplopnya dua kali?
 
 NADIA
-Iya. Dua kali. Untuk Ibu, jangan bilang dari Ayah.
+Iya. Buat Ibu, jangan bilang dari Ayah. Makanya kubilang jangan tanya sendiri dulu.
 
 BAGAS
 Ibu terima?
@@ -1116,8 +1149,7 @@ ILHAM masuk membawa gelas air.
 ILHAM
 Kalau Ayah titip uang, berarti Ayah ingat kita.
 
-NADIA
-Ingat belum tentu berani. Ingat belum tentu minta maaf.
+Nadia tidak menjawab. Ia melipat kain lap sampai kecil, lalu meletakkannya di meja rias.
 
 ILHAM
 Aku mau tahu Ayah di mana.
@@ -1159,11 +1191,14 @@ Kak Bagas di mana?
 ILHAM (V.O. TELEPON)
 Tidur sebelum shift malam. Aku nggak enak bangunkan.
 
-Nadia menutup mata sebentar. Tangannya gemetar memegang ponsel.
+Nadia menutup mata sebentar. Tangannya gemetar memegang ponsel. Di layar lain ia membuka jadwal bus ke rumah, menatap jam keberangkatan terdekat, lalu membuka lagi draf presentasi. Jempolnya berhenti di tombol pesan Ilham, berpindah ke jadwal bus, kembali lagi.
+
+NADIA
+Ham, dengarkan Kakak. Kakak belum tahu kamu sakitnya seberapa. Jangan tutup telepon sebelum Kak Bagas bangun.
 
 ADEGAN 25 — SENIN 9 NOVEMBER 2026, INT. KORIDOR KANTOR DAN RUMAH LAMA — SIANG, TELEPON
 ------------------------------------------------------------
-VISUAL: Layar terbagi dua secara alami lewat potongan adegan: Nadia di koridor kantor, Ilham berbaring di sofa rumah lama dengan selimut, Bagas terbangun oleh telepon Nadia.
+VISUAL: Potongan bergantian (intercutting), bukan layar terbagi: Nadia di koridor kantor memegang draf presentasi, Ilham berbaring di sofa rumah lama dengan selimut, Bagas terbangun oleh telepon Nadia. Di meja Nadia terlihat tas yang sudah setengah ia raih, lalu ia letakkan kembali.
 
 NADIA
 Ham, bangunkan Kak Bagas. Sekarang.
@@ -1190,8 +1225,10 @@ Kak, bawa Ilham ke klinik dekat rumah. Cadangan ada empat ratus dua puluh. Janga
 BAGAS
 Presentasimu Jumat. Kamu jangan batalkan.
 
+Nadia menatap jadwal bus di ponselnya. Bus berikutnya berangkat empat puluh menit lagi.
+
 NADIA
-Aku hampir batalkan. Tapi kalau aku selalu pulang tiap ada masalah, kita kembali ke awal.
+Aku sudah lihat jadwal bus, Kak. Aku hampir pulang. Tapi Ilham belum diperiksa, Kakak sudah bangun, dan presentasi ini hasil kerjaku sebulan. Aku tetap di sini, tapi teleponku jangan dimatikan sampai dokter selesai periksa.
 
 Bagas mengambil jaket Ilham dan membantunya memakai sandal.
 
@@ -1208,15 +1245,23 @@ Bagas mematikan telepon sesudah pamit jelas. Ia mengantar Ilham keluar rumah, me
 
 ADEGAN 26 — SENIN 9 NOVEMBER 2026, INT. KLINIK DEKAT RUMAH LAMA — SORE
 ------------------------------------------------------------
-VISUAL: Ilham duduk di bangku klinik memakai masker. Bagas memegang nomor antrean dan botol air. Perawat memanggil nama Ilham. Bagas mendampingi masuk, lalu keluar membawa resep.
+VISUAL: Ilham duduk di bangku klinik memakai masker. Bagas memegang nomor antrean dan botol air. Antrean bergerak lambat; Bagas dua kali menelepon Nadia memberi kabar nomor antrean, Nadia menjawab dari koridor kantor sambil memegang draf presentasi. Perawat memanggil nama Ilham. Di ruang periksa, dokter memeriksa suhu, tenggorokan, dan dada Ilham; Bagas menyalakan pengeras suara ponsel atas izin dokter agar Nadia mendengar langsung.
 
-PERAWAT
-Demam karena kelelahan dan radang ringan. Istirahat dua hari. Obat diminum sesudah makan.
+DOKTER
+Demamnya karena kelelahan dan radang tenggorokan ringan. Tidak ada tanda bahaya. Istirahat dua hari, obat sesudah makan. Kalau besok demam naik lagi atau sesak, langsung kembali.
+
+NADIA (V.O. TELEPON)
+Terima kasih, Dok. Ham, dengar itu? Jangan sok kuat.
+
+ILHAM
+Iya, Kak.
+
+Di kasir, Bagas menerima resep dari dokter dan obat dari apotek klinik.
 
 BAGAS
-Biayanya berapa, Sus?
+Biayanya berapa?
 
-PERAWAT
+PETUGAS KASIR
 Pemeriksaan dan obat seratus delapan puluh lima ribu.
 
 Bagas membayar dari amplop cadangan dan menerima kuitansi. Ia memotret kuitansi dan mengirimkannya kepada Nadia.
@@ -1233,7 +1278,7 @@ Kak Nadia marah?
 BAGAS
 Khawatir. Beda.
 
-Di Karawang, Nadia menerima foto kuitansi. Ia duduk di meja kerja, menarik napas panjang, lalu kembali membuka presentasi.
+Di Karawang, Nadia menerima foto kuitansi. Ia membuka aplikasi transfer, mengetik lima ratus ribu, lalu menghapusnya pelan-pelan; cadangan rumah masih cukup dan Bagas sudah menanganinya. Ia duduk di meja kerja, menarik napas panjang, menelepon Ilham sekali lagi untuk mendengar suaranya, lalu kembali membuka presentasi dengan mata merah.
 
 NADIA
 Terima kasih sudah kabari jelas, Kak.
@@ -1251,7 +1296,7 @@ PIMPINAN CABANG
 Hasilnya?
 
 NADIA
-Dalam lima minggu, berkas salah label turun dari empat puluh tujuh menjadi sembilan. Yang sembilan itu semua ketahuan sebelum dikirim.
+Selama lima minggu pelaksanaan perbaikan, dari lima Oktober sampai tiga belas November, berkas salah label turun dari empat puluh tujuh menjadi sembilan. Yang sembilan itu semua ketahuan sebelum dikirim.
 
 Bu Rina mengangguk bangga.
 
@@ -1277,7 +1322,7 @@ Sudah turun demamnya. Dia minta ayam kecap lagi.
 NADIA
 Berarti sembuh.
 
-Nadia tersenyum di koridor kantor. Sertifikat pelatihan arsip digital dari kelas lanjutan ia terima dari Bu Rina di meja kerja; namanya tercetak jelas.
+Nadia tersenyum di koridor kantor. Di meja kerja, Bu Rina mengembalikan map berkas personalia Nadia; di dalamnya sertifikat asli kelas lanjutan yang diterbitkan lembaga kursus dan diambil Nadia pada 30 September, sesudah selesai diverifikasi personalia. Namanya tercetak jelas.
 
 ADEGAN 28 — SABTU 14 NOVEMBER 2026, INT. KOS NADIA DI KARAWANG — PAGI
 ------------------------------------------------------------
@@ -1346,26 +1391,19 @@ Maaf. Aku cek sekarang.
 
 Bu Rina lewat dan mendengar.
 
-BU RINA
-Bagus, Nadia. Rapi bukan berarti menanggung pekerjaan semua orang.
-
-NADIA
-Saya baru belajar itu, Bu.
-
-BU RINA
-Pelajaran mahal. Pertahankan.
+Bu Rina mengangguk ke arah map Dimas yang kini dicek pemiliknya sendiri, lalu berlalu.
 
 Nadia kembali ke layar. Folder arsipnya tersusun, dan ia tidak mengambil alih map Dimas.
 
 ADEGAN 30 — SELASA 17 NOVEMBER 2026, INT. GUDANG DISTRIBUSI — MALAM
 ------------------------------------------------------------
-VISUAL: Bagas menjalani giliran malam sesudah seminggu mengurus Ilham sakit bergantian dengan Bu Wati. Laras memeriksa daftar di meja sebelah. Bagas menguap, lalu mencuci muka di wastafel kecil dan kembali bekerja.
+VISUAL: Bagas menjalani giliran malam hasil tukar jadwal dengan Laras. Ilham sudah sehat dan kembali sekolah sejak 13 November; Bu Wati hanya menengok pada dua hari pertama Ilham istirahat di rumah. Laras memeriksa daftar di meja sebelah. Bagas menguap, lalu mencuci muka di wastafel kecil dan kembali bekerja.
 
 LARAS
 Ilham bagaimana?
 
 BAGAS
-Demam turun. Istirahat di rumah. Bu Wati tengok siang tadi.
+Sudah sekolah lagi sejak Jumat. Bu Wati tengok waktu dia istirahat dua hari pertama saja.
 
 LARAS
 Nadia pulang?
@@ -1379,7 +1417,7 @@ LARAS
 Dulu kamu pasti telepon Nadia suruh pulang.
 
 BAGAS
-Dulu aku pikir menjaga keluarga berarti semua harus kumpul kalau ada masalah. Ternyata menjaga juga berarti membiarkan Nadia tetap jalan.
+Dulu aku pasti sudah suruh dia naik bus. Kemarin aku yang antar Ilham, aku yang bayar, aku yang kabari dia. Ternyata bisa.
 
 LARAS
 Kamu berubah.
@@ -1405,7 +1443,7 @@ Laras tersenyum tipis dan kembali ke rak.
 
 ADEGAN 31 — RABU 18 NOVEMBER 2026, INT. RUMAH LAMA, KAMAR ILHAM — SORE
 ------------------------------------------------------------
-VISUAL: Ilham berbaring dengan selimut, buku pelajaran terbuka di sampingnya. Bagas masuk membawa bubur dan obat. Di dinding kamar Ilham ada foto kecil Ibu dan jadwal belajar kelas 12.
+VISUAL: Ilham duduk di meja belajar mengerjakan soal tryout, sudah sehat; sisa obat tidak lagi diminum. Bagas masuk membawa bubur karena perut Ilham masih sensitif sesudah radang. Di dinding ada foto kecil Ibu, jadwal belajar kelas 12, dan formulir kursus desain yang kini ditempel terbuka.
 
 ILHAM
 Kak, kalau aku lulus nanti, aku juga mau kerja jauh?
@@ -1416,8 +1454,7 @@ Boleh. Asal pamit, jelas alamatnya, dan nggak kabur waktu takut.
 ILHAM
 Kak Nadia berani ya.
 
-BAGAS
-Berani bukan nggak takut. Dia takut, tapi tetap berangkat dengan rencana.
+Bagas tidak langsung menjawab; ia menatap formulir kursus desain di dinding.
 
 Ilham makan bubur perlahan.
 
@@ -1433,7 +1470,7 @@ Kalau Ayah datang nanti, aku boleh marah?
 BAGAS
 Boleh. Marahmu hakmu. Tapi kita dengar dulu bertiga, baru putuskan.
 
-Ilham mengangguk dan meminum obat sesudah makan.
+Ilham mengangguk, makan bubur, lalu kembali mengerjakan soal matematika dan menandai satu soal yang akhirnya bisa ia kerjakan sendiri.
 
 ILHAM
 Buburnya nggak jadi lem.
@@ -1460,7 +1497,13 @@ Fajar, aku mau jelas dari sekarang. Aku belum mau pacaran. Hidupku baru mulai ja
 Fajar mengangguk tenang.
 
 FAJAR
-Terima kasih sudah jelas. Aku nggak akan menagih. Kita teman kelas dan rekan kerja. Kalau suatu hari kamu mau bicara lain, itu keputusanmu dan keluargamu.
+Terima kasih sudah jelas. Aku nggak akan menagih. Kita teman kelas dan rekan kerja. Kalau suatu hari kamu mau bicara lain, itu keputusanmu sendiri.
+
+NADIA
+Sertifikasimu bagaimana?
+
+FAJAR
+Ujian Desember. Kalau gagal, kontrakku selesai. Makanya aku juga lagi beresin hidupku, bukan cuma nunggu orang.
 
 NADIA
 Kamu nggak kecewa?
@@ -1515,7 +1558,7 @@ Resmi belajar. Kerja tetap harus rapi tiap hari.
 Bagas meletakkan ayam kecap di meja.
 
 BAGAS
-Ilham sudah sehat. Cadangan sisa dua ratus tiga puluh lima, ditambah kirimanmu bulan ini delapan ratus. Buku pengeluaran sudah kucek.
+Ilham sudah sehat. Cadangan sisa dua ratus tiga puluh lima, ditambah kirimanmu dua puluh tujuh November delapan ratus yang sudah masuk rekening cadangan. Buku pengeluaran sudah kucek, mutasinya cocok.
 
 NADIA
 Kakak sekarang yang bilang angka.
@@ -1536,14 +1579,13 @@ Bagus. Kakak butuh orang yang nggak mengasihani Kakak.
 
 Bagas tersenyum. Nadia menatap jadwal dinding dan melihat namanya hanya di kolom akhir bulan.
 
-NADIA
-Aku tetap bagian rumah ini. Tapi bukan satu-satunya yang menjalankan rumah ini.
+Nadia menutup buku pengeluaran dan menyerahkannya kembali kepada Bagas, bukan membawanya ke kamar.
 
 ADEGAN 35 — MINGGU 29 NOVEMBER 2026, INT. RUMAH LAMA, RUANG TENGAH — PAGI
 ------------------------------------------------------------
-VISUAL: Nadia mencari fotokopi KTP di map dokumen keluarga untuk perpanjangan data kos. Map coklat tua terbuka di meja rendah. Isinya kartu keluarga fotokopi, kuitansi listrik lama, dan amplop tipis bertuliskan CICILAN RUMAH.
+VISUAL: Nadia mengambil map coklat DOKUMEN KELUARGA dari laci meja rendah—map yang sama yang terlihat sejak Adegan 5 dan Adegan 14—untuk mencari fotokopi KTP perpanjangan data kos. Map itu terbuka di meja rendah. Isinya kartu keluarga fotokopi, kuitansi listrik lama, dan amplop tipis bertuliskan CICILAN RUMAH.
 
-Nadia membuka amplop itu. Di dalamnya ada kwitansi lama yang sudah menguning. Teks terbaca: “Telah diterima pembayaran cicilan rumah. Nama: Pak Rahman. Tanggal: 12 Maret 2018.”
+Nadia membuka amplop itu. Di dalamnya ada kwitansi lama yang sudah menguning. Teks terbaca: “Telah diterima pembayaran cicilan rumah. Nama: Pak Rahman. Alamat lama: Jl. Kenanga No. 8. Tanggal: 12 Maret 2018.”
 
 Nadia berhenti bernapas sebentar.
 
@@ -1574,8 +1616,7 @@ Hening. Foto Ibu dan Ayah di kamar Ibu terlihat dari pintu yang terbuka.
 ILHAM
 Berarti Ayah pernah bantu. Amplop Bu Wati juga.
 
-NADIA
-Iya. Tapi bantu diam-diam bukan pulang. Bayar cicilan bukan minta maaf.
+Nadia meletakkan kwitansi itu jauh dari foto Ibu, tidak menyandingkannya.
 
 Bagas duduk perlahan.
 
@@ -1612,7 +1653,7 @@ NADIA
 Pertanyaan itu hak kita.
 
 BAGAS
-Kita cari pelan-pelan. Mulai dari alamat lama di kwitansi dan tanya Bu Wati lagi. Nggak ada yang pergi sendiri. Nggak ada yang mutuskan sendiri.
+Kita cari pelan-pelan. Mulai dari alamat lama di kwitansi, Jalan Kenanga nomor delapan, dan tanya Bu Wati lagi. Nggak ada yang pergi sendiri. Nggak ada yang mutuskan sendiri.
 
 Ilham mengangguk. Nadia memasukkan kwitansi ke map keluarga dan menutupnya.
 
@@ -1622,13 +1663,9 @@ Besok aku kembali ke Karawang. Tapi pertanyaan ini tetap bagianku juga. Kabari a
 BAGAS
 Pasti.
 
-ILHAM
-Kak Nadia bukan pengganti Ibu. Kak Nadia kakak kami yang kerja jauh.
+Ilham mengambil tas Nadia yang sudah dikemas untuk kembali ke Karawang dan meletakkannya di dekat pintu, lalu menulis namanya sendiri di kolom masak nasi pada jadwal minggu depan.
 
-Nadia tersenyum dengan mata basah.
-
-NADIA
-Dan kalian bukan anak kecil yang harus kujaga sendirian.
+Nadia tersenyum dengan mata basah dan mengangguk.
 
 Bagas mematikan lampu kamar Ibu. Mereka keluar bersama. Kamera tinggal pada meja rias: sisir Ibu, foto lama dalam bingkai, dan map keluarga yang tertutup rapi di meja kecil.
 
