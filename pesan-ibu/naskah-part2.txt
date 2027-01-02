@@ -4,11 +4,14 @@ Film animasi chibi drama keluarga — target 55-60 menit — 47 adegan
 
 UMUR TOKOH (2025): Bagas 24, Nadia 20, Ilham 17, Laras 23, Ibu Sari (flashback/suara surat), Pak Rahman/Ayah (foto saja).
 CATATAN: Laras rekan kerja, bukan calon istri di Part ini. Tidak ada penjelasan kanker. Tidak ada surat kedua. Bagas tidak tiba-tiba sukses.
+GARIS WAKTU: Januari 2025 Bagas mulai kerja percobaan 3 bulan (Januari-Maret); Nadia kursus 3 bulan Januari-Maret sambil kerja paruh waktu; gaji pertama Bagas cair terlambat awal Maret karena administrasi percobaan, lalu langsung dipakai untuk atap; evaluasi kontrak akhir Maret 2025. Penanda bulan tampil di kalender/jam dinding tiap pergantian bulan.
 
 ============================================================
 ADEGAN 001 — EMAIL DI MEJA MAKAN
 ============================================================
-VISUAL: Pagi, meja makan. Bagas duduk memegang ponsel, Nadia berdiri di belakang kursi, Ilham duduk memeluk bantal. Email hasil wawancara terbuka.
+VISUAL: Januari 2025, pagi, meja makan. Kalender dinding masih Januari. Bagas duduk memegang ponsel, Nadia berdiri di belakang kursi, Ilham duduk memeluk bantal. Email hasil wawancara terbuka.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak, buka. Jangan ditatap saja, emailnya tidak akan berubah."
 DIALOG — BAGAS: "Kalau ditolak lagi, kalian jangan pura-pura tidak kecewa."
 DIALOG — NADIA: "Kami kecewa sebentar, lalu masak. Buka, Kak."
@@ -23,6 +26,8 @@ SUARA IBU (SURAT): "Pekerjaan pertama tidak harus menjadi pekerjaan selamanya. I
 ADEGAN 002 — MALU SEBELUM BERANGKAT
 ============================================================
 VISUAL: Kamar Bagas. Kemeja digantung, tas kerja di lantai. Bagas duduk di tepi kasur menatap sepatu.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur, bantal, selimut, lemari pakaian, meja kecil, kursi, cermin dinding, gantungan kemeja, tas kerja, sepatu, kipas angin, kalender dinding.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kakak sudah siap dari jam lima. Berangkatnya jam tujuh."
 DIALOG — BAGAS: "Kakak sedang mikir, apa Kakak salah ambil jalan."
 DIALOG — NADIA: "Jalan yang ada cuma ini, Kak. Jalan lain belum kebuka."
@@ -36,6 +41,8 @@ DIALOG — BAGAS: "Doakan Kakak tidak pulang sebelum waktunya."
 ADEGAN 003 — HARI PERTAMA DI GUDANG
 ============================================================
 VISUAL: Gudang logistik malam. Rak tinggi, kardus, forklift jauh. Bagas berdiri memegang daftar barang, atasan Pak Dedi menunjuk rak.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Kamu Bagas? Bagian sortir. Salah label, barang nyasar, kamu tanggung jawab."
 DIALOG — BAGAS: "Siap, Pak. Saya pelajari dulu urutannya."
 DIALOG — PAK DEDI: "Di sini tidak ada waktu belajar lama. Lihat contohnya, kerjakan."
@@ -49,6 +56,8 @@ DIALOG — LARAS: "Dan jangan berdiri di jalur forklift. Kamu bukan kardus."
 ADEGAN 004 — TANGAN YANG BELUM TERBIASA
 ============================================================
 VISUAL: Bagas mengangkat kardus, label miring. Laras membetulkan tanpa mengambil alih.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — LARAS: "Labelnya miring. Mesin tidak bisa baca."
 DIALOG — BAGAS: "Maaf, saya ulangi."
 DIALOG — LARAS: "Tidak usah minta maaf tiap menit. Betulkan saja."
@@ -63,6 +72,8 @@ DIALOG — LARAS: "Tidak pulang sebelum shift selesai."
 ADEGAN 005 — PULANG TENGAH MALAM
 ============================================================
 VISUAL: Teras rumah tengah malam. Bagas membuka pintu pelan, Nadia tertidur di sofa, Ilham bangun.
+RUANGAN DETIL (wajib terlihat, jangan kosong): bangku panjang teras, pot tanaman, pagar rumah, tiang teras, lampu teras, keset, sandal-sandal, sepeda, jemuran pakaian, pintu kayu, jendela bergorden, sapu di pojok.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kakak pulang. Gimana hari pertama?"
 DIALOG — BAGAS: "Kaki Kakak seperti bukan kaki Kakak."
 DIALOG — NADIA: "Ada nasi. Kakak makan dulu."
@@ -76,6 +87,8 @@ DIALOG — BAGAS: "Besok saja. Malam ini Kakak cuma mau duduk."
 ADEGAN 006 — FLASHBACK: BAGAS KECIL MENGALAH
 ============================================================
 VISUAL FLASHBACK: Bagas kecil, Nadia kecil, Ilham bayi. Satu mainan mobil. Ibu duduk di lantai.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — IBU SARI: "Gas, adikmu mau main dulu. Kamu kakak, mengalah ya."
 DIALOG — BAGAS KECIL: "Tapi itu mobilku, Bu."
 DIALOG — IBU SARI: "Nanti kembali ke kamu. Kakak yang baik tidak berebut."
@@ -90,6 +103,8 @@ DIALOG — BAGAS: "Sama ingatan."
 ADEGAN 007 — NADIA MULAI KURSUS
 ============================================================
 VISUAL: Meja makan, brosur kursus administrasi dan laptop bekas. Nadia duduk, Bagas berdiri.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Aku mau kursus administrasi. Tiga bulan. Bisa sambil kerja paruh waktu."
 DIALOG — BAGAS: "Biayanya?"
 DIALOG — NADIA: "Aku sudah hitung. Tabungan Ibu untukku, sebagian. Sisanya aku cicil dari kerja."
@@ -104,6 +119,8 @@ DIALOG — BAGAS: "Baik. Kita coba."
 ADEGAN 008 — ILHAM BELAJAR SENDIRI
 ============================================================
 VISUAL: Dapur. Ilham memasak telur, asap kecil, Nadia mengawasi dari pintu.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kompor, wajan, panci, wastafel, rak piring, kulkas, meja dapur, talenan dan pisau, botol-botol bumbu, rice cooker, jendela dapur, tempat sampah.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Jangan dibantu. Aku mau bisa sendiri."
 DIALOG — NADIA: "Apinya kekecilan. Telurnya nangis."
 DIALOG — ILHAM: "Telur tidak nangis. Itu minyak."
@@ -116,7 +133,9 @@ DIALOG — NADIA: "Ibu pasti senang dengar itu."
 ============================================================
 ADEGAN 009 — SALAH LABEL
 ============================================================
-VISUAL: Gudang. Pak Dedi memegang kardus salah label, Bagas berdiri, Laras di samping rak.
+VISUAL: Minggu kedua Januari. Gudang. Pak Dedi memegang kardus salah label, Bagas berdiri, Laras di samping rak.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Siapa sortir ini? Barang kota masuk luar kota."
 DIALOG — BAGAS: "Saya, Pak."
 DIALOG — PAK DEDI: "Baru seminggu sudah bikin rugi."
@@ -126,11 +145,14 @@ DIALOG — LARAS: "Pak, dia sudah mengaku. Yang lain biasanya lempar ke orang."
 DIALOG — PAK DEDI: "Mengaku tidak mengganti biaya kirim."
 DIALOG — BAGAS: "Potong dari gaji saya kalau memang aturan begitu."
 DIALOG — LARAS: "Jangan menawarkan potongan sebelum ditanya, Gas."
+VISUAL: Pak Dedi menulis teguran pertama di buku evaluasi Bagas; Bagas menandatanganinya.
 
 ============================================================
 ADEGAN 010 — ISTIRAHAT DI LUAR GUDANG
 ============================================================
 VISUAL: Bangku luar gudang malam. Bagas dan Laras duduk berjarak, bekal masing-masing.
+RUANGAN DETIL (wajib terlihat, jangan kosong): gerbang besi, pos jaga, motor terparkir, pohon rindang, lampu jalan, trotoar, bangku panjang, spanduk, tong sampah, sepeda, tiang listrik, warung kecil di latar.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — LARAS: "Kamu selalu menawarkan diri dihukum?"
 DIALOG — BAGAS: "Saya merasa harus bertanggung jawab."
 DIALOG — LARAS: "Tanggung jawab itu betulkan kerjaan. Bukan menyerahkan gaji."
@@ -139,11 +161,15 @@ DIALOG — LARAS: "Di sini kamu pekerja. Salah, perbaiki, belajar. Selesai."
 DIALOG — BAGAS: "Kedengarannya ringan."
 DIALOG — LARAS: "Karena memang tidak semua beban harus kamu pikul sendirian."
 DIALOG — BAGAS: "Saya belum terbiasa dengar itu."
+DIALOG — LARAS: "Besok kamu gantikan rak saya satu jam. Saya harus antar Bapak kontrol. Itu cara terima kasih yang berguna."
+DIALOG — BAGAS: "Siap. Satu jam, saya catat."
 
 ============================================================
 ADEGAN 011 — FLASHBACK: KURSI KOSONG AYAH
 ============================================================
 VISUAL FLASHBACK: Meja makan dulu. Ibu, Bagas remaja, Nadia, Ilham kecil. Satu kursi kosong.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS REMAJA: "Ayah pulang kapan, Bu?"
 DIALOG — IBU SARI: "Ayah kerja jauh. Makan dulu, nanti dingin."
 DIALOG — NADIA KECIL: "Kemarin juga kerja jauh."
@@ -157,7 +183,9 @@ DIALOG — NADIA: "Mungkin Ibu membela kami, Kak. Biar kami tidak benci."
 ============================================================
 ADEGAN 012 — GAJI BELUM TURUN, ATAP BOCOR
 ============================================================
-VISUAL: Hujan, ember di ruang tengah, tetes air. Ilham memegang ember, Nadia lap lantai.
+VISUAL: Akhir Januari, hujan, ember di ruang tengah, tetes air. Ilham memegang ember, Nadia lap lantai.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Atap bocor lagi. Embernya sudah tiga."
 DIALOG — BAGAS: "Kakak tampal besok pagi."
 DIALOG — NADIA: "Kemarin ditampal, bocor di sebelahnya."
@@ -172,6 +200,8 @@ DIALOG — BAGAS: "Atap dulu."
 ADEGAN 013 — TEMAN KULIAH DATANG
 ============================================================
 VISUAL: Depan gudang sore. Teman kuliah Rian berpakaian rapi turun dari mobil, Bagas berseragam kerja.
+RUANGAN DETIL (wajib terlihat, jangan kosong): gerbang besi, pos jaga, motor terparkir, pohon rindang, lampu jalan, trotoar, bangku panjang, spanduk, tong sampah, sepeda, tiang listrik, warung kecil di latar.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — RIAN: "Gas? Kamu kerja di sini?"
 DIALOG — BAGAS: "Iya. Baru percobaan."
 DIALOG — RIAN: "Sayang banget. Dulu kamu paling pintar di kelas."
@@ -187,6 +217,8 @@ VISUAL: Rian pergi. Bagas berdiri lama memegang tas.
 ADEGAN 014 — BAGAS DIAM DI RUMAH
 ============================================================
 VISUAL: Ruang tengah malam. Bagas duduk, Nadia membawa teh, Ilham di lantai.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kakak diam dari tadi."
 DIALOG — BAGAS: "Ketemu teman kuliah. Dia sudah supervisor."
 DIALOG — ILHAM: "Kakak iri?"
@@ -195,12 +227,15 @@ DIALOG — NADIA: "Malu sama siapa? Sama dia, atau sama diri sendiri?"
 DIALOG — BAGAS: "Sama Ibu. Ibu bangga Kakak kuliah."
 DIALOG — NADIA: "Ibu juga bangga Kakak menjaga kami."
 DIALOG — BAGAS: "Kakak tidak yakin."
-SUARA IBU (SURAT): "Jangan ukur hidupmu dengan langkah orang lain. Jalanmu berhenti sebentar untuk menjaga Ibu, bukan karena kamu gagal."
+VISUAL: Bagas menghapus draf balasan panjang ke Rian, lalu menulis singkat: "Doakan saja. Aku sedang mulai lagi."
+DIALOG — BAGAS: "Kakak tidak perlu membuktikan apa-apa ke Rian malam ini."
 
 ============================================================
 ADEGAN 015 — LARAS TIDAK MENGASIHANI
 ============================================================
 VISUAL: Gudang, Bagas lambat menyortir. Laras bekerja di rak sebelah.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — LARAS: "Kamu lambat hari ini."
 DIALOG — BAGAS: "Pikiran saya ke mana-mana."
 DIALOG — LARAS: "Di sini pikiran harus di label. Di luar, terserah."
@@ -209,12 +244,15 @@ DIALOG — LARAS: "Karena masa lalumu tidak menyortir barang."
 DIALOG — BAGAS: "Orang biasanya kasihan."
 DIALOG — LARAS: "Kasihan tidak bikin kamu lebih cepat. Latihan iya."
 DIALOG — BAGAS: "Terima kasih sudah tidak kasihan."
-DIALOG — LARAS: "Jangan berterima kasih. Kerja."
+DIALOG — LARAS: "Jangan berterima kasih. Kerja. Rakmu kurang dua belas kardus dari target jam ini."
+VISUAL: Bagas memasang timer di ponsel dan menyortir mengikuti irama, tanpa menatap jam terus-menerus.
 
 ============================================================
 ADEGAN 016 — NADIA KERJA PARUH WAKTU
 ============================================================
-VISUAL: Toko alat tulis. Nadia melayani pembeli, lalu menghitung kas.
+VISUAL: Februari 2025. Toko alat tulis. Nadia melayani pembeli, lalu menghitung kas.
+RUANGAN DETIL (wajib terlihat, jangan kosong): etalase kaca, rak barang, meja kasir, kalkulator, poster harga, kursi pembeli, kipas angin, lampu toko, kantong belanja, buku catatan kas, timbangan kecil, pintu toko.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PEMBELI: "Mbak, buku gambar yang besar ada?"
 DIALOG — NADIA: "Ada, Bu. Di rak belakang, saya ambilkan."
 DIALOG — PEMILIK TOKO: "Nadia, kamu cepat belajar. Besok pegang kas pagi."
@@ -228,6 +266,8 @@ VISUAL: Nadia tersenyum kecil, mencatat di buku.
 ADEGAN 017 — FLASHBACK: BAGAS MENYEMBUNYIKAN KEINGINAN
 ============================================================
 VISUAL FLASHBACK: Bagas remaja memegang brosur lomba robotik, Ibu menghitung uang belanja.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS REMAJA: "Bu, lomba ini bayar. Tidak usah saja."
 DIALOG — IBU SARI: "Kamu mau ikut?"
 DIALOG — BAGAS REMAJA: "Mau, tapi uangnya untuk Nadia sekolah."
@@ -242,6 +282,8 @@ DIALOG — BAGAS: "Padahal ingin."
 ADEGAN 018 — KURSUS MALAM
 ============================================================
 VISUAL: Meja makan, Bagas dan Nadia berhadapan, Ilham mengerjakan PR.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Kakak mau kursus komputer malam, seminggu dua kali."
 DIALOG — NADIA: "Bagus. Kakak akhirnya mau untuk diri sendiri."
 DIALOG — BAGAS: "Biayanya dari gaji, kalau cukup."
@@ -250,12 +292,15 @@ DIALOG — BAGAS: "Kamu sudah besar. Bawa payung."
 DIALOG — ILHAM: "Jawaban kakak sejati."
 DIALOG — NADIA: "Kami dukung, Kak. Ibu juga pasti dukung."
 DIALOG — BAGAS: "Kakak takut berhenti di tengah lagi."
-DIALOG — NADIA: "Berhenti karena Ibu sakit bukan gagal, Kak."
+DIALOG — NADIA: "Jadwalnya Selasa-Kamis. Shift Kakak Rabu-Jumat malam, jadi tidak bentrok."
+DIALOG — BAGAS: "Kakak daftar besok. Kalau bentrok, Kakak yang atur, bukan berhenti diam-diam."
 
 ============================================================
 ADEGAN 019 — DIPERMALUKAN ATASAN
 ============================================================
-VISUAL: Gudang ramai. Pak Dedi menegur Bagas di depan pekerja lain.
+VISUAL: Pertengahan Februari. Gudang ramai. Pak Dedi menegur Bagas di depan pekerja lain.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Sortir saja lambat. Kuliah tinggi-tinggi untuk apa?"
 DIALOG — BAGAS: "Maaf, Pak. Saya kejar targetnya."
 DIALOG — PAK DEDI: "Target bukan dikejar dengan maaf."
@@ -270,6 +315,8 @@ DIALOG — LARAS: "Pikirkan di rumah. Jangan putuskan saat malu."
 ADEGAN 020 — BAGAS HAMPIR BERHENTI
 ============================================================
 VISUAL: Teras malam. Bagas duduk, tas kerja di kaki, Nadia dan Ilham keluar.
+RUANGAN DETIL (wajib terlihat, jangan kosong): bangku panjang teras, pot tanaman, pagar rumah, tiang teras, lampu teras, keset, sandal-sandal, sepeda, jemuran pakaian, pintu kayu, jendela bergorden, sapu di pojok.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Kakak mau berhenti kerja."
 DIALOG — ILHAM: "Baru sebulan, Kak."
 DIALOG — BAGAS: "Kakak dipermalukan di depan orang. Kakak capek."
@@ -278,13 +325,16 @@ DIALOG — BAGAS: "Dua-duanya."
 DIALOG — NADIA: "Kalau Kakak berhenti, atap tetap bocor. Tapi Kakak tetap kakak kami."
 DIALOG — ILHAM: "Aku bisa kerja sepulang sekolah."
 DIALOG — BAGAS: "Tidak. Tugasmu sekolah."
-DIALOG — NADIA: "Lihat? Kakak masih menjaga kami, bahkan saat mau menyerah."
+VISUAL: Bagas mengeluarkan surat pengunduran diri yang sudah ia tulis di gudang, melipatnya, lalu memasukkannya ke laci meja, tidak dikirim.
+DIALOG — BAGAS: "Kakak tidak berhenti malam ini. Besok Kakak bicara baik-baik ke Pak Dedi."
 
 ============================================================
 ADEGAN 021 — JUJUR SOAL LELAH
 ============================================================
 VISUAL: Ruang tengah. Tiga bersaudara duduk melingkar, teh di tengah.
-DIALOG — BAGAS: "Kakak lelah. Bukan cuma badan. Kakak lelah merasa harus kuat."
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
+DIALOG — BAGAS: "Kakak bukan cuma lelah badan; Kakak lelah harus selalu kuat."
 DIALOG — NADIA: "Akhirnya Kakak bilang."
 DIALOG — ILHAM: "Kakak boleh nangis. Aku tidak lihat."
 DIALOG — BAGAS: "Kakak takut kalau Kakak lemah, rumah ini runtuh."
@@ -298,6 +348,8 @@ SUARA IBU (SURAT): "Mengaku lelah bukan mengkhianati amanah. Amanah dijaga orang
 ADEGAN 022 — KEMBALI DENGAN BATAS
 ============================================================
 VISUAL: Gudang. Bagas menghadap Pak Dedi, Laras jauh di rak.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Pak, saya lanjut kerja. Saya terima teguran kalau salah."
 DIALOG — PAK DEDI: "Lalu?"
 DIALOG — BAGAS: "Tapi jangan bawa kuliah saya di depan orang. Itu tidak ada hubungannya dengan label."
@@ -308,11 +360,14 @@ VISUAL: Bagas kembali menyortir, lebih cepat.
 DIALOG — LARAS: "Nah. Itu baru pekerja."
 DIALOG — BAGAS: "Terima kasih sudah tidak membela berlebihan kemarin."
 DIALOG — LARAS: "Kamu yang membela dirimu sendiri."
+VISUAL: Di kantor kecil, manajer gudang memanggil Pak Dedi; laporan data rak menunjukkan teguran kemarin tidak sesuai target. Pak Dedi keluar dengan wajah kaku.
 
 ============================================================
 ADEGAN 023 — NABUNG RECEH
 ============================================================
 VISUAL: Kamar Bagas. Celengan kaleng, uang receh di meja, buku catatan.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur, bantal, selimut, lemari pakaian, meja kecil, kursi, cermin dinding, gantungan kemeja, tas kerja, sepatu, kipas angin, kalender dinding.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kakak nabung receh?"
 DIALOG — BAGAS: "Receh kalau dikumpulkan jadi atap."
 DIALOG — NADIA: "Kakak tulis semua pengeluaran sekarang."
@@ -326,6 +381,8 @@ DIALOG — NADIA: "Tulis: sumbangan Ilham, dua ribu, dengan bangga."
 ADEGAN 024 — LARAS DAN KELUARGANYA
 ============================================================
 VISUAL: Warung dekat gudang. Laras menerima telepon, Bagas menunggu berjarak.
+RUANGAN DETIL (wajib terlihat, jangan kosong): gerbang besi, pos jaga, motor terparkir, pohon rindang, lampu jalan, trotoar, bangku panjang, spanduk, tong sampah, sepeda, tiang listrik, warung kecil di latar.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — LARAS: "Iya, Bu. Laras pulang minggu depan. Bapak jangan angkat yang berat."
 DIALOG — BAGAS: "Bapakmu sakit?"
 DIALOG — LARAS: "Pinggang. Aku kerja untuk bantu rumah juga."
@@ -340,6 +397,8 @@ DIALOG — LARAS: "Jangan belajar dari orang. Belajar dari hidupmu sendiri."
 ADEGAN 025 — ILHAM UJIAN
 ============================================================
 VISUAL: Meja belajar Ilham, buku terbuka, Bagas membawa susu.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja belajar, kursi belajar, lampu belajar, buku-buku terbuka, tas sekolah, rak buku, jam dinding, kalender, poster dinding, kipas angin, tempat pensil, kasur.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak, kalau aku tidak lulus bagus, Kakak kecewa?"
 DIALOG — BAGAS: "Kakak kecewa kalau kamu tidak usaha. Nilai bukan segalanya."
 DIALOG — ILHAM: "Dulu Ibu bilang begitu juga."
@@ -352,7 +411,9 @@ DIALOG — BAGAS: "Terima kasih, Ham."
 ============================================================
 ADEGAN 026 — NADIA LULUS KURSUS AWAL
 ============================================================
-VISUAL: Ruang kursus. Nadia menerima sertifikat tahap pertama, Bagas dan Ilham menunggu di luar.
+VISUAL: Akhir Februari. Ruang kursus. Nadia menerima sertifikat tahap pertama dari kursus tiga bulannya, Bagas dan Ilham menunggu di luar.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja siswa, kursi siswa, papan tulis, proyektor, komputer, poster kursus, jam dinding, lemari buku, AC, jendela bergorden, tas peserta, buku modul.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak Nadia lulus! Foto, foto."
 DIALOG — NADIA: "Baru tahap pertama, jangan heboh."
 DIALOG — BAGAS: "Ibu pasti heboh."
@@ -366,6 +427,8 @@ DIALOG — BAGAS: "Selamat, Nadia. Kakak bangga."
 ADEGAN 027 — FLASHBACK: IBU DAN AYAH RETAK
 ============================================================
 VISUAL FLASHBACK: Dapur dulu malam. Ibu mencuci piring, Ayah berdiri di pintu membawa tas.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kompor, wajan, panci, wastafel, rak piring, kulkas, meja dapur, talenan dan pisau, botol-botol bumbu, rice cooker, jendela dapur, tempat sampah.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — IBU SARI: "Kamu pulang cuma untuk pergi lagi?"
 DIALOG — AYAH: "Kerjaanku di luar kota, Sari. Kamu tahu itu."
 DIALOG — IBU SARI: "Anak-anak tanya terus. Aku capek menjawab sendiri."
@@ -380,9 +443,11 @@ VISUAL: Masa kini. Bagas dewasa menutup mata.
 ADEGAN 028 — BAGAS TIDAK BOLEH GAGAL
 ============================================================
 VISUAL: Kamar Ibu. Bagas duduk di tepi kasur kosong, Nadia masuk.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur Ibu, meja rias berlaci, cermin oval meja rias, kursi rias, lemari pakaian, foto berbingkai di dinding, vas bunga, lampu meja, karpet, gorden jendela, jam dinding, sajadah terlipat.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Sejak Ayah jarang pulang, Kakak merasa tidak boleh gagal."
 DIALOG — NADIA: "Karena Kakak merasa jadi laki-laki di rumah ini?"
-DIALOG — BAGAS: "Iya. Dan Ibu tidak pernah menyuruh begitu. Kakak sendiri yang menyuruh."
+DIALOG — BAGAS: "Iya. Ibu tidak pernah meminta itu; Kakak sendiri yang membebani diri."
 DIALOG — NADIA: "Ibu menyuruh Kakak menjaga kami, bukan menggantikan Ayah."
 DIALOG — BAGAS: "Kakak baru bisa bedakan sekarang."
 DIALOG — NADIA: "Bagus. Berarti Kakak sembuh pelan-pelan."
@@ -393,12 +458,14 @@ DIALOG — NADIA: "Dari merasa semua salah Kakak."
 ADEGAN 029 — TARGET TERCAPAI
 ============================================================
 VISUAL: Gudang, papan target. Pak Dedi menunjuk angka, pekerja tepuk tangan kecil.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Rak Bagas target tercapai minggu ini."
 DIALOG — BAGAS: "Terima kasih, Pak."
 DIALOG — LARAS: "Lihat? Label tidak bohong."
 DIALOG — BAGAS: "Saya masih percobaan."
 DIALOG — LARAS: "Percobaan yang bekerja."
-DIALOG — PAK DEDI: "Pertahankan. Bulan depan evaluasi."
+DIALOG — PAK DEDI: "Pertahankan. Akhir Maret evaluasi. Penilaian saya tulis dari data target, bukan dari omongan kemarin. Manajer sudah menegur saya soal itu."
 DIALOG — BAGAS: "Siap, Pak."
 VISUAL: Bagas tersenyum, memotret papan target untuk adik-adiknya.
 
@@ -406,6 +473,8 @@ VISUAL: Bagas tersenyum, memotret papan target untuk adik-adiknya.
 ADEGAN 030 — KIRIM FOTO KE RUMAH
 ============================================================
 VISUAL: Rumah, Nadia dan Ilham melihat ponsel, tertawa.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak Bagas target tercapai! Dia foto papan seperti juara."
 DIALOG — NADIA: "Balas: kami bangga, jangan lupa makan."
 DIALOG — ILHAM: "Aku balas pakai stiker ayam."
@@ -420,6 +489,8 @@ DIALOG — LARAS: "Alasan yang bagus."
 ADEGAN 031 — SAKIT KARENA LEMBUR
 ============================================================
 VISUAL: Rumah pagi. Bagas demam di kasur, Nadia kompres, Ilham membawa bubur.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur, bantal, selimut, lemari pakaian, meja kecil, kursi, cermin dinding, gantungan kemeja, tas kerja, sepatu, kipas angin, kalender dinding.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kakak lembur tiga malam. Badan Kakak protes."
 DIALOG — BAGAS: "Kalau Kakak izin, evaluasi jelek."
 DIALOG — ILHAM: "Kalau Kakak pingsan di gudang, lebih jelek."
@@ -427,12 +498,14 @@ DIALOG — BAGAS: "Kakak tidak mau terlihat lemah."
 DIALOG — NADIA: "Sakit bukan lemah. Ibu dulu juga bilang begitu ke Kakak."
 DIALOG — BAGAS: "Baik. Kakak izin sehari."
 DIALOG — ILHAM: "Aku jaga Kakak. Gantian."
-SUARA IBU (SURAT): "Dulu kamu menjaga Ibu. Sekarang izinkan adik-adikmu menjaga kamu. Itu juga amanah."
+VISUAL: Ilham mengganti kompres, Nadia mematikan alarm kerja Bagas. Bagas akhirnya tidur.
 
 ============================================================
 ADEGAN 032 — LARAS MENGGANTIKAN SHIFT
 ============================================================
 VISUAL: Gudang. Laras menyortir rak Bagas, Pak Dedi lewat.
+RUANGAN DETIL (wajib terlihat, jangan kosong): rak besi tinggi, tumpukan kardus cokelat, label biru dan kuning, troli barang, forklift di latar, palet kayu, meja sortir, timbangan barang, scanner label, papan target, lampu industri, garis kuning di lantai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Bagas izin?"
 DIALOG — LARAS: "Demam, Pak. Raknya saya selesaikan."
 DIALOG — PAK DEDI: "Kamu baik sekali."
@@ -446,11 +519,13 @@ DIALOG — ILHAM: "Bayar pakai gorengan. Itu mata uang gudang."
 ============================================================
 ADEGAN 033 — GAJI PERTAMA TURUN
 ============================================================
-VISUAL: Meja makan. Ponsel Bagas berbunyi, notifikasi gaji. Tiga bersaudara menatap layar.
+VISUAL: Awal Maret. Meja makan. Ponsel Bagas berbunyi, notifikasi gaji pertama yang cair terlambat karena administrasi percobaan. Tiga bersaudara menatap layar.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Itu gaji?"
 DIALOG — BAGAS: "Iya. Gaji pertama."
 DIALOG — NADIA: "Berapa, Kak?"
-DIALOG — BAGAS: "Tidak banyak. Tapi ini hasil kerja Kakak sendiri."
+DIALOG — BAGAS: "Tidak banyak, dan cairnya terlambat. Tapi ini hasil kerja Kakak sendiri."
 DIALOG — ILHAM: "Kakak nangis?"
 DIALOG — BAGAS: "Kakak ingat Ibu. Dulu Kakak janji pulang bawa gaji untuk Ibu."
 DIALOG — NADIA: "Ibu tahu, Kak. Ibu pasti tahu."
@@ -461,6 +536,8 @@ DIALOG — ILHAM: "Ayam beneran kali ini?"
 ADEGAN 034 — MEMPERBAIKI ATAP
 ============================================================
 VISUAL: Atap rumah pagi. Tukang dan Bagas di atas, Ilham memegang tangga, Nadia membawa minum.
+RUANGAN DETIL (wajib terlihat, jangan kosong): atap genteng, tangga sandar, ember, palu, paku dalam kaleng, genteng cadangan, selang air, pot tanaman, pagar rumah, pohon halaman, jemuran, teras di bawah.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — TUKANG: "Gentengnya banyak yang retak, Mas."
 DIALOG — BAGAS: "Ganti yang retak saja, Pak. Dana saya terbatas."
 DIALOG — ILHAM: "Kak, hati-hati. Aku pegang tangganya kuat-kuat."
@@ -474,6 +551,8 @@ DIALOG — BAGAS: "Kami belajar dari Ibu, Pak."
 ADEGAN 035 — HUJAN TANPA EMBER
 ============================================================
 VISUAL: Hujan malam, ruang tengah kering. Tiga bersaudara menatap langit-langit.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Tidak bocor."
 DIALOG — NADIA: "Embernya bisa pensiun."
 DIALOG — BAGAS: "Jangan dibuang. Buat kenangan."
@@ -481,12 +560,14 @@ DIALOG — ILHAM: "Kenangan ember bocor itu menyedihkan, Kak."
 DIALOG — NADIA: "Kenangan kita bertahan, Ham."
 DIALOG — BAGAS: "Ibu, atapnya sudah tidak bocor."
 VISUAL: Hening, suara hujan di atap baru.
-SUARA IBU (SURAT): "Rumah yang diperbaiki dengan gaji pertama anakku, semoga menjadi rumah yang selalu melindungi kalian."
+VISUAL: Ember kosong diletakkan terbalik di pojok; tidak ada tetesan lagi.
 
 ============================================================
 ADEGAN 036 — MAKAN BERSAMA
 ============================================================
 VISUAL: Meja makan penuh sederhana: ayam, sayur, nasi. Kursi Ibu kosong dengan bunga kecil.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja makan kayu, empat kursi makan, taplak meja, teko air, tiga gelas, piring-piring, rice cooker, lemari piring, kalender dinding penanda bulan, jam dinding, jendela bergorden, lampu gantung.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Ayam beneran!"
 DIALOG — NADIA: "Pelan-pelan, tidak ada yang rebut."
 DIALOG — BAGAS: "Dulu Ibu selalu ambilkan Kakak paha ayam."
@@ -499,13 +580,17 @@ DIALOG — BAGAS: "Kita memang keluarga. Cuma sempat lupa caranya tertawa."
 ============================================================
 ADEGAN 037 — EVALUASI PERCOBAAN
 ============================================================
-VISUAL: Kantor kecil gudang. Pak Dedi, Bagas duduk berhadapan.
+VISUAL: Akhir Maret 2025. Kantor kecil gudang. Pak Dedi, Bagas duduk berhadapan, lembar evaluasi tertulis di meja.
+RUANGAN DETIL (wajib terlihat, jangan kosong): meja kerja, kursi kantor, komputer, lemari arsip, papan tulis, jam dinding, telepon meja, printer, map-map berkas, kalender meja, AC, jendela dengan tirai.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — PAK DEDI: "Tiga bulan percobaan selesai."
 DIALOG — BAGAS: "Saya siap dengar hasilnya, Pak."
 DIALOG — PAK DEDI: "Kamu lanjut kontrak enam bulan. Gaji naik sedikit."
 DIALOG — BAGAS: "Alhamdulillah. Terima kasih, Pak."
 DIALOG — PAK DEDI: "Jangan senang berlebihan. Target naik juga."
 DIALOG — BAGAS: "Siap, Pak."
+DIALOG — PAK DEDI: "Soal saya permalukan kamu di depan orang bulan lalu, itu salah saya. Teguran saya dicatat manajer. Maaf, Gas."
+DIALOG — BAGAS: "Saya terima, Pak. Yang penting penilaian saya adil."
 DIALOG — PAK DEDI: "Kamu berubah, Gas. Awalnya takut, sekarang tenang."
 DIALOG — BAGAS: "Saya belajar di sini, Pak."
 
@@ -513,6 +598,8 @@ DIALOG — BAGAS: "Saya belajar di sini, Pak."
 ADEGAN 038 — KABAR KE LARAS
 ============================================================
 VISUAL: Luar gudang sore. Bagas dan Laras berjalan berjarak menuju gerbang.
+RUANGAN DETIL (wajib terlihat, jangan kosong): gerbang besi, pos jaga, motor terparkir, pohon rindang, lampu jalan, trotoar, bangku panjang, spanduk, tong sampah, sepeda, tiang listrik, warung kecil di latar.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Saya lanjut kontrak."
 DIALOG — LARAS: "Selamat. Kamu pantas."
 DIALOG — BAGAS: "Terima kasih sudah mengajari saya label dan banyak hal."
@@ -526,6 +613,8 @@ VISUAL: Laras tersenyum, mereka berpisah di gerbang.
 ADEGAN 039 — NADIA DAN MASA DEPAN
 ============================================================
 VISUAL: Teras malam. Nadia memegang brosur kuliah, Bagas duduk di samping.
+RUANGAN DETIL (wajib terlihat, jangan kosong): bangku panjang teras, pot tanaman, pagar rumah, tiang teras, lampu teras, keset, sandal-sandal, sepeda, jemuran pakaian, pintu kayu, jendela bergorden, sapu di pojok.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kak, sesudah kursus, aku mau coba kuliah sambil kerja."
 DIALOG — BAGAS: "Di sini atau kota lain?"
 DIALOG — NADIA: "Belum tahu. Kakak marah kalau aku pergi?"
@@ -539,6 +628,8 @@ DIALOG — BAGAS: "Janji. Masa depanmu tetap milikmu."
 ADEGAN 040 — ILHAM DAN SEPATU BARU
 ============================================================
 VISUAL: Toko sepatu sederhana. Ilham mencoba sepatu, Bagas membayar.
+RUANGAN DETIL (wajib terlihat, jangan kosong): etalase kaca, rak barang, meja kasir, kalkulator, poster harga, kursi pembeli, kipas angin, lampu toko, kantong belanja, buku catatan kas, timbangan kecil, pintu toko.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak, ini mahal."
 DIALOG — BAGAS: "Ini dari gaji. Sepatumu sudah jebol."
 DIALOG — ILHAM: "Aku mau simpan untuk sekolah saja."
@@ -552,6 +643,8 @@ DIALOG — BAGAS: "Begitu keluarga."
 ADEGAN 041 — FLASHBACK: IBU MENULIS DI MEJA RIAS
 ============================================================
 VISUAL FLASHBACK: Ibu duduk di meja rias malam, menulis surat, Bagas remaja lewat.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur Ibu, meja rias berlaci, cermin oval meja rias, kursi rias, lemari pakaian, foto berbingkai di dinding, vas bunga, lampu meja, karpet, gorden jendela, jam dinding, sajadah terlipat.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS REMAJA: "Bu belum tidur?"
 DIALOG — IBU SARI: "Ibu menulis sedikit. Kamu tidur saja."
 DIALOG — BAGAS REMAJA: "Menulis apa?"
@@ -565,6 +658,8 @@ DIALOG — BAGAS: "Ternyata malam itu, Bu."
 ADEGAN 042 — MEMBUKA LACI LAGI
 ============================================================
 VISUAL: Kamar Ibu. Bagas membuka laci meja rias, surat Ibu terbingkai di dinding, Nadia dan Ilham masuk.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur Ibu, meja rias berlaci, cermin oval meja rias, kursi rias, lemari pakaian, foto berbingkai di dinding, vas bunga, lampu meja, karpet, gorden jendela, jam dinding, sajadah terlipat.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kakak mau apa?"
 DIALOG — BAGAS: "Kakak mau taruh slip gaji pertama di laci. Untuk Ibu."
 DIALOG — ILHAM: "Ibu tidak bisa baca slip gaji, Kak."
@@ -579,6 +674,8 @@ DIALOG — BAGAS: "Bukan. Foto."
 ADEGAN 043 — FOTO LAMA
 ============================================================
 VISUAL: Foto lama Ibu muda dan Ayah muda tersenyum di depan rumah, meja rias baru di belakang mereka. Tiga bersaudara menatap.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur Ibu, meja rias berlaci, cermin oval meja rias, kursi rias, lemari pakaian, foto berbingkai di dinding, vas bunga, lampu meja, karpet, gorden jendela, jam dinding, sajadah terlipat.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Itu Ibu... dan Ayah?"
 DIALOG — ILHAM: "Ayah muda sekali. Ibu cantik."
 DIALOG — BAGAS: "Kakak tidak pernah lihat foto ini."
@@ -586,12 +683,17 @@ DIALOG — NADIA: "Mereka terlihat bahagia, Kak."
 DIALOG — BAGAS: "Dulu mereka bahagia. Lalu retak."
 DIALOG — ILHAM: "Kenapa Ayah pergi, Kak? Sebenarnya kenapa?"
 DIALOG — BAGAS: "Kakak tidak tahu semua. Ibu tidak pernah cerita utuh."
-DIALOG — NADIA: "Mungkin kita harus cari tahu. Pelan-pelan."
+VISUAL: Nadia membalik foto. Di belakangnya tulisan tangan Ayah: "Cicilan pertama rumah lunas. Untuk Sari dan anak-anak, rumah ini jangan dijual. — Rahman, 12 Maret 2000." Di bawahnya cap toko perabot dan alamat lama di Karawang.
+DIALOG — NADIA: "Kak, ini tulisan Ayah. Ada tanggal dan alamat toko di Karawang."
+DIALOG — ILHAM: "Berarti Ayah ikut bayar rumah ini?"
+DIALOG — BAGAS: "Setidaknya dulu. Kita simpan foto ini. Alamat itu petunjuk pertama kita."
 
 ============================================================
 ADEGAN 044 — BAGAS DAN FOTO AYAH
 ============================================================
 VISUAL: Teras malam. Bagas memegang foto, Nadia dan Ilham di samping.
+RUANGAN DETIL (wajib terlihat, jangan kosong): bangku panjang teras, pot tanaman, pagar rumah, tiang teras, lampu teras, keset, sandal-sandal, sepeda, jemuran pakaian, pintu kayu, jendela bergorden, sapu di pojok.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Kakak marah sama Ayah. Tapi foto ini bikin Kakak bingung."
 DIALOG — NADIA: "Marah dan rindu bisa bareng, Kak."
 DIALOG — ILHAM: "Aku hampir tidak ingat wajah Ayah. Sekarang ingat lagi."
@@ -599,12 +701,14 @@ DIALOG — BAGAS: "Kakak janji jaga kalian. Ayah tidak."
 DIALOG — NADIA: "Mungkin Ayah punya cerita yang kita tidak tahu."
 DIALOG — BAGAS: "Cerita apa yang membenarkan pergi?"
 DIALOG — ILHAM: "Tidak membenarkan. Tapi menjelaskan."
-SUARA IBU (SURAT): "Kalau suatu hari kalian menemukan masa lalu Ayah, hadapilah bertiga. Jangan ada yang menanggung pertanyaan itu sendirian."
+DIALOG — BAGAS: "Apa pun jawabannya nanti, kita cari bertiga. Tidak ada yang pergi sendiri."
 
 ============================================================
 ADEGAN 045 — KEPUTUSAN BERTIGA
 ============================================================
 VISUAL: Ruang tengah, foto di meja, tiga bersaudara duduk.
+RUANGAN DETIL (wajib terlihat, jangan kosong): sofa, meja tamu, karpet, televisi, rak buku, foto keluarga berbingkai, jam dinding, kipas angin, gorden jendela, lemari kayu, vas bunga, bantal sofa.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — NADIA: "Kita simpan foto ini di ruang tengah? Atau di laci lagi?"
 DIALOG — ILHAM: "Di ruang tengah. Biar tidak sembunyi terus."
 DIALOG — BAGAS: "Kakak belum siap lihat Ayah tiap hari."
@@ -618,6 +722,8 @@ DIALOG — NADIA: "Bertiga, Kak. Seperti baca surat Ibu."
 ADEGAN 046 — PAGI BARU
 ============================================================
 VISUAL: Pagi, dapur ramai. Nadia masak, Ilham siap sekolah, Bagas berseragam kerja.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kompor, wajan, panci, wastafel, rak piring, kulkas, meja dapur, talenan dan pisau, botol-botol bumbu, rice cooker, jendela dapur, tempat sampah.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — ILHAM: "Kak Bagas berangkat kerja, Kak Nadia kursus, aku sekolah. Kita normal!"
 DIALOG — NADIA: "Normal yang kita perjuangkan."
 DIALOG — BAGAS: "Jangan lupa kunci pintu."
@@ -631,9 +737,11 @@ NARATOR: Rumah itu tidak lagi menunggu suara Ibu dari dapur. Ia belajar bersuara
 ADEGAN 047 — EPILOG: FOTO DI KAMAR IBU
 ============================================================
 VISUAL: Kamar Ibu sore. Foto Ibu dan foto lama Ibu-Ayah berdampingan, slip gaji di laci, bunga segar. Tiga bersaudara berdiri di pintu.
+RUANGAN DETIL (wajib terlihat, jangan kosong): kasur Ibu, meja rias berlaci, cermin oval meja rias, kursi rias, lemari pakaian, foto berbingkai di dinding, vas bunga, lampu meja, karpet, gorden jendela, jam dinding, sajadah terlipat.
+POSISI TOKOH & AKSI: posisi dan aksi tokoh persis seperti baris VISUAL di atas; framing luas, tokoh tidak saling menutupi, kaki/sepatu terlihat; tokoh masuk/keluar dengan berjalan terlihat, membuka pintu sebelum masuk, tidak muncul/hilang/pindah tiba-tiba; benda yang disebut dialog dipegang/dipakai tokohnya; mulut hanya bergerak pada pemilik dialog.
 DIALOG — BAGAS: "Bu, Kakak sudah kerja. Atap sudah diperbaiki. Nadia kursus. Ilham sekolah."
 DIALOG — NADIA: "Kami masih bertiga, Bu."
-DIALOG — ILHAM: "Dan kami menemukan foto Ayah."
+DIALOG — ILHAM: "Dan kami menemukan foto Ayah, ada tulisan dan alamat Karawang di belakangnya."
 DIALOG — BAGAS: "Kami belum tahu harus apa. Tapi kami hadapi bertiga, seperti pesan Ibu."
 VISUAL: Kamera menjauh, rumah sore hari, lampu teras menyala.
 SUARA IBU (SURAT): "Anakku, gaji pertama bukan akhir perjuangan. Ia bukti kamu berani melangkah. Jaga adik-adikmu, jaga dirimu, dan jangan takut pada masa lalu. Ibu bangga padamu."
